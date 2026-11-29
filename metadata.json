@@ -1,0 +1,19 @@
+{
+  "name": "PulseFit",
+  "description": "High-Performance PWA Architecture & Storage Infrastructure for gym tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation",
+    "accelerometer",
+    "gyroscope",
+    "screen-wake-lock",
+    "clipboard-write",
+    "clipboard-read",
+    "publickey-credentials-create",
+    "publickey-credentials-get"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
