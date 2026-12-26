@@ -2019,6 +2019,2032 @@ export const TENDON_EXERCISES: ExerciseEntity[] = [
     equipmentNeeded: 'EZ-Bar',
     environment: 'Gym',
     instructions: 'Targets: Distal Triceps Tendon, Ulnar Olecranon BMD | Params: 4 Sets × 5 Reps • 150s Rest. Strict 1.5 Protocol seated upright with 45kg cambered bar overhead: lower 5s behind head into maximal olecranon stretch, press halfway up, drop back deep, and lock clean.'
+  },
+
+  // ============================================================================
+  // BATCH 3 (tendon_201 - tendon_300): 100 Distinct Exercises (70 Home / 30 Gym)
+  // ============================================================================
+
+  // Beginner Tier (22 exercises: 16 Home, 6 Gym) | Score: 4.0 - 6.0
+  {
+    id: 'tendon_201',
+    name: 'Flat-Floor Insertional Achilles Two-Leg Heel Lift',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.3,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Insertional Achilles Tendon, Posterior Calcaneus | Params: 3 Sets × 12 Reps • Tempo 3-1-3-0 • 60s Rest. Stand barefoot on flat floor avoiding heel drop below horizontal; rise slowly onto forefeet and lower strictly back to flat contact preventing compressive impingement at the calcaneal insertion.'
+  },
+  {
+    id: 'tendon_202',
+    name: 'Turner-Robling Rest-Inserted Gentle Heel-Drop Pulse',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.4,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Calcaneal Trabeculae, Tibial Shaft BMD | Params: 3 Sets × 8 Pulses (10s Rest Between Pulses) • 60s Rest. Lift heels gently 3cm on level floor and drop flat with quiet midfoot contact, pausing 10 full seconds between each pulse to restore osteocyte mechanosensitivity (Turner & Robling).'
+  },
+  {
+    id: 'tendon_203',
+    name: 'Kubo 20-Second Standing Quarter-Squat Quad Tendon Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.6,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Superior Quadriceps Tendon, Patellar Pole | Params: 4 Sets × 20s Hold • 60s Rest. Stand free of wall support and bend knees cleanly to 35° athletic stance; sustain 20-second static isometric tension per Kubo tendon stiffness duration guidelines.'
+  },
+  {
+    id: 'tendon_204',
+    name: 'Seated Inner-Range Iliopsoas Pelvic-Brim Isometric Lift',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.2,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Iliopsoas Tendon, Anterior Hip Capsule | Params: 3 Sets × 25s Hold/Side • 45s Rest. Sit tall atop chair edge with knees bent 90°; lift working foot gently 4cm clear of floor and hold static inner-range hip flexion avoiding pelvic-brim compression.'
+  },
+  {
+    id: 'tendon_205',
+    name: 'Supine Scapular-Neutral Long-Head Biceps Groove Brace',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.5,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Long-Head Biceps Tendon (Bicipital Groove), Rotator Cuff | Params: 3 Sets × 25s Hold/Arm • 45s Rest. Lie supine with shoulder blades tucked smoothly downward against mat and elbow flexed 90° beside ribs; press back of fist lightly downward activating scapular-groove stability.'
+  },
+  {
+    id: 'tendon_206',
+    name: 'Wall-Facing Serratus-Protraction Glenohumeral Axial Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.7,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Serratus Anterior Fascia, Glenohumeral Joint Capsule | Params: 3 Sets × 30s Hold • 60s Rest. Place forearms vertically against wall at shoulder height; push chest smoothly away into full scapular protraction holding steady axial shoulder compression.'
+  },
+  {
+    id: 'tendon_207',
+    name: 'Seated Toe-Splay First-Ray Sesamoid Isometric Press',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.1,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: First MTP Sesamoid Bones, Plantar Plate | Params: 3 Sets × 30s Hold/Foot • 45s Rest. Sit upright with barefoot flat on floor; spread all five toes wide and press big toe pad gently downward into mat conditioning distal metatarsal load tolerance.'
+  },
+  {
+    id: 'tendon_208',
+    name: 'Quadruped Forearm Interosseous Membrane Axial Weight Shift',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.8,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Radial-Ulnar Interosseous Membrane, Distal Carpal Bones | Params: 3 Sets × 25s Hold • 60s Rest. Kneel on mat with thumbs rotated outward and palms planted wide beneath shoulders; shift subtle gentle weight side-to-side loading forearm syndesmosis.'
+  },
+  {
+    id: 'tendon_209',
+    name: 'Seated Cross-Leg Popliteus Internal Tibial Isometric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.3,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Popliteus Tendon, Posterolateral Knee Corner | Params: 3 Sets × 25s Hold/Side • 45s Rest. Sit on chair with knee bent 75° and opposite heel resting gently outside working forefoot; rotate working forefoot subtly inward against stationary opposite foot.'
+  },
+  {
+    id: 'tendon_210',
+    name: 'Supine Pillow-Squeeze Gracilis & Pelvic-Ring Isometric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.2,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Gracilis Tendon, Adductor Origin, Pubic Symphysis | Params: 3 Sets × 30s Hold • 45s Rest. Lie supine with knees bent 60° and folded pillow wedged tightly between knees; squeeze knees gently inward at moderate effort centering pelvic ring alignment.'
+  },
+  {
+    id: 'tendon_211',
+    name: 'Doorway Neutral-Grip Scapular-Depressed LHB Isometric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.4,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Long-Head Biceps Tendon, Brachioradialis Insertion | Params: 3 Sets × 25s Hold/Arm • 45s Rest. Stand in doorway bracing thumb-up forearm against side jamb with elbow tucked tightly at 90°; press gently forward without shoulder elevation.'
+  },
+  {
+    id: 'tendon_212',
+    name: 'Light Band Seated Inner-Range Hip-Flexor Iliopsoas Pull',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.2,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Iliopsoas Tendon, Rectus Femoris Origin | Params: 3 Sets × 12 Reps/Leg • Tempo 3-1-3-0 • 45s Rest. Sit tall atop sturdy chair with light loop band anchored beneath opposite heel and looped over working forefoot; lift knee cleanly above 90° and lower smoothly over 3s.'
+  },
+  {
+    id: 'tendon_213',
+    name: 'Light Band Supine Popliteus Tibial Internal-Rotation Slow',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.1,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Popliteus Tendon, Medial Hamstring Stabilizers | Params: 3 Sets × 12 Reps/Leg • Tempo 3-1-3-0 • 45s Rest. Sit with knee bent 80° and light band anchored laterally around forefoot; rotate shin and toes gently inward across 3 seconds keeping femur still.'
+  },
+  {
+    id: 'tendon_214',
+    name: 'Light Band Standing Serratus-Punch Clavicular Bone Brace',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.4,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Serratus Anterior Tendon Fascicles, Clavicle, AC Ligament | Params: 3 Sets × 12 Reps/Arm • Tempo 3-1-3-0 • 45s Rest. Wrap light band behind upper back holding ends with straight elbow ahead of chest; protract shoulder blade cleanly 5cm forward and glide smoothly back.'
+  },
+  {
+    id: 'tendon_215',
+    name: 'Light 5kg Backpack Flat-Floor Insertional Calf Raise',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.8,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Insertional Achilles Tendon, Calcaneal Bone Stress | Params: 3 Sets × 12 Reps • Tempo 3-1-3-0 • 60s Rest. Wear snug 5kg pack standing flat on hardwood floor; push smoothly onto balls of feet and return heels softly to level floor avoiding dorsiflexion compression.'
+  },
+  {
+    id: 'tendon_216',
+    name: 'Light 6kg Backpack Rest-Inserted Osteogenic Step-Tap',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.9,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Tibial Shaft Periosteum, Femoral Neck BMD | Params: 3 Sets × 8 Taps/Leg (10s Rest Between Reps) • 60s Rest. Wear light 6kg pack stepping gently off low 12cm stair threshold onto flat floor; pause 10 full seconds between taps per Turner-Robling rest-inserted bone protocol.'
+  },
+  {
+    id: 'tendon_217',
+    name: 'Seated Leg-Press Flat-Footplate Insertional Calf Brace',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.5,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Insertional Achilles Tendon, Gastrocnemius-Soleus | Params: 4 Sets × 30s Hold • 60s Rest. Place forefeet squarely in center of flat leg-press sled rather than bottom edge; push gently into plantarflexion holding static zero-dorsiflexion calf load.'
+  },
+  {
+    id: 'tendon_218',
+    name: 'Seated Chest-Press Light Kubo 20-Second Pec-Tendon Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.4,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Pectoralis Major Tendon, Sternocostal Junction | Params: 4 Sets × 20s Hold • 60s Rest. Sit upright on chest-press station with elbows bent 70° and light pin load; press handles slightly forward off stop and hold 20 seconds per Kubo protocol.'
+  },
+  {
+    id: 'tendon_219',
+    name: 'Cable Standing Light Iliopsoas Inner-Range Flexion Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.3,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: Iliopsoas Tendon, Lumbar-Pelvic Stabilizers | Params: 3 Sets × 25s Hold/Leg • 60s Rest. Strap low ankle cuff facing away from cable stack; lift working knee cleanly to 95° hip flexion and hold calm inner-range tendon tension.'
+  },
+  {
+    id: 'tendon_220',
+    name: 'Cable Low-Pulley Light Scapular-Plane LHB Groove Stabilization',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.6,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: Long-Head Biceps Tendon, Anterior Glenohumeral Capsule | Params: 3 Sets × 30s Hold/Arm • 60s Rest. Hold light low-cable D-handle with thumb up 30° forward of body at waist height and elbow barely unlocked; hold scapular stability without shrugging.'
+  },
+  {
+    id: 'tendon_221',
+    name: 'Empty Barbell Overhead Shrug-Hold Clavicular Bone Load',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.8,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Clavicle, Acromioclavicular Ligaments, Thoracic Spine BMD | Params: 3 Sets × 25s Hold • 75s Rest. Press empty 20kg barbell overhead inside rack with straight locked elbows; elevate scapulae smoothly skyward sustaining safe axial collar-bone load.'
+  },
+  {
+    id: 'tendon_222',
+    name: 'Light 10kg EZ-Bar Standing Close-Grip LHB Slow Eccentric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 6.0,
+    equipmentNeeded: 'EZ-Bar',
+    environment: 'Gym',
+    instructions: 'Targets: Long-Head Biceps Tendon, Distal Brachialis | Params: 3 Sets × 10 Reps • Tempo 4-1-1-0 • 60s Rest. Grip inner cambered curve of 10kg EZ-bar keeping elbows slightly forward of ribs; curl up cleanly and lower across 4 strict seconds.'
+  },
+
+  // Intermediate Tier (38 exercises: 26 Home, 12 Gym) | Score: 6.1 - 8.0
+  {
+    id: 'tendon_223',
+    name: 'Flat-Floor Single-Leg Insertional Achilles 3-0-3-0 Raise',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.2,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Unilateral Insertional Achilles Tendon, Calcaneus | Params: 4 Sets × 10 Reps/Leg • Tempo 3-0-3-0 • 75s Rest. Stand on flat floor with fingertips lightly steadied on wall; rise 3s onto single forefoot and descend 3s cleanly to level floor stopping at zero dorsiflexion.'
+  },
+  {
+    id: 'tendon_224',
+    name: 'Silbernagel Phase-3 Quick-Rebound Elastic Calf Hop',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.4,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Achilles Tendon Energy Storage, Gastrocnemius Elastic Recoil | Params: 4 Sets × 12 Rebounds • 75s Rest. Perform crisp pogo-style forefoot rebounds on flat mat minimizing ground contact time while maintaining stiff knees per Silbernagel Phase-3 return-to-sport model.'
+  },
+  {
+    id: 'tendon_225',
+    name: 'Turner-Robling 10s-Rest Inserted Box-Step Calcaneal Drop',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.3,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Femoral Neck BMD, Calcaneus, Tibial Cortex | Params: 3 Sets × 8 Drops (10s Rest Between Drops) • 90s Rest. Step off 30cm box landing solidly with flat heel contact and soft knees; wait 10 full seconds before climbing back up to reset osteocyte sensitivity.'
+  },
+  {
+    id: 'tendon_226',
+    name: 'Kubo 20-Second Single-Leg 45-Degree Quad Tendon Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.5,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Superior Quadriceps Tendon, Patellar Tendon | Params: 4 Sets × 20s Hold/Leg • 75s Rest. Balance on single foot free of wall support at 45° knee flexion with upright torso; hold intense 20s isometric torque per Kubo Young modulus adaptation guidelines.'
+  },
+  {
+    id: 'tendon_227',
+    name: 'Hanging L-Sit Inner-Range Iliopsoas Tendon Isometric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.1,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Iliopsoas Tendon, Lumbar-Pelvic Flexors, Finger Flexors | Params: 4 Sets × 20s Hold • 75s Rest. Hang from doorway pull-up bar with tucked or straight legs held at 95° hip flexion; maintain clean spinal brace conditioning high-load iliopsoas tension.'
+  },
+  {
+    id: 'tendon_228',
+    name: 'Supine Straight-Leg Gracilis Bridge-Abduction Slow Yield',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.8,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Gracilis Tendon, Pes Anserinus Medial Knee Stabilizers | Params: 3 Sets × 10 Reps/Side • Tempo 3-1-3-0 • 60s Rest. Prop working straight heel atop low chair in side-lying bridge; slowly lower bottom hip 3s and press cleanly back using inner-thigh pes tendons.'
+  },
+  {
+    id: 'tendon_229',
+    name: 'Prone Elbow-Plank Rotational Scapular Torsional Bone Brace',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.9,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Humeral Shaft, Thoracic Vertebrae, Serratus Fascia | Params: 3 Sets × 25s Hold/Side • 60s Rest. Hold forearm plank and rotate ribcage 25° toward one side locking bottom shoulder blade tight into protraction, driving Frost torsional bone shear.'
+  },
+  {
+    id: 'tendon_230',
+    name: 'Wall-Decline Straight-Body Triceps Tendon Slow Eccentric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.7,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Distal Triceps Tendon, Olecranon Insertion | Params: 3 Sets × 10 Reps • Tempo 4-1-1-0 • 60s Rest. Place hands narrower than shoulders against sturdy wall/countertop edge; bend elbows smoothly lowering forehead toward thumbs across 4 seconds before pressing out.'
+  },
+  {
+    id: 'tendon_231',
+    name: 'Split-Stance Silent Midfoot Hop-and-Stick Patellar Rebound',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.6,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Patellar & Quadriceps Tendons, Femoral Trabeculae | Params: 4 Sets × 6 Bounds/Leg • 75s Rest. Spring forward from split stance landing softly atop lead midfoot at 45° knee bend; stick 2s dead-still absorbing elastic energy cleanly.'
+  },
+  {
+    id: 'tendon_232',
+    name: 'Knuckle-Pushup Static Quadruped Metacarpal Bone Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.0,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Metacarpal Shafts BMD, Dorsal Carpal Ligaments | Params: 4 Sets × 25s Hold • 60s Rest. Balance high plank on index and middle knuckles atop thin folded mat keeping wrists strictly straight; brace locked elbows transmitting clean distal axial bone strain.'
+  },
+  {
+    id: 'tendon_233',
+    name: 'Kubo 20-Second Seated Wall-Brace Hamstring Origin Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.6,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Proximal Hamstring Tendon, Ischial Origin | Params: 4 Sets × 20s Hold/Leg • 60s Rest. Sit upright on mat with heel wedged firmly against wall base at 35° knee flexion; drive heel backward statically for 20s high-tension tendon stiffness adaptation.'
+  },
+  {
+    id: 'tendon_234',
+    name: 'Doorframe Torsional Palm-Twist Radial-Ulnar Bone Torque',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.5,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Radial & Ulnar Shafts (Frost Torsional Shear), Pronator Teres | Params: 3 Sets × 20s Hold/Arm • 60s Rest. Grip solid vertical doorframe upright at shoulder level with straight elbow; twist forearm maximally inward then outward without slipping.'
+  },
+  {
+    id: 'tendon_235',
+    name: 'Seated Floor-Towel Iliopsoas Overcoming Flexion Isometric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.4,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Iliopsoas Tendon, Lumbar-Pelvic Bone Attachment | Params: 4 Sets × 20s Hold/Leg • 60s Rest. Sit tall looping strong towel over elevated knee at 95° hip flexion while gripping ends beneath chair frame; drive knee upward maximally into immobile strap.'
+  },
+  {
+    id: 'tendon_236',
+    name: 'Medium Band Kneeling Quad-Tendon Superior-Pole 3-0-3-0 HSR',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.2,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Superior Quadriceps Tendon, Rectus Femoris Insertion | Params: 4 Sets × 10 Reps • Tempo 3-0-3-0 • 75s Rest. Anchor medium band behind hips while tall-kneeling upright; hinge slightly back at knees 3s and squeeze quads straight forward 3s without lumbar extension.'
+  },
+  {
+    id: 'tendon_237',
+    name: 'Medium Band Seated Popliteus Internal-Rotation 3-0-3-0 HSR',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.7,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Popliteus Tendon, Posterolateral Knee Ligaments | Params: 3 Sets × 12 Reps/Leg • Tempo 3-0-3-0 • 60s Rest. Anchor medium band laterally at ankle height; rotate working foot inward over 3 seconds and yield smoothly outward over 3 seconds.'
+  },
+  {
+    id: 'tendon_238',
+    name: 'Medium Band Standing Anti-Rotation Frost-Torsion Spine Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.1,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Thoracic-Lumbar Spine BMD, Hip Capsule Torsional Shear | Params: 4 Sets × 25s Hold/Side • 60s Rest. Stand sideways to strongly anchored chest-height band holding handles extended straight ahead; resist rotational recoil forcing spiral vertebral stabilization.'
+  },
+  {
+    id: 'tendon_239',
+    name: 'Medium Band Supine Iliopsoas High-Knee 4s Eccentric Pull',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.9,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Iliopsoas Tendon, Anterior Hip Stabilizers | Params: 3 Sets × 10 Reps/Leg • Tempo 4-1-1-0 • 60s Rest. Lie supine with band anchored behind head around working foot; pull knee cleanly past 90° and lower slowly over 4 seconds keeping pelvis flat.'
+  },
+  {
+    id: 'tendon_240',
+    name: 'Medium Band Bent-Elbow LHB Groove Diagonal Scaption HSR',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.0,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Long-Head Biceps Tendon, Supraspinatus Tendon | Params: 3 Sets × 12 Reps/Arm • Tempo 3-0-3-0 • 60s Rest. Stand atop band holding palm supinated with elbow bent 25°; raise arm smoothly 30° ahead of shoulder plane over 3s and lower 3s cleanly.'
+  },
+  {
+    id: 'tendon_241',
+    name: 'Medium Band Pes-Anserinus Adductor-Sartorius 3-0-3-0 Pull',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.8,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Sartorius, Gracilis & Semitendinosus Tendons (Pes Anserinus) | Params: 3 Sets × 12 Reps/Leg • Tempo 3-0-3-0 • 60s Rest. Stand sideways with band anchored away from working leg; sweep foot diagonally across and upward over 3s and lower smoothly 3s.'
+  },
+  {
+    id: 'tendon_242',
+    name: 'Medium Band Dorsal Wrist-Extension ECU 3-0-3-0 Tendon HSR',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.6,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Extensor Carpi Ulnaris Tendon, Distal Ulnar Groove | Params: 3 Sets × 12 Reps/Arm • Tempo 3-0-3-0 • 60s Rest. Brace forearm neutral over thigh pulling anchored band strictly toward pinky-back side; elevate ulnar wrist 3s and lower 3s.'
+  },
+  {
+    id: 'tendon_243',
+    name: 'Medium 12kg Backpack Flat-Floor Single-Leg Insertional Calf',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.8,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Insertional Achilles Tendon, Calcaneal Bone Density | Params: 4 Sets × 10 Reps/Leg • Tempo 3-0-3-0 • 75s Rest. Wear 12kg pack barefoot on level hardwood floor; rise 3s onto single forefoot and descend 3s cleanly stopping right at level ground contact.'
+  },
+  {
+    id: 'tendon_244',
+    name: 'Heavy 14kg Backpack Kubo 20-Second Split-Squat Quad Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.9,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Lead Quadriceps Tendon, Patellar Tendon, Femur | Params: 4 Sets × 20s Hold/Leg • 90s Rest. Wear 14kg pack descending into deep split squat with front shin angled cleanly forward; sustain motionless 20s Kubo stiffness tension.'
+  },
+  {
+    id: 'tendon_245',
+    name: 'Heavy 16kg Backpack Turner-Robling 10s-Rest Osteogenic March',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.7,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Femoral Neck BMD, Lumbar Spine Trabeculae | Params: 4 Sets × 8 Cycles (10s Rest Per Step) • 90s Rest. Wear snug 16kg pack stepping briskly off 20cm stair block onto flat heel strike; wait 10s between steps maximizing bone modeling rate.'
+  },
+  {
+    id: 'tendon_246',
+    name: 'Heavy 14kg Backpack Cross-Body Offset Hip-Torque Carry',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.6,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Proximal Femur Torsional BMD, Hip Abductor Tendons | Params: 4 Sets × 30m/Side • 75s Rest. Sling heavy 14kg pack strictly over one shoulder while counter-bracing chest square; walk crisply driving diagonal Frost torsional pelvic strain.'
+  },
+  {
+    id: 'tendon_247',
+    name: 'Heavy 15kg Backpack Heel-Elevated Deep Quad-Tendon Squat',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 8.0,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Superior Quadriceps Tendon, Femoral Condyles | Params: 4 Sets × 8 Reps • Tempo 4-1-1-0 • 90s Rest. Elevate heels atop 4cm hardcover books cradling 15kg pack high on chest; sink into full knee flexion across 4s stressing superior patellar pole.'
+  },
+  {
+    id: 'tendon_248',
+    name: 'Medium 10kg Backpack Seated Iliopsoas Knee-Lift 4s Eccentric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.4,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Iliopsoas Tendon, Anterior Pelvic Stabilizers | Params: 3 Sets × 10 Reps/Leg • Tempo 4-1-1-0 • 60s Rest. Sit upright on sturdy bench with 10kg pack strap hooked securely across mid-thigh; lift knee above horizontal and control 4s downward return.'
+  },
+  {
+    id: 'tendon_249',
+    name: 'Leg Extension Machine Kubo 20-Second Mid-Range Quad Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.7,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Superior Quadriceps & Patellar Tendons | Params: 4 Sets × 20s Hold • 90s Rest. Load 70% MVIC stack on leg extension machine; lift pad to 45° knee flexion and sustain strict 20-second static isometric hold per Kubo tendon elasticity research.'
+  },
+  {
+    id: 'tendon_250',
+    name: 'Seated Calf Machine Flat-Block Insertional Achilles 3-0-3-0',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.5,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Insertional Achilles Tendon, Deep Soleus Fascicles | Params: 4 Sets × 10 Reps • Tempo 3-0-3-0 • 75s Rest. Place flat wooden spacer beneath heels on seated calf station ensuring zero heel drop below neutral; execute heavy slow 3s-up/3s-down raises.'
+  },
+  {
+    id: 'tendon_251',
+    name: 'Horizontal Leg-Press Silbernagel Elastic Ankle Rebound',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.6,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Achilles Tendon Hysteresis, Calcaneal Bone Loading | Params: 4 Sets × 12 Rebounds • 90s Rest. Use light-moderate pin stack on horizontal leg press; rebound smoothly off balls of feet through quick rhythmic ankle hops keeping knees near-locked.'
+  },
+  {
+    id: 'tendon_252',
+    name: 'Pec-Deck Machine 3-0-3-0 Pectoralis-Major Tendon HSR',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.3,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Pectoralis Major Tendon, Anterior Humeral Crest | Params: 4 Sets × 10 Reps • Tempo 3-0-3-0 • 75s Rest. Align elbows slightly below shoulder level against pec-deck pads; sweep 3s inward and control 3s eccentric open avoiding excessive shoulder hyperextension.'
+  },
+  {
+    id: 'tendon_253',
+    name: 'Cable Standing Anti-Rotation Pallof Torsional Bone Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.2,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: Lumbar Spine & Pelvic Ring (Frost Torsional Strain) | Params: 4 Sets × 25s Hold/Side • 60s Rest. Stand perpendicular to heavy cable column holding D-handle pressed straight out from sternum; resist rotational pull driving spiral bone-core tension.'
+  },
+  {
+    id: 'tendon_254',
+    name: 'Cable Ankle-Cuff Iliopsoas 3-0-3-0 High-Flexion Pull',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.0,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: Iliopsoas Tendon, Lumbar-Pelvic Stabilizers | Params: 3 Sets × 10 Reps/Leg • Tempo 3-0-3-0 • 60s Rest. Attach ankle cuff to low cable facing away from stack; drive knee smoothly above horizontal over 3s and lower 3s to neutral stance.'
+  },
+  {
+    id: 'tendon_255',
+    name: 'Cable Low-Pulley Pes-Anserinus Diagonal Knee Flexion HSR',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.9,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: Sartorius, Gracilis & Medial Hamstring Tendons | Params: 3 Sets × 12 Reps/Leg • Tempo 3-0-3-0 • 60s Rest. Strap ankle cuff facing diagonally across cable stack; sweep foot inward and backward across 3 seconds keeping pelvis stacked.'
+  },
+  {
+    id: 'tendon_256',
+    name: 'Cable Neutral-Grip LHB Bicipital-Groove 3-0-3-0 Front Raise',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.1,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: Long-Head Biceps Tendon, Anterior Deltoid Insertion | Params: 3 Sets × 10 Reps/Arm • Tempo 3-0-3-0 • 60s Rest. Stand facing away from low pulley gripping rope thumb-up; raise arm 3s forward to shoulder level and lower 3s smoothly without swinging.'
+  },
+  {
+    id: 'tendon_257',
+    name: 'Barbell Moderate Landmine Anti-Rotation Frost-Torsion Press',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.8,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Clavicle, Humerus, Lumbar Torsional BMD | Params: 4 Sets × 8 Reps/Arm • Tempo 3-1-3-0 • 90s Rest. Brace landmine sleeve with single palm at shoulder height; press diagonally upward over 3s while resisting trunk twist, then lower 3s.'
+  },
+  {
+    id: 'tendon_258',
+    name: 'Barbell Moderate Turner-Robling 10s-Rest Cluster Pin Squat',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.9,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Lumbar Spine & Femoral Neck BMD | Params: 4 Sets × 5 Singles (10s Pin Rest Between Reps) • 120s Rest. Set power-rack safety pins at bottom quarter-squat; hoist moderate-heavy barbell explosively, lower onto pins, and wait 10s between reps.'
+  },
+  {
+    id: 'tendon_259',
+    name: 'Barbell Moderate Jefferson-Grip Cross-Stance Femoral-Torque Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 8.0,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Femoral Neck Torsional BMD, Adductor & Spinal Tendons | Params: 4 Sets × 20s Hold/Side • 90s Rest. Straddle loaded Olympic bar with feet offset 45°; lift bar to clean hip lock and sustain 20s static anti-twist spinal-femoral strain.'
+  },
+  {
+    id: 'tendon_260',
+    name: 'EZ-Bar Moderate Standing Narrow-Grip LHB 4-Second Eccentric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.4,
+    equipmentNeeded: 'EZ-Bar',
+    environment: 'Gym',
+    instructions: 'Targets: Long-Head Biceps Tendon, Distal Radial Tuberosity | Params: 4 Sets × 8 Reps • Tempo 4-1-1-0 • 75s Rest. Hold inner grips of loaded cambered bar with scapulae depressed; curl upward cleanly and lower over 4 strict seconds.'
+  },
+
+  // Advanced Tier (25 exercises: 17 Home, 8 Gym) | Score: 8.1 - 9.2
+  {
+    id: 'tendon_261',
+    name: 'Silbernagel Phase-3 Single-Leg Drop-Bound Achilles Rebound',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.8,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Unilateral Achilles Tendon Energy Storage, Calcaneal BMD | Params: 4 Sets × 6 Bounds/Leg • 120s Rest. Drop off 25cm step onto single forefoot and instantly rebound forward/upward with minimal ground contact time per Silbernagel high-load plyometric phase.'
+  },
+  {
+    id: 'tendon_262',
+    name: 'Turner-Robling 10s-Rest Single-Leg 45cm Box Impact Stick',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.9,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Unilateral Femoral Neck BMD, Tibial Trabeculae | Params: 4 Sets × 5 Drops/Leg (10s Rest Between Drops) • 120s Rest. Step off high 45cm platform absorbing vertical landing cleanly on single midfoot; pause 10 full seconds before repeating to maximize osteocyte recovery.'
+  },
+  {
+    id: 'tendon_263',
+    name: 'Kubo 20-Second Single-Leg Pistol Bottom Quad-Tendon Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.7,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Unilateral Quadriceps & Patellar Tendons | Params: 4 Sets × 20s Hold/Leg • 120s Rest. Descend single-legged into deep pistol-squat position holding free leg straight forward; freeze 20s at 80° knee flexion driving maximum tendon stiffness.'
+  },
+  {
+    id: 'tendon_264',
+    name: 'Doorframe Single-Arm L-Hang Scapular-Locked LHB Isometric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.6,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Long-Head Biceps Tendon, Iliopsoas, Finger Pulleys | Params: 4 Sets × 12s Hold/Arm • 120s Rest. Suspend bodyweight from solid doorway bar primarily through one engaged shoulder blade while legs stay tucked at 90°, loading unilateral LHB groove.'
+  },
+  {
+    id: 'tendon_265',
+    name: 'Knuckle-Plank Single-Arm Metacarpal Axial Bone Compression',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.5,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Unilateral Metacarpal & Radial-Ulnar Shafts BMD | Params: 4 Sets × 20s Hold/Arm • 90s Rest. Balance high wide-foot plank on single closed fist atop thin mat with straight locked elbow; sustain intense unilateral forearm axial bone compression.'
+  },
+  {
+    id: 'tendon_266',
+    name: 'Ring-Style Floor Towel Straight-Arm Pec-Tendon Fly Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.4,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Pectoralis Major Tendon, Biceps Long-Head Insertion | Params: 4 Sets × 20s Hold • 90s Rest. Slide hands symmetrically outward across smooth floor atop two towels with barely unlocked elbows; hold wide straight-arm isometric tension.'
+  },
+  {
+    id: 'tendon_267',
+    name: 'Heavy Band Kubo 20-Second Single-Leg Quad-Tendon Lock',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.7,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Unilateral Superior Quadriceps Tendon, Femoral Cortex | Params: 4 Sets × 20s Hold/Leg • 120s Rest. Loop heavy thick band overhead and underfoot into single-leg squat stance; drive upward into 45° partial knee extension holding maximal 20s tension.'
+  },
+  {
+    id: 'tendon_268',
+    name: 'Heavy Band Frost-Torsion Diagonal Woodchop Spinal Bone Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.5,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Thoracic-Lumbar Spine Torsional BMD, Hip Capsule | Params: 4 Sets × 20s Hold/Side • 90s Rest. Anchor heavy thick band high diagonally; pull handles downward across midline with locked straight arms holding peak spiral anti-rotation torque.'
+  },
+  {
+    id: 'tendon_269',
+    name: 'Heavy Band Unilateral Iliopsoas High-Knee 5-Second Eccentric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.4,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Iliopsoas Tendon, Lumbar-Pelvic Bone Attachment | Params: 4 Sets × 8 Reps/Leg • Tempo 5-1-1-0 • 90s Rest. Anchor extra-heavy band behind bench wrapped around elevated knee; flex hip past 100° and resist intense snap across 5s lower.'
+  },
+  {
+    id: 'tendon_270',
+    name: 'Heavy Band Single-Arm LHB Bicipital-Groove 5s Forward Lower',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.3,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Long-Head Biceps Tendon, Anterior Deltoid Insertion | Params: 4 Sets × 8 Reps/Arm • Tempo 5-1-1-0 • 90s Rest. Stand atop thick band gripping thumb-up handle; raise arm straight ahead to shoulder height and fight intense elastic recoil across 5s descent.'
+  },
+  {
+    id: 'tendon_271',
+    name: 'Heavy 24kg Backpack Flat-Floor Single-Leg Insertional Drop',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 9.1,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Unilateral Insertional Achilles Tendon, Calcaneal BMD | Params: 4 Sets × 8 Reps/Leg • Tempo 5-0-1-0 • 120s Rest. Wear 24kg pack barefoot on level hardwood floor; push up bilaterally, shift to one leg, and lower 5s stopping precisely at flat floor contact.'
+  },
+  {
+    id: 'tendon_272',
+    name: 'Heavy 22kg Backpack Kubo 20-Second Single-Leg Pistol Squat',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 9.2,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Unilateral Quadriceps & Patellar Tendons, Femoral Neck | Params: 4 Sets × 20s Hold/Leg • 120s Rest. Wear heavy 22kg pack descending onto working single leg to parallel depth; sustain motionless 20-second Kubo tendon-stiffness hold.'
+  },
+  {
+    id: 'tendon_273',
+    name: 'Heavy 20kg Backpack Silbernagel Quick-Rebound Heel Bounce',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.9,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Achilles Tendon Hysteresis, Tibial-Calcaneal BMD | Params: 4 Sets × 10 Rebounds • 120s Rest. Wear tight 20kg pack performing crisp low-amplitude ankle rebounds on firm mat minimizing knee bend for elastic tendon capacity.'
+  },
+  {
+    id: 'tendon_274',
+    name: 'Heavy 24kg Backpack Offset Single-Shoulder Axial-Torsion March',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 9.0,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Lumbar Spine & Femoral Neck Torsional BMD | Params: 4 Sets × 35m/Side • 120s Rest. Carry heavy 24kg pack draped over single shoulder while walking upright with locked anti-twist ribcage driving severe asymmetric osteogenic strain.'
+  },
+  {
+    id: 'tendon_275',
+    name: 'Heavy 18kg Backpack Heel-Wedged Deep Sissy Quad-Tendon Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.8,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Superior Quadriceps Tendon, Rectus Femoris Insertion | Params: 4 Sets × 25s Hold • 90s Rest. Stand with heels atop 4cm block hugging 18kg pack; shift knees forward leaning torso straight back holding extreme rectus-quad tendon creep.'
+  },
+  {
+    id: 'tendon_276',
+    name: 'Doorframe Kubo 20-Second Maximal Overcoming Quad-Tendon Push',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.2,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Quadriceps & Patellar Tendons, Femoral Shaft | Params: 4 Sets × 20s Max Push • 120s Rest. Wedge back solidly against doorframe jamb opposite steady sofa/wall foot brace at 50° knee flexion; drive maximally through heels for 20s continuous Kubo loading.'
+  },
+  {
+    id: 'tendon_277',
+    name: 'Doorframe Torsional Cross-Brace Radial-Ulnar Max Isometric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.3,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Radial & Ulnar Shafts BMD, Elbow Collateral Ligaments | Params: 4 Sets × 12s Max Torque/Arm • 90s Rest. Grip solid vertical doorframe edge tightly with locked elbow; apply maximal pronation-supination rotational torque into immobile frame.'
+  },
+  {
+    id: 'tendon_278',
+    name: 'Barbell Heavy Turner-Robling 10s-Rest Supra-Pin Axial Cluster',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 9.2,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Peak Lumbar & Femoral Neck BMD, Spinal Erectors | Params: 4 Sets × 4 Singles (>90% 1RM, 10s Rest Per Rep) • 150s Rest. Hoist heavy barbell off mid-squat pins to lockout, return to pins cleanly, and wait 10s between reps restoring osteocyte mechanosensitivity.'
+  },
+  {
+    id: 'tendon_279',
+    name: 'Barbell Heavy Suitcase Single-Arm Torsional-Spine Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 9.1,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Lateral-Torsional Lumbar BMD, Hip Abductor Tendons | Params: 4 Sets × 20s Hold/Side • 120s Rest. Center loaded Olympic barbell beside hip gripping knurling tightly with one hand; hold motionless upright alignment resisting severe lateral-torsional shear.'
+  },
+  {
+    id: 'tendon_280',
+    name: 'Barbell Heavy Heel-Elevated High-Bar 5s Quad-Tendon Squat',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 9.0,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Superior Quadriceps Tendon, Patellar Pole, Spine BMD | Params: 4 Sets × 5 Reps (>80% 1RM) • Tempo 5-2-1-0 • 150s Rest. Elevate heels atop 3cm plates under high-bar squat; lower over 5 strict seconds into deep knee-over-toe flexion pausing 2s deep.'
+  },
+  {
+    id: 'tendon_281',
+    name: 'Barbell Heavy Landmine Single-Leg RDL Torsional-BMD Drive',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.9,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Unilateral Femoral Neck Torsional BMD, PHT | Params: 4 Sets × 6 Reps/Leg • Tempo 4-1-1-0 • 120s Rest. Hold heavy landmine sleeve in contralateral hand balancing on single barely unlocked leg; hinge 4s resisting spiral hip rotation.'
+  },
+  {
+    id: 'tendon_282',
+    name: 'Leg Press Machine Heavy Kubo 20-Second Single-Leg 70-Deg Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.8,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Unilateral Quadriceps & Patellar Tendons | Params: 4 Sets × 20s Hold/Leg • 120s Rest. Lower heavy sled smoothly onto single leg at 70° knee flexion; hold strictly motionless for 20s per Kubo high-load tendon modulus research.'
+  },
+  {
+    id: 'tendon_283',
+    name: 'Standing Calf Machine Heavy Flat-Block Insertional 45s Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.7,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Insertional Achilles Tendon, Calcaneal Trabeculae | Params: 4 Sets × 45s Hold • 120s Rest. Stand on flat solid block beneath heavy shoulder yoke keeping heels level with forefeet (zero dorsiflexion); hold static peak load for 45s.'
+  },
+  {
+    id: 'tendon_284',
+    name: 'Cable Heavy Single-Arm Pallof Split-Stance 20s Torsion Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.5,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: Lumbar Spine & Hip Torsional BMD, Shoulder Capsule | Params: 4 Sets × 20s Hold/Side • 90s Rest. Step sideways in narrow split stance gripping heavy chest-height D-handle with one locked arm; resist violent rotational torque.'
+  },
+  {
+    id: 'tendon_285',
+    name: 'EZ-Bar Heavy Drag-Curl 5-Second Long-Head Biceps Eccentric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.6,
+    equipmentNeeded: 'EZ-Bar',
+    environment: 'Gym',
+    instructions: 'Targets: Long-Head Biceps Tendon, Distal Radial Tuberosity | Params: 4 Sets × 6 Reps • Tempo 5-1-1-0 • 120s Rest. Drag heavy cambered bar smoothly upward along torso keeping elbows pulled behind hips, then lower across brutal 5-second eccentric stretch.'
+  },
+
+  // Elite Tier (15 exercises: 11 Home, 4 Gym) | Score: 9.3 - 10.0 | Strict 1.5 Repetition Protocol Exclusively
+  {
+    id: 'tendon_286',
+    name: 'Heavy 30kg Backpack Flat-Floor Single-Leg Insertional Calf 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.8,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Insertional Achilles Tendon, Calcaneal BMD | Params: 4 Sets × 6 Reps/Leg • 150s Rest. Strict 1.5 Protocol wearing 30kg pack flat on hardwood: lower 5s strictly to level heel touch (zero dorsiflexion), press halfway up, drop back to level touch, then drive tall.'
+  },
+  {
+    id: 'tendon_287',
+    name: 'Heavy 28kg Backpack Heel-Elevated Deep Quad-Tendon Squat 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.9,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Superior Quadriceps Tendon, Femoral Neck BMD | Params: 4 Sets × 5 Reps • 150s Rest. Strict 1.5 Protocol with heels elevated hugging 28kg pack: descend 5s to full knee flexion, rise halfway through peak quad-tendon stretch, drop deep, then lock tall.'
+  },
+  {
+    id: 'tendon_288',
+    name: 'Heavy 26kg Backpack Offset Frost-Torsion Step-Down Drive 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.7,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Unilateral Femoral Neck Torsional BMD, Lumbar Trabeculae | Params: 4 Sets × 5 Reps/Side • 150s Rest. Strict 1.5 Protocol wearing offset 26kg pack atop 35cm box: lower 5s slowly, press halfway up resisting lateral twist, drop back down, and stand tall.'
+  },
+  {
+    id: 'tendon_289',
+    name: 'Heavy 24kg Backpack Single-Leg Silbernagel Rebound Step 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.6,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Achilles Tendon Hysteresis, Calcaneal Bone Stress | Params: 4 Sets × 6 Cycles/Leg • 150s Rest. Strict 1.5 Protocol wearing 24kg pack on single forefoot: drop into deep elastic stretch, rebound halfway swiftly, sink back deep, and drive explosively upright.'
+  },
+  {
+    id: 'tendon_290',
+    name: 'Heavy 28kg Backpack Turner-Robling Rest-Inserted Pin-Step 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.7,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Peak Unilateral Femoral Neck & Tibial BMD | Params: 4 Sets × 4 Cycles/Leg (10s Step Pause) • 150s Rest. Strict 1.5 Protocol wearing 28kg pack stepping onto 40cm box: lower 5s, drive halfway, touch back down, then lock out before 10s mechanosensory reset.'
+  },
+  {
+    id: 'tendon_291',
+    name: 'Full-Lever Single-Arm Knuckle-Plank Radial-Bone Shift 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.6,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Metacarpal & Radial-Ulnar Shafts BMD, Elbow Capsule | Params: 4 Sets × 4 Shifts/Side • 150s Rest. Strict 1.5 Protocol in rigid knuckle plank: shift weight fully onto single locked fist, ease halfway toward center, re-load single arm maximally, and hold.'
+  },
+  {
+    id: 'tendon_292',
+    name: 'Hyper-Advanced Ring-Towel Pec-Major Tendon Fly Hold 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.5,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Pectoralis Major Tendon, Long-Head Biceps Groove | Params: 4 Sets × 5 Reps • 150s Rest. Strict 1.5 Protocol sliding towels outward in wide straight-arm plank: glide 5s deep into stretch, squeeze halfway inward, widen back to max lever, then return tall.'
+  },
+  {
+    id: 'tendon_293',
+    name: 'Single-Arm Doorframe L-Hang Long-Head Biceps Tendon Pull 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.8,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Long-Head Biceps Tendon, Iliopsoas, Finger Flexors | Params: 4 Sets × 4 Reps/Arm • 150s Rest. Strict 1.5 Protocol in single-arm L-hang: engage scapula upward, yield halfway into straight-arm LHB stretch, re-pull halfway, and lower smoothly.'
+  },
+  {
+    id: 'tendon_294',
+    name: 'Max-Tension Band Single-Leg Kubo Quad-Tendon Extension 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.4,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Superior Quadriceps Tendon, Patellar Pole | Params: 4 Sets × 6 Reps/Leg • 120s Rest. Strict 1.5 Protocol against max-tension band overhead/underfoot: lower 5s to 75° flexion, drive halfway to 40° Kubo peak angle, drop back deep, and lock out.'
+  },
+  {
+    id: 'tendon_295',
+    name: 'Max-Tension Band Frost-Torsion Anti-Rotation Trunk Press 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.3,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Lumbar Spine & Pelvic Torsional BMD | Params: 4 Sets × 6 Reps/Side • 120s Rest. Strict 1.5 Protocol pressing max-tension side-anchored band: extend arms fully forward, yield halfway toward chest fighting spiral snap, re-extend, and control 5s return.'
+  },
+  {
+    id: 'tendon_296',
+    name: 'Maximal Doorframe-Brace Torsional Radial-Ulnar Bone Lock 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.4,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Radial & Ulnar Cortical BMD, Interosseous Membrane | Params: 4 Sets × 4 Cycles/Arm • 150s Rest. Strict 1.5 Protocol gripping solid doorframe upright: ramp 6s maximal inward pronation torque, reverse halfway to neutral grip, re-ramp 6s maximally, and release.'
+  },
+  {
+    id: 'tendon_297',
+    name: 'Ultra-Heavy Barbell Suitcase Torsional Rack-Pin Deadlift 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 10.0,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Peak Lumbar & Femoral Neck Torsional BMD, Grip Tendons | Params: 4 Sets × 4 Reps/Side (>85% 1RM) • 180s Rest. Strict 1.5 Protocol hoisting offset side-barbell from rack pins: stand tall, lower 5s halfway to knee, drive back upright, and lower 5s to pins.'
+  },
+  {
+    id: 'tendon_298',
+    name: 'Ultra-Heavy Seated Calf Flat-Block Insertional Achilles 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.8,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Insertional Achilles Tendon, Deep Soleus Fascicles | Params: 4 Sets × 6 Reps • 150s Rest. Strict 1.5 Protocol on seated calf flat block (zero dorsiflexion): lower 5s cleanly to flat stop, lift halfway, lower back to flat block, then press to full peak.'
+  },
+  {
+    id: 'tendon_299',
+    name: 'Heavy Cable Split-Stance Frost-Torsion Iliopsoas Drive 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.5,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: Iliopsoas Tendon, Lumbar-Pelvic Torsional BMD | Params: 4 Sets × 6 Reps/Side • 120s Rest. Strict 1.5 Protocol driving diagonally weighted low-cable ankle cuff past 90° hip flexion: pull high, yield halfway against torsional recoil, re-pull, and lower 5s.'
+  },
+  {
+    id: 'tendon_300',
+    name: 'Heavy 45kg EZ-Bar Drag-Curl Long-Head Biceps Eccentric 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.7,
+    equipmentNeeded: 'EZ-Bar',
+    environment: 'Gym',
+    instructions: 'Targets: Long-Head Biceps Tendon, Distal Biceps Insertion | Params: 4 Sets × 5 Reps • 150s Rest. Strict 1.5 Protocol dragging heavy 45kg cambered bar along torso: lower 5s halfway down into shoulder-extension LHB stretch, re-curl firmly, and lower 5s to full length.'
+  },
+
+  // ============================================================================
+  // BATCH 4 (tendon_301 - tendon_400): 100 Distinct Exercises (70 Home / 30 Gym)
+  // ============================================================================
+
+  // Beginner Tier (22 exercises: 16 Home, 6 Gym) | Score: 4.0 - 6.0
+  {
+    id: 'tendon_301',
+    name: 'Sinaki Prone Thoracic Back-Extensor Anti-Kyphosis Lift',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.5,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Thoracic Erector Spinae, Anterior Thoracic Vertebrae | Params: 3 Sets × 12 Reps • Tempo 3-2-3-0 • 60s Rest. Lie prone with hands tucked behind lower back and neck neutral; gently elevate upper chest 5cm off mat holding 2s to strengthen thoracic extensors against kyphotic compression (Sinaki).'
+  },
+  {
+    id: 'tendon_302',
+    name: 'FHL Great-Toe Edge-Press Medial Malleolus Isometric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.3,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Flexor Hallucis Longus Tendon, Knot of Henry | Params: 3 Sets × 30s Hold/Foot • 45s Rest. Stand with ball of big toe resting atop thin hardcover edge; press hallux firmly downward into book holding steady static FHL tension without ankle rolling.'
+  },
+  {
+    id: 'tendon_303',
+    name: 'Vainionpaa Low-Threshold Two-Foot Heel-Drop Osteo Pulse',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.4,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Femoral Neck Trabeculae, L1 Lumbar Cortex | Params: 3 Sets × 10 Pulses • 60s Rest. Rise gently onto balls of both feet on level carpet and drop simultaneously onto flat heels with subtle osteogenic impact well within safe beginner ground-reaction range (Vainionpaa).'
+  },
+  {
+    id: 'tendon_304',
+    name: 'Pectoralis Minor Doorway Coracoid Enthesis Eccentric Glide',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.2,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Pectoralis Minor Coracoid Enthesis, Anterior Scapula | Params: 3 Sets × 10 Reps/Side • Tempo 3-2-3-0 • 45s Rest. Brace open forearm at 115° elevation against doorway frame; step gently forward 3s lengthening pectoralis minor tendon then press lightly back 3s.'
+  },
+  {
+    id: 'tendon_305',
+    name: 'Supine Deep-Six Hip External-Rotator Enthesis Isometric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.6,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Piriformis & Obturator Internus Trochanteric Entheses | Params: 3 Sets × 30s Hold/Side • 45s Rest. Lie supine with hips and knees bent 90° and feet stacked beside wall; press outer edge of top ankle lightly outward against wall holding neutral pelvis.'
+  },
+  {
+    id: 'tendon_306',
+    name: 'Standing Lateral Ankle ATFL-Stabilizing Single-Leg Toe Balance',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.7,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Calcaneofibular Ligament, Peroneus Tertius Tendon | Params: 3 Sets × 30s Hold/Foot • 45s Rest. Stand barefoot on single foot near wall for safety; grip floor gently with outer forefoot rays stabilizing lateral ankle entheses without pronation collapse.'
+  },
+  {
+    id: 'tendon_307',
+    name: 'Seated Great-Toe Towel-Curl Plantar-Plate FHL Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.1,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: FHL Tendon, First Proximal Phalanx Enthesis | Params: 3 Sets × 25s Hold/Foot • 45s Rest. Sit tall barefoot gripping small flat hand towel strictly beneath big toe and second toe; sustain steady flexor hallucis longus contraction.'
+  },
+  {
+    id: 'tendon_308',
+    name: 'Prone Forearm Sphinx Thoracolumbar Fascia Gentle Extension',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.8,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Thoracolumbar Fascia, Lumbar Interspinous Ligaments | Params: 3 Sets × 30s Hold • 60s Rest. Rest prone atop forearms beneath shoulders; draw elbows gently toward hips lengthening thoracic spine forward under mild anterior vertebral offloading.'
+  },
+  {
+    id: 'tendon_309',
+    name: 'Seated Manual Pronator-Quadratus DRUJ Wrist-Brace Isometric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.3,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Distal Radio-Ulnar Joint (DRUJ), Pronator Quadratus Enthesis | Params: 3 Sets × 25s Hold/Arm • 45s Rest. Tuck elbow to ribs with palm facing opposite knee; cup opposite hand smoothly around distal forearm applying gentle static rotational stabilization.'
+  },
+  {
+    id: 'tendon_310',
+    name: 'Supine Bent-Knee Pelvic-Floor & Pubic-Enthesis Brace',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.2,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Pubic Symphysis Fibrocartilage, Linea Alba Enthesis | Params: 3 Sets × 30s Hold • 45s Rest. Lie supine with knees bent and palms resting flat across inner knees; gently brace lower abdominal-pelvic ring while resisting subtle outward knee flare.'
+  },
+  {
+    id: 'tendon_311',
+    name: 'Wall-Press Anconeus Posterolateral Elbow Stabilization Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 4.4,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Anconeus Tendon, Lateral Ulnar Collateral Ligament | Params: 3 Sets × 30s Hold/Arm • 45s Rest. Stand sideways to wall with elbow bent 30°; press pinky edge of clenched fist laterally into wall pad holding crisp posterolateral elbow stability.'
+  },
+  {
+    id: 'tendon_312',
+    name: 'Light Band Prone FHL Great-Toe Plantarflexion Slow Lower',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.2,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Flexor Hallucis Longus Tendon, Hallux Sesamoids | Params: 3 Sets × 12 Reps/Foot • Tempo 4-1-1-0 • 45s Rest. Loop light band strictly under big toe pad holding ends in hand with knee straight; point big toe downward cleanly and yield slowly 4s.'
+  },
+  {
+    id: 'tendon_313',
+    name: 'Light Band Seated Deep Hip External-Rotator 3-0-3-0 Turnout',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.3,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Piriformis, Gemelli & Obturator Trochanteric Entheses | Params: 3 Sets × 12 Reps • Tempo 3-0-3-0 • 45s Rest. Sit tall atop bench with light loop band above knees; press knees outward 3s pivoting hips smoothly and control 3s return.'
+  },
+  {
+    id: 'tendon_314',
+    name: 'Light Band Sinaki Seated Thoracic Row Spine-Extensor Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.4,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Thoracic Vertebral Bodies, Rhomboid-Trapezius Entheses | Params: 3 Sets × 30s Hold • 60s Rest. Anchor light band ahead at sternum level sitting upright; draw shoulder blades cleanly back holding upright anti-kyphotic thoracic alignment.'
+  },
+  {
+    id: 'tendon_315',
+    name: 'Light 5kg Backpack Sinaki Prone Thoracic Spine Lift',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.8,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Thoracic Back Extensors, Anterior Vertebral Bone Density | Params: 3 Sets × 10 Reps • Tempo 3-2-3-0 • 60s Rest. Wear snug 5kg pack high across shoulder blades lying prone; raise upper chest smoothly 3s, hold 2s high, and lower 3s per Sinaki spinal protection model.'
+  },
+  {
+    id: 'tendon_316',
+    name: 'Light 6kg Backpack Great-Toe FHL Slow Heel-Press Raise',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.9,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: FHL Tendon, First Metatarsal Head BMD | Params: 3 Sets × 12 Reps • Tempo 3-1-3-0 • 60s Rest. Wear snug 6kg pack standing with big toes pressed solidly atop thin edge; drive through great-toe pads rising smoothly 3s and descending 3s.'
+  },
+  {
+    id: 'tendon_317',
+    name: 'Back Extension Machine Sinaki Light Thoracic Spine Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.5,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Thoracic Erector Spinae, Vertebral BMD | Params: 4 Sets × 25s Hold • 60s Rest. Sit upright on lumbar-thoracic extension machine under light pin load; press upper back pad softly into neutral thoracic extension holding 25s without hyperextension.'
+  },
+  {
+    id: 'tendon_318',
+    name: 'Seated Row Machine Light Scapular-Retraction Rhomboid Enthesis',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.4,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Rhomboid Major & Lower Trapezius Medial Border Entheses | Params: 3 Sets × 30s Hold • 60s Rest. Brace chest against machine pad holding neutral handles retracted smoothly beside ribcage; sustain calm scapular enthesis tension.'
+  },
+  {
+    id: 'tendon_319',
+    name: 'Cable Standing Light Teres-Major Straight-Arm Lat Enthesis',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.3,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: Teres Major & Latissimus Humeral Crest Entheses | Params: 3 Sets × 30s Hold • 60s Rest. Face high cable stack gripping straight bar with barely unlocked elbows at 45° forward angle; depress scapulae holding steady humeral insertion tension.'
+  },
+  {
+    id: 'tendon_320',
+    name: 'Cable Seated Light Pronator-Quadratus DRUJ Neutral Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.6,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: Distal Radio-Ulnar Ligaments, Pronator Quadratus | Params: 3 Sets × 25s Hold/Arm • 60s Rest. Brace forearm across bench gripping light cable strap wrapped around wrist thumb-side; resist gentle outward twist keeping neutral DRUJ joint.'
+  },
+  {
+    id: 'tendon_321',
+    name: 'Empty Barbell Zercher-Crook Thoracic Anti-Kyphosis Brace',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 5.9,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Thoracic Vertebral Bodies, Clavicular Girdle, Biceps Tendons | Params: 3 Sets × 25s Hold • 75s Rest. Stand tall inside power rack cradling empty 20kg barbell snug in elbow crooks against sternum; pull thoracic spine proudly tall against forward slump.'
+  },
+  {
+    id: 'tendon_322',
+    name: 'Light 10kg EZ-Bar Prone Bench Thoracic Row Spine Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Beginner',
+    scientificEffectivenessScore: 6.0,
+    equipmentNeeded: 'EZ-Bar',
+    environment: 'Gym',
+    instructions: 'Targets: Thoracic Spinal Extensors, Humeral & Scapular Entheses | Params: 3 Sets × 10 Reps • Tempo 3-2-3-0 • 60s Rest. Lie chest-down across 30° incline bench gripping 10kg EZ-bar pronated; row cleanly upward squeezing thoracic extensors 2s high and lower 3s.'
+  },
+
+  // Intermediate Tier (38 exercises: 26 Home, 12 Gym) | Score: 6.1 - 8.0
+  {
+    id: 'tendon_323',
+    name: 'FHL Single-Foot Big-Toe Block 3-0-3-0 Plantar Raise',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.2,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Flexor Hallucis Longus Tendon, Knot of Henry Excursion | Params: 4 Sets × 10 Reps/Foot • Tempo 3-0-3-0 • 75s Rest. Stand single-legged with lesser four toes off 3cm block and big toe solidly planted atop block; lift heel 3s upward and lower 3s isolating FHL glide.'
+  },
+  {
+    id: 'tendon_324',
+    name: 'Vainionpaa Multidirectional Star-Hop Osteogenic Stick',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.5,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Femoral Neck BMD, Hip & L1 Vertebral Cortex | Params: 4 Sets × 8 Hops • 75s Rest. Bound radially along 5 clock angles (forward, diagonal, lateral) landing squarely on midfoot-to-heel exceeding 3.9g osteogenic acceleration threshold per Vainionpaa trial.'
+  },
+  {
+    id: 'tendon_325',
+    name: 'Sinaki Quadruped Opposite-Arm-Leg Thoracic Spine Endurance',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.8,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Thoracic Multifidus, Erector Spinae & Posterior Rib Entheses | Params: 4 Sets × 25s Hold/Side • 60s Rest. Kneel quadruped extending opposite arm overhead and heel horizontally back; lock neutral thoracic arch counteracting anterior vertebral shear.'
+  },
+  {
+    id: 'tendon_326',
+    name: 'Side-Lying TFL-Iliotibial Crest 3-0-3-0 Enthesis Control',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.9,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Tensor Fasciae Latae Iliac Enthesis, ITB Gerdy Tubercle | Params: 3 Sets × 12 Reps/Side • Tempo 3-0-3-0 • 60s Rest. Lie sideways with bottom knee bent and top leg angled 15° forward; lift 3s smoothly and lower 3s avoiding trochanteric snapping.'
+  },
+  {
+    id: 'tendon_327',
+    name: 'Single-Leg Heel-Pivot Deep Hip External-Rotator Bridge',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.1,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Deep Hip External Rotators, Sacrotuberous Ligament | Params: 3 Sets × 10 Reps/Side • Tempo 3-1-3-0 • 60s Rest. Lie supine with working foot planted slightly wide and knee angled out 25°; drive hips tall rotating torso slightly toward stance hip.'
+  },
+  {
+    id: 'tendon_328',
+    name: 'Doorway Coracoid Pec-Minor Straight-Arm Wall-Push Glide',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.7,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Pectoralis Minor Coracoid Enthesis, Serratus Fascia | Params: 3 Sets × 10 Reps/Side • Tempo 3-2-3-0 • 60s Rest. Anchor open palm overhead at 135° on doorway frame; lean smoothly forward 3s stretching coracoid tendon then press palm firmly back 3s.'
+  },
+  {
+    id: 'tendon_329',
+    name: 'Inverted Pike Toe-Tip First-Ray Metatarsal Axial Load',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.3,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: First Metatarsal Shaft BMD, Sesamoid Bones, FHL Tendon | Params: 4 Sets × 20s Hold • 75s Rest. Pike hips skyward in inverted V-stance rising strictly onto big-toe balls rather than heels; hold clean axial forefoot compression.'
+  },
+  {
+    id: 'tendon_330',
+    name: 'Half-Kneeling Thoracic-Extension Wall-Press Spine Brace',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.6,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Thoracolumbar Junction, Iliopsoas & Spinal Ligaments | Params: 3 Sets × 25s Hold/Side • 60s Rest. Kneel sideways beside wall pressing overhead back-hand into wall while keeping front shin vertical; drive upright thoracic extension.'
+  },
+  {
+    id: 'tendon_331',
+    name: 'Diagonal Counter-Hop Ankle Lateral-Ligament Stick',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.6,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Calcaneofibular Ligament, Peroneus Tertius, Femoral Neck | Params: 4 Sets × 6 Hops/Leg • 75s Rest. Hop diagonally 45° outward onto single outside foot absorbing lateral deceleration silently with stacked ankle-knee alignment; hold 2s.'
+  },
+  {
+    id: 'tendon_332',
+    name: 'Forearm Side-Plank Anconeus Elbow-Capsule Axial Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.0,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Anconeus Tendon, Lateral Ulnar Collateral Complex | Params: 4 Sets × 25s Hold/Side • 60s Rest. Hold elevated side plank balancing cleanly on forearm with elbow flexed 75° rather than 90°; press pinky-side forearm firmly into mat.'
+  },
+  {
+    id: 'tendon_333',
+    name: 'Seated Floor-Strap FHL Great-Toe Overcoming Flexion',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.5,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Flexor Hallucis Longus Tendon, Medial Calcaneal Tunnel | Params: 4 Sets × 15s Max Hold/Foot • 60s Rest. Loop sturdy non-stretch strap directly under great toe pad pulling upward with hands while flexing big toe maximally downward.'
+  },
+  {
+    id: 'tendon_334',
+    name: 'Doorway-Frame Teres-Major Downward Overcoming Press',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.4,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Teres Major Humeral Enthesis, Scapular Axillary Border | Params: 4 Sets × 15s Max Hold/Arm • 60s Rest. Stand inside doorway pressing straight-arm hand heel downward into lower side-latch or chair rail at 40° arm angle; drive hard shoulder depression.'
+  },
+  {
+    id: 'tendon_335',
+    name: 'Supine Wall-Foot Deep Hip-Rotator Isometric Drive',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.6,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Piriformis, Obturator Internus & Posterior Hip Capsule | Params: 4 Sets × 20s Hold/Side • 60s Rest. Lie on side with hips bent 75° and top outer knee pressed solidly into solid wall; drive maximal external hip rotation into immobile wall.'
+  },
+  {
+    id: 'tendon_336',
+    name: 'Medium Band Single-Toe FHL 3-0-3-0 Plantarflexion HSR',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.2,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Flexor Hallucis Longus Tendon, Knot of Henry | Params: 4 Sets × 12 Reps/Foot • Tempo 3-0-3-0 • 60s Rest. Anchor medium band overhead around hallux pad sitting upright; press big toe 3s downward and return 3s smoothly without curling lesser toes.'
+  },
+  {
+    id: 'tendon_337',
+    name: 'Medium Band Sinaki Seated Thoracic Band Pull-Apart HSR',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.8,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Thoracic Extensors, Rhomboid & Trapezius Entheses | Params: 4 Sets × 10 Reps • Tempo 3-2-3-0 • 60s Rest. Hold taut medium band straight ahead at shoulder height; pull wide 3s driving thoracic chest tall, pause 2s pinched, and return 3s.'
+  },
+  {
+    id: 'tendon_338',
+    name: 'Medium Band Prone Hip Internal-External Capsule 3-0-3-0',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.1,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Deep Hip Capsular Rotators, Femoral Neck Periosteum | Params: 3 Sets × 12 Reps/Side • Tempo 3-0-3-0 • 60s Rest. Lie prone with working knee bent 90° and band anchored medially around ankle; sweep foot 3s outward and control 3s return.'
+  },
+  {
+    id: 'tendon_339',
+    name: 'Medium Band Standing TFL-ITB Lateral Diagonal Hip Sweep',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.9,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: TFL Iliac-Crest Enthesis, Gerdy Tubercle Tendon | Params: 3 Sets × 12 Reps/Leg • Tempo 3-0-3-0 • 60s Rest. Anchor band diagonally behind opposite heel; sweep working straight leg forward-outward 30° across 3s and lower 3s.'
+  },
+  {
+    id: 'tendon_340',
+    name: 'Medium Band Seated DRUJ Pronation-Supination Tight Brace',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.0,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Distal Radio-Ulnar Joint Ligaments, TFCC Complex | Params: 3 Sets × 12 Reps/Arm • Tempo 3-0-3-0 • 60s Rest. Anchor medium band sideways pulling forearm strap into supination; rotate palm smoothly inward over 3s and control 3s return.'
+  },
+  {
+    id: 'tendon_341',
+    name: 'Medium Band Straight-Arm Teres-Major Lat Enthesis Pull',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.3,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Teres Major & Latissimus Humeral Insertion | Params: 4 Sets × 10 Reps • Tempo 3-0-3-0 • 75s Rest. Anchor medium band high overhead in doorway; sweep straight arms downward to hips over 3s emphasizing teres-major rib-pinch and yield 3s up.'
+  },
+  {
+    id: 'tendon_342',
+    name: 'Medium Band Fifth-Metatarsal Peroneus-Tertius Dorsal Sweep',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.7,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Peroneus Tertius Tendon, Fifth Metatarsal Base Enthesis | Params: 3 Sets × 12 Reps/Foot • Tempo 3-0-3-0 • 60s Rest. Loop band diagonally downward-inward across outer forefoot edge; pull pinky-toe edge upward-outward 3s and lower 3s.'
+  },
+  {
+    id: 'tendon_343',
+    name: 'Medium 12kg Backpack Sinaki Prone Bench Thoracic Lift',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.8,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Thoracic Spine BMD, Vertebral Compression Defense | Params: 4 Sets × 10 Reps • Tempo 3-2-3-0 • 75s Rest. Lie chest-supported across ottoman wearing snug 12kg pack high over upper back; extend thoracic spine cleanly 3s, pause 2s, and lower 3s.'
+  },
+  {
+    id: 'tendon_344',
+    name: 'Heavy 14kg Backpack Vainionpaa Box-Step Multi-Hop Stick',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.9,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Femoral Neck >4g Multidirectional BMD Impact | Params: 4 Sets × 6 Drops • 90s Rest. Wear tight 14kg pack dropping from 25cm platform into alternating diagonal forefoot-to-heel sticks absorbing crisp osteogenic impulse.'
+  },
+  {
+    id: 'tendon_345',
+    name: 'Heavy 15kg Backpack Single-Leg Big-Toe FHL Heel Raise',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.7,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Flexor Hallucis Longus Tendon, First-Ray Metatarsal BMD | Params: 4 Sets × 10 Reps/Foot • Tempo 3-0-3-0 • 75s Rest. Wear 15kg pack with single big toe perched solidly on 3cm block; execute slow 3s-up/3s-down heel lifts driving FHL hypertrophy.'
+  },
+  {
+    id: 'tendon_346',
+    name: 'Heavy 16kg Backpack Cossack-Side Step TFL-ITB Slow Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.6,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Iliotibial Crest Enthesis, Lateral Femoral Cortex | Params: 4 Sets × 20s Hold/Side • 75s Rest. Cradle 16kg pack stepping laterally into wide 45° side-squat keeping trail leg locked straight; sustain lateral hip-iliac enthesis tension.'
+  },
+  {
+    id: 'tendon_347',
+    name: 'Heavy 14kg Backpack Thoracic-Hug Good-Morning Spine Brace',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 8.0,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Thoracolumbar Fascia, Posterior Vertebral Trabeculae | Params: 4 Sets × 10 Reps • Tempo 4-1-2-0 • 90s Rest. Hug 14kg pack high against upper sternum; hinge hips 35° backward across 4s holding rigid unrounded thoracic back extensors.'
+  },
+  {
+    id: 'tendon_348',
+    name: 'Medium 12kg Backpack Deep-Rotator Clamshell Hip Bridge',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.4,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Deep Hip External Rotator Entheses, Pelvic Ring | Params: 3 Sets × 10 Reps/Side • Tempo 3-1-3-0 • 75s Rest. Side-lying with knees bent 60° and 12kg pack resting atop outer thigh; lift hip smoothly while opening top knee in synchronized external rotation.'
+  },
+  {
+    id: 'tendon_349',
+    name: 'Roman-Chair Thoracic-Focus Sinaki 3-0-3-0 Spine Extension',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.8,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Thoracic Vertebral BMD, Multifidus Entheses | Params: 4 Sets × 10 Reps • Tempo 3-0-3-0 • 90s Rest. Position Roman-chair pad slightly lower below hip crease holding light weight plate at sternum; articulate upright thoracic extension smoothly.'
+  },
+  {
+    id: 'tendon_350',
+    name: 'Seated Row Machine 3-0-3-0 Scapular-Enthesis HSR Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.5,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Rhomboid & Middle Trapezius Entheses | Params: 4 Sets × 10 Reps • Tempo 3-0-3-0 • 75s Rest. Pull heavy-slow wide neutral handles over 3s into full scapular retraction against chest pad and release smoothly across 3s.'
+  },
+  {
+    id: 'tendon_351',
+    name: 'Standing Calf Station Big-Toe FHL Block 3-0-3-0 Raise',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.6,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Flexor Hallucis Longus Tendon, First-Ray Plantar BMD | Params: 4 Sets × 10 Reps • Tempo 3-0-3-0 • 75s Rest. Position thin wooden block under big-toe balls inside standing calf machine; raise 3s high and lower 3s targeting FHL tendon hypertrophy.'
+  },
+  {
+    id: 'tendon_352',
+    name: 'Rotary Torso Machine 3-0-3-0 Iliac-Oblique Enthesis HSR',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.3,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: External Oblique Iliac-Crest Enthesis, Lumbar Ring | Params: 4 Sets × 10 Reps/Side • Tempo 3-0-3-0 • 75s Rest. Lock knees solidly against lower pad; rotate trunk cleanly across 3s and control 3s eccentric recoil stimulating iliac-spine entheses.'
+  },
+  {
+    id: 'tendon_353',
+    name: 'Cable Seated Deep-Hip External-Rotator 3-0-3-0 Pull',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.2,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: Piriformis & Obturator Internus Trochanteric Entheses | Params: 3 Sets × 12 Reps/Leg • Tempo 3-0-3-0 • 60s Rest. Sit tall on bench with low cable cuff strapped above ankle; pivot shin smoothly inward 3s driving external femoral rotation and return 3s.'
+  },
+  {
+    id: 'tendon_354',
+    name: 'Cable High-Pulley Teres-Major Unilateral Sweeping HSR',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.1,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: Teres Major & Posterior Axillary Fold Tendon | Params: 4 Sets × 10 Reps/Arm • Tempo 3-0-3-0 • 60s Rest. Stand sideways to high cable holding D-handle with locked elbow; sweep arm 3s downward toward outer hip and glide smoothly overhead 3s.'
+  },
+  {
+    id: 'tendon_355',
+    name: 'Cable Low-Pulley TFL-ITB Diagonal Hip-Flexion Pull',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.0,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: TFL Iliac Crest & Lateral Femoral Condyle Enthesis | Params: 3 Sets × 12 Reps/Leg • Tempo 3-0-3-0 • 60s Rest. Strap ankle cuff facing diagonally away from low pulley; lift straight leg forward-outward 3s and control 3s eccentric return.'
+  },
+  {
+    id: 'tendon_356',
+    name: 'Cable Chest-Height Anconeus-Elbow Extension Stabilizer',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 6.9,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: Anconeus & Lateral Ulnar Collateral Ligament | Params: 3 Sets × 12 Reps/Arm • Tempo 3-0-3-0 • 60s Rest. Brace elbow sideways to chest-height pulley gripping neutral rope end; extend forearm cleanly over 3s resisting lateral joint torque.'
+  },
+  {
+    id: 'tendon_357',
+    name: 'Barbell Moderate Thoracic-Focus Good-Morning BMD Brace',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.9,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Thoracic-Lumbar Vertebrae, Posterior Chain Entheses | Params: 4 Sets × 8 Reps • Tempo 4-1-1-0 • 90s Rest. Set barbell moderately low on rear deltoids; hinge hips 4s forward while actively arching thoracic extensors against forward collapse.'
+  },
+  {
+    id: 'tendon_358',
+    name: 'Barbell Moderate Pendlay-Pause Rhomboid-Thoracic Row',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.7,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Thoracic Spine Anti-Kyphosis, Scapular Entheses | Params: 4 Sets × 8 Reps • Tempo 3-2-1-0 • 90s Rest. Set torso horizontal above barbell; pull bar crisply to lower sternum, pause 2s holding rigid thoracic extension, and lower cleanly 3s.'
+  },
+  {
+    id: 'tendon_359',
+    name: 'Barbell Moderate Split-Stance Axle-Hold Hip-Capsule Brace',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 8.0,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Femoral Neck BMD, Pelvic Ring & Hip Capsule | Params: 4 Sets × 20s Hold/Side • 90s Rest. Hold loaded barbell in long split stance just above knee level; brace square hips under static asymmetric axial femoral torque.'
+  },
+  {
+    id: 'tendon_360',
+    name: 'EZ-Bar Moderate Seated Overhead Anconeus 4-Second Lower',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Intermediate',
+    scientificEffectivenessScore: 7.4,
+    equipmentNeeded: 'EZ-Bar',
+    environment: 'Gym',
+    instructions: 'Targets: Anconeus & Distal Triceps Lateral Expansion | Params: 3 Sets × 10 Reps • Tempo 4-1-1-0 • 75s Rest. Hold narrow outer grip of cambered EZ-bar seated upright; allow elbows to track slightly outward lowering 4s behind head before locking cleanly.'
+  },
+
+  // Advanced Tier (25 exercises: 17 Home, 8 Gym) | Score: 8.1 - 9.2
+  {
+    id: 'tendon_361',
+    name: 'Vainionpaa 50cm Multi-Directional Tuck-Drop Stick',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.9,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Peak Femoral Neck & L1 BMD (>5g Impact Threshold) | Params: 4 Sets × 5 Drops • 120s Rest. Step off high 50cm platform into multidirectional athletic quarter-squat sticks absorbing high gravitational deceleration silently across 3s freeze.'
+  },
+  {
+    id: 'tendon_362',
+    name: 'Sinaki Elevated Prone Thoracic-Arch 30-Second BMD Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.6,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Upper Thoracic Extensor Torque, Vertebral Fracture Defense | Params: 4 Sets × 30s Hold • 90s Rest. Lie prone across sturdy table with torso cantilevered free from waist up and hands locked behind crown; hold strong horizontal thoracic extension.'
+  },
+  {
+    id: 'tendon_363',
+    name: 'Single-Leg Great-Toe FHL Elevated Step 5-Second Drop',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.7,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Unilateral FHL Tendon, Knot of Henry Eccentric Capacity | Params: 4 Sets × 8 Reps/Foot • Tempo 5-0-1-0 • 90s Rest. Place single big toe pad atop 5cm step block keeping lesser toes clear; rise bilaterally and lower single heel over 5s.'
+  },
+  {
+    id: 'tendon_364',
+    name: 'Single-Arm Doorframe Teres-Major Straight-Arm Pull Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.5,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Teres Major Humeral Enthesis, Scapular Depression | Params: 4 Sets × 15s Hold/Arm • 90s Rest. Grip high overhead doorway bar with one straight arm leaning torso back at 45°; pull shoulder blade sharply down holding high-lever lat-teres tension.'
+  },
+  {
+    id: 'tendon_365',
+    name: 'Elevated-Foot Side-Plank TFL-ITB Iliac Enthesis Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.8,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Long-Lever TFL/ITB Enthesis, Lateral Hip Capsule | Params: 4 Sets × 25s Hold/Side • 90s Rest. Prop bottom foot atop 40cm bench in full side plank lifting top straight leg slightly high; hold long-lever lateral iliac-femoral torque.'
+  },
+  {
+    id: 'tendon_366',
+    name: 'Pike-Handstand Anconeus & Olecranon Tip Axial Bone Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.4,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Distal Humerus, Anconeus, Radial-Ulnar Head BMD | Params: 4 Sets × 25s Hold • 90s Rest. Elevate feet atop sofa in deep pike handstand with elbows bent precisely 15°; sustain intense posterolateral elbow & bone axial load.'
+  },
+  {
+    id: 'tendon_367',
+    name: 'Heavy Band Sinaki Thoracic Extension 5-Second Eccentric',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.6,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Thoracic Back Extensors, Anterior Vertebral Protection | Params: 4 Sets × 8 Reps • Tempo 5-2-1-0 • 90s Rest. Loop extra-heavy thick band beneath feet and behind upper back while standing tall; hinge cleanly and resist 5s thoracic flexion snap.'
+  },
+  {
+    id: 'tendon_368',
+    name: 'Heavy Band Single-Foot FHL Great-Toe 5-Second Yield',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.5,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Flexor Hallucis Longus Tendon, Medial Calcaneal Tunnel | Params: 4 Sets × 10 Reps/Foot • Tempo 5-1-1-0 • 90s Rest. Anchor heavy thick band firmly beneath great toe pad holding extreme upward tension; press down cleanly and yield slowly 5s.'
+  },
+  {
+    id: 'tendon_369',
+    name: 'Heavy Band Deep-Hip External-Rotator 5-Second Turnout',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.4,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Deep Hip Rotator Entheses, Greater Trochanter | Params: 4 Sets × 8 Reps/Leg • Tempo 5-1-1-0 • 90s Rest. Anchor heavy band laterally pulling flexed knee inward in supine 90-90 hook-lying; turn hip forcefully outward and resist 5s collapse.'
+  },
+  {
+    id: 'tendon_370',
+    name: 'Heavy Band Unilateral Teres-Major Diagonal Pull Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.3,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Teres Major & Latissimus Humeral Crest Enthesis | Params: 4 Sets × 20s Hold/Arm • 90s Rest. Anchor heavy thick band high in doorway; sweep single straight arm downward across hip crest holding peak isometric contraction.'
+  },
+  {
+    id: 'tendon_371',
+    name: 'Heavy 24kg Backpack Vainionpaa 40cm Multi-Angle Hop Stick',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 9.2,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Maximal Femoral Neck BMD (>4.5g Impact Dose) | Params: 4 Sets × 5 Drops • 120s Rest. Wear tight 24kg pack stepping off 40cm bench into diagonal single-leg or split-stance sticks generating peak osteogenic strain.'
+  },
+  {
+    id: 'tendon_372',
+    name: 'Heavy 22kg Backpack Sinaki Chest-Hug Thoracic Spine Hinge',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 9.1,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Thoracic Spine Bone Mineral Density, Erector Torque | Params: 4 Sets × 6 Reps • Tempo 5-2-1-0 • 120s Rest. Wear or hug heavy 22kg pack high against upper thoracic ribcage; hinge across strict 5s descent fighting kyphosis and drive tall.'
+  },
+  {
+    id: 'tendon_373',
+    name: 'Heavy 20kg Backpack Single-Leg Big-Toe FHL 5s Heel Drop',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.9,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Unilateral FHL Tendon, First-Ray Plantar BMD | Params: 4 Sets × 8 Reps/Foot • Tempo 5-0-1-0 • 90s Rest. Wear 20kg pack standing single-footed with big toe pad anchored atop 4cm edge; lower heel 5s into deep FHL stretch.'
+  },
+  {
+    id: 'tendon_374',
+    name: 'Heavy 22kg Backpack Lateral-Bench Step-Off ITB-Hip Stick',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 9.0,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: TFL/ITB Enthesis, Lateral Proximal Femur Impact | Params: 4 Sets × 5 Drops/Side • 120s Rest. Wear 22kg pack stepping sideways off 35cm sturdy box onto outside leg; absorb frontal-plane bone-tendon shock silently over 3s freeze.'
+  },
+  {
+    id: 'tendon_375',
+    name: 'Heavy 18kg Backpack Elevated-Heel Pike First-Ray Press',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.8,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: First MTP Sesamoid & Forefoot Axial BMD | Params: 4 Sets × 20s Hold • 90s Rest. Wear snug 18kg pack in high pike push-up position balanced high atop first-ray big-toe balls; hold severe distal metatarsal compression.'
+  },
+  {
+    id: 'tendon_376',
+    name: 'Doorway-Frame Coracoid Pec-Minor Max Overcoming Push',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.2,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Pectoralis Minor Coracoid Enthesis, Scapular Protractors | Params: 4 Sets × 12s Max Push/Side • 90s Rest. Anchor forearm vertically at 120° angle behind doorway jamb; drive shoulder blade maximally forward into static frame stretch.'
+  },
+  {
+    id: 'tendon_377',
+    name: 'Floor-Anchored Strap Sinaki Thoracic Extension Max Pull',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.3,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Thoracic Vertebral Bodies, Thoracolumbar Fascia | Params: 4 Sets × 10s Max Hold • 120s Rest. Stand atop rigid bedsheet strap looped across mid-thoracic shoulder blades; pull chest forcefully upright into immobile loop.'
+  },
+  {
+    id: 'tendon_378',
+    name: 'Barbell Heavy Sinaki Cambered Thoracic Good-Morning Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 9.2,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Thoracic Spine BMD, Erector Spinae Torque | Params: 4 Sets × 15s Hold (>80% 1RM) • 150s Rest. Unrack heavy barbell high on traps, hinge forward cleanly 30° keeping chest lifted high, and hold rigid anti-kyphotic thoracic tension.'
+  },
+  {
+    id: 'tendon_379',
+    name: 'Barbell Heavy Snatch-Grip Mid-Thigh Thoracic-Enthesis Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 9.1,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Upper Thoracic Vertebrae, Scapular & Forearm Entheses | Params: 4 Sets × 12s Hold • 150s Rest. Grip loaded barbell wide snatch-width atop mid-thigh rack height; retract thoracic spine aggressively holding severe upper-back bone strain.'
+  },
+  {
+    id: 'tendon_380',
+    name: 'Barbell Heavy High-Step Box-Tap Femoral Neck BMD Drive',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 9.0,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Unilateral Femoral Neck & Acetabular Impact BMD | Params: 4 Sets × 5 Reps/Leg • Tempo 5-1-1-0 • 150s Rest. Wear heavy high-bar barbell atop 35cm box; step softly down across 5 strict seconds transferring massive single-hip osteogenic shear.'
+  },
+  {
+    id: 'tendon_381',
+    name: 'Barbell Heavy Seal-Row 5-Second Rhomboid-Thoracic Lower',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.9,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Thoracic Anti-Kyphosis, Posterior Scapular Entheses | Params: 4 Sets × 6 Reps • Tempo 5-2-1-0 • 120s Rest. Lie prone atop elevated seal-row bench pulling heavy bar cleanly to bench underside; pause 2s and yield slowly across 5s.'
+  },
+  {
+    id: 'tendon_382',
+    name: 'Back-Extension Machine Heavy Single-Leg Thoracic Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.8,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Unilateral Spinal-Pelvic Enthesis, Thoracic BMD | Params: 4 Sets × 20s Hold/Leg • 120s Rest. Lock single heel beneath Roman-chair roller hugging heavy plate across chest; hold straight horizontal thoracic extension.'
+  },
+  {
+    id: 'tendon_383',
+    name: 'Standing Calf Machine Heavy Great-Toe FHL 45s Hold',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.7,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Flexor Hallucis Longus Tendon, First-Ray Calcaneal Stiffness | Params: 4 Sets × 45s Hold • 120s Rest. Position heavy shoulder yoke over big-toe edge elevated on thin block; hold neutral horizontal ankle sustaining 45s FHL tendon creep.'
+  },
+  {
+    id: 'tendon_384',
+    name: 'Cable Heavy Unilateral Teres-Major High-Pull 5s Yield',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.5,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: Teres Major & Humeral Crest Enthesis | Params: 4 Sets × 6 Reps/Arm • Tempo 5-1-1-0 • 90s Rest. Sweep heavy high-cable D-handle downward with locked straight arm to hip crease and fight intense overhead recoil across 5 seconds.'
+  },
+  {
+    id: 'tendon_385',
+    name: 'EZ-Bar Heavy Pronated Bent-Over Row Thoracic-Enthesis 5s',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Advanced',
+    scientificEffectivenessScore: 8.6,
+    equipmentNeeded: 'EZ-Bar',
+    environment: 'Gym',
+    instructions: 'Targets: Thoracic Spine & Distal Forearm Entheses | Params: 4 Sets × 6 Reps • Tempo 5-2-1-0 • 120s Rest. Hinge 45° with rigid neutral spine gripping heavy EZ-bar pronated; row to sternum, hold 2s high, and yield 5s cleanly.'
+  },
+
+  // Elite Tier (15 exercises: 11 Home, 4 Gym) | Score: 9.3 - 10.0 | Strict 1.5 Repetition Protocol Exclusively
+  {
+    id: 'tendon_386',
+    name: 'Heavy 28kg Backpack Single-Leg Great-Toe FHL Drop 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.8,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Flexor Hallucis Longus Tendon, First-Ray BMD | Params: 4 Sets × 6 Reps/Foot • 150s Rest. Strict 1.5 Protocol wearing 28kg pack with big toe elevated atop 4cm edge: drop heel 5s into deep FHL stretch, press halfway up, sink deep, and lock tall.'
+  },
+  {
+    id: 'tendon_387',
+    name: 'Heavy 30kg Backpack Sinaki Chest-Hug Thoracic Hinge 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.9,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Thoracic Spine BMD, Vertebral Fracture Defense | Params: 4 Sets × 5 Reps • 150s Rest. Strict 1.5 Protocol hugging 30kg pack high on chest: hinge 5s forward maintaining tall thoracic arch, rise halfway against peak torque, hinge deep, and lock tall.'
+  },
+  {
+    id: 'tendon_388',
+    name: 'Heavy 26kg Backpack Vainionpaa Multi-Hop Box Stick 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.7,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Peak Femoral Neck >5g BMD Impact | Params: 4 Sets × 4 Cycles/Leg • 150s Rest. Strict 1.5 Protocol wearing 26kg pack stepping off 35cm box: land into 5s eccentric hold, pulse halfway up, absorb deep deceleration, and drive cleanly.'
+  },
+  {
+    id: 'tendon_389',
+    name: 'Heavy 24kg Backpack Lateral-Step TFL-ITB Hip-Crest 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.6,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: Iliotibial Enthesis, Lateral Proximal Femur Shear | Params: 4 Sets × 5 Reps/Side • 150s Rest. Strict 1.5 Protocol wearing 24kg pack in deep lateral Cossack lunge: sink 5s to bottom, drive halfway through lateral hip shear, drop deep, and stand tall.'
+  },
+  {
+    id: 'tendon_390',
+    name: 'Heavy 28kg Backpack Elevated Pike First-Ray Axial Press 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.5,
+    equipmentNeeded: 'Backpack-weighted',
+    environment: 'Home',
+    instructions: 'Targets: First MTP Sesamoid & Forefoot Bone Density | Params: 4 Sets × 6 Cycles • 120s Rest. Strict 1.5 Protocol wearing 28kg pack on elevated forefoot tip: lower heels 5s halfway down, press fully onto big toes, drop halfway, and lock high.'
+  },
+  {
+    id: 'tendon_391',
+    name: 'Full-Lever Elevated Side-Plank TFL-ITB Enthesis Hold 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.7,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Iliotibial Crest Enthesis, Lateral Hip Capsule Lever | Params: 4 Sets × 5 Reps/Side • 150s Rest. Strict 1.5 Protocol with bottom ankle atop 45cm bench: lower pelvis 5s toward mat, drive halfway into peak lateral hip tension, drop down, and lock straight.'
+  },
+  {
+    id: 'tendon_392',
+    name: 'Hyper-Advanced Pike-Handstand Anconeus Elbow Shift 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.6,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Anconeus, Distal Humerus & Olecranon BMD | Params: 4 Sets × 4 Cycles/Arm • 150s Rest. Strict 1.5 Protocol in elevated pike handstand at 15° elbow bend: shift full axial load onto one arm, ease halfway back, re-load maximally, and hold.'
+  },
+  {
+    id: 'tendon_393',
+    name: 'Single-Arm Doorframe Teres-Major Straight-Arm Pull 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.8,
+    equipmentNeeded: 'Bodyweight',
+    environment: 'Home',
+    instructions: 'Targets: Teres Major Humeral Crest, Scapular Depression Lever | Params: 4 Sets × 4 Reps/Arm • 150s Rest. Strict 1.5 Protocol hanging single straight arm from overhead bar: pull torso up toward 45° angle, yield halfway to dead-hang stretch, re-pull, and lower 5s.'
+  },
+  {
+    id: 'tendon_394',
+    name: 'Max-Tension Band Sinaki Thoracic Spine Extension 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.4,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Thoracic Back Extensors, Anterior Vertebrae BMD | Params: 4 Sets × 6 Reps • 120s Rest. Strict 1.5 Protocol looped under feet and behind upper back: hinge 5s fighting intense band collapse, extend halfway into thoracic lock, yield back, and stand tall.'
+  },
+  {
+    id: 'tendon_395',
+    name: 'Max-Tension Band Single-Foot Great-Toe FHL Press 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.3,
+    equipmentNeeded: 'Resistance Bands',
+    environment: 'Home',
+    instructions: 'Targets: Flexor Hallucis Longus Tendon, Knot of Henry | Params: 4 Sets × 6 Reps/Foot • 120s Rest. Strict 1.5 Protocol pressing max-tension hallux band downward: flex big toe fully, yield halfway against elastic recoil, re-press cleanly, and control 5s return.'
+  },
+  {
+    id: 'tendon_396',
+    name: 'Maximal Floor-Strap Sinaki Thoracic Extension Lock 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.4,
+    equipmentNeeded: 'None',
+    environment: 'Home',
+    instructions: 'Targets: Thoracic Vertebral Bodies, Erector Fascia | Params: 4 Sets × 4 Cycles • 150s Rest. Strict 1.5 Protocol pulling immovable under-foot upper-back strap: ramp 6s maximal thoracic extension at 30° hinge, adjust strap halfway to 15°, re-ramp 6s maximally, and release.'
+  },
+  {
+    id: 'tendon_397',
+    name: 'Ultra-Heavy Barbell Snatch-Grip Thoracic Rack-Pin Hold 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 10.0,
+    equipmentNeeded: 'Barbell',
+    environment: 'Gym',
+    instructions: 'Targets: Peak Thoracic Spine BMD, Scapular & Grip Entheses | Params: 4 Sets × 4 Reps (>90% 1RM) • 180s Rest. Strict 1.5 Protocol pulling snatch-grip bar off mid-thigh pins: lock tall thoracic posture, lower 5s halfway to knee, re-pull to lockout, and lower 5s.'
+  },
+  {
+    id: 'tendon_398',
+    name: 'Ultra-Heavy Back-Extension Sinaki Thoracic Spine HSR 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.8,
+    equipmentNeeded: 'Machine',
+    environment: 'Gym',
+    instructions: 'Targets: Maximal Thoracic Extensor & Vertebral BMD | Params: 4 Sets × 5 Reps • 150s Rest. Strict 1.5 Protocol hugging heavy plate atop Roman chair: lower 5s into controlled hinge, drive halfway up against thoracic load, drop back down, and lock straight.'
+  },
+  {
+    id: 'tendon_399',
+    name: 'Heavy Cable Unilateral Teres-Major Humeral-Crest Pull 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.5,
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    instructions: 'Targets: Teres Major Enthesis, Glenohumeral Capsule | Params: 4 Sets × 6 Reps/Arm • 120s Rest. Strict 1.5 Protocol sweeping heavy straight-arm cable handle downward: pull to hip, yield 5s halfway overhead, re-pull to hip, and control 5s stretch.'
+  },
+  {
+    id: 'tendon_400',
+    name: 'Heavy 45kg EZ-Bar Seal-Row Thoracic-Enthesis Eccentric 1.5',
+    muscleGroup: 'Tendons and Bones',
+    difficulty: 'Elite',
+    scientificEffectivenessScore: 9.7,
+    equipmentNeeded: 'EZ-Bar',
+    environment: 'Gym',
+    instructions: 'Targets: Thoracic Anti-Kyphosis, Posterior Forearm Entheses | Params: 4 Sets × 5 Reps • 150s Rest. Strict 1.5 Protocol on elevated seal-row bench with 45kg bar: pull to sternum, lower 5s halfway down into peak thoracic-scapular pull, re-row, and lower 5s.'
   }
 ];
+
+
 

@@ -1,3 +1,3372 @@
 import { ExerciseEntity } from './types';
 
-export const CALISTHENICS_EXERCISES: ExerciseEntity[] = [];
+/**
+ * Domain 12: Calisthenics — Precisely 300 unique, non-duplicated pure bodyweight &
+ * gymnastics-strength variations targeting multi-planar relative strength, spatial
+ * orientation, straight-arm scapular resilience, and kinetic chain mastery.
+ * (Batch 1: 001–100; Batch 2: 101–200; Batch 3: 201–300)
+ *
+ * Environmental Enforcement (70/30):
+ * - 210 Home (70 per batch: Bodyweight, Backpack-weighted, Resistance Bands, None)
+ * - 90 Gym (30 per batch: Machine, Barbell, Cable, EZ-Bar — institutional wall bars, high rigs, anchored stations)
+ *
+ * Tier Distribution (Per Batch -> Total):
+ * - 66 Beginner (22 per batch: 16 Home / 6 Gym) | Score: 4.0–6.0
+ * - 114 Intermediate (38 per batch: 26 Home / 12 Gym) | Score: 6.1–8.0
+ * - 75 Advanced (25 per batch: 17 Home / 8 Gym) | Score: 8.1–9.2
+ * - 45 Elite (15 per batch: 11 Home / 4 Gym) | Score: 9.3–10.0 | Exclusive Strict 1.5 Protocol
+ */
+export const CALISTHENICS_EXERCISES: ExerciseEntity[] = [
+  // =========================================================================
+  // BEGINNER (22 Total: 16 Home [001–016], 6 Gym [017–022]) | Score: 4.0–6.0
+  // =========================================================================
+  {
+    id: 'calisthenics_001',
+    name: 'Doorway Bar Passive-to-Active Scapular Hang Pulse',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 4.6,
+    instructions:
+      'Suspend from a secure doorway pull-up bar with pronated grip and alternate between relaxed shoulder-ear elevation and active scapular depression with locked elbows. Establishes lower-trapezius and latissimus dorsi straight-arm baseline force before vertical pulling progressions.',
+  },
+  {
+    id: 'calisthenics_002',
+    name: 'Floor Quadruped Protraction-Retraction Scapular Push',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.3,
+    instructions:
+      'Set palms directly beneath shoulders on a cleared living-room mat with knees grounded and elbows completely locked. Sink sternum smoothly between shoulder blades before pushing away into maximal serratus anterior protraction to prepare scapular mechanics for future planche leans.',
+  },
+  {
+    id: 'calisthenics_003',
+    name: 'Household Floor Hollow-Tuck Posterior Pelvic Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.9,
+    instructions:
+      'Lie supine with knees tucked 90 degrees over hips, arms extended overhead alongside ears, and shoulder blades lifted off the floor. Press lumbar spine firmly flat into the carpet via strong posterior pelvic tilt to build high rectus abdominis and transverse abdominis stiffness.',
+  },
+  {
+    id: 'calisthenics_004',
+    name: 'Household Floor Prone Arch-Body Superman Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.5,
+    instructions:
+      'Lie face-down on household floor space with arms reaching forward and heels squeezed together, gently lifting chest and thighs upward into a shallow gymnastic arch. Balances anterior hollow-body work by conditioning erector spinae, gluteals, and posterior chain spatial awareness.',
+  },
+  {
+    id: 'calisthenics_005',
+    name: 'Floor Parallettes Knee-Supported L-Sit Tuck Lift',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.4,
+    instructions:
+      'Grip parallel floor parallettes upright with locked arms while keeping one heel lightly anchored and lifting the opposite tucked knee toward chest. Trains closed-chain pectoralis minor and lower-trapezius scapular depression alongside hip-flexor compression capacity.',
+  },
+  {
+    id: 'calisthenics_006',
+    name: 'Floor Space Palm-Pivot Wrist Preparation Flow',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.2,
+    instructions:
+      'In a quadruped stance over carpet or yoga mat, shift shoulders smoothly forward over splayed fingers, pulse palm heels upward under active finger flexion, and rotate wrists across neutral angles. Builds closed-chain wrist-strategy tolerance required for inverted balance control.',
+  },
+  {
+    id: 'calisthenics_007',
+    name: 'Gymnastics Rings High-Angle Incline Body Row',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.5,
+    instructions:
+      'Set home gymnastics rings near sternum height and walk feet back only slightly into a 60-degree upright torso lean. Pull sternum smoothly toward rotated neutral palms while keeping ribs stacked over pelvis, exploiting ring freedom of motion to respect wrist and elbow line.',
+  },
+  {
+    id: 'calisthenics_008',
+    name: 'Doorframe Finger-Tip Counterbalanced Pistol Descent',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.2,
+    instructions:
+      'Stand beside a solid household doorframe holding lightly at waist level with two fingers for lateral balance, extend one leg forward, and lower slowly into a full-depth single-leg squat. Builds end-range ankle dorsiflexion and unilateral knee-extensor control cleanly.',
+  },
+  {
+    id: 'calisthenics_009',
+    name: 'Floor Parallettes Elevated-Hand Straight-Arm Lean Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.3,
+    instructions:
+      'Adopt a rigid push-up plank gripping low floor parallettes and glide shoulders gently forward of wrists while actively protracting shoulder blades. Introduces progressive anterior deltoid and distal biceps tendon loading without exceeding beginner joint tolerance.',
+  },
+  {
+    id: 'calisthenics_010',
+    name: 'Floor Mat Bent-Knee Side Plank Hip Pulse',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.7,
+    instructions:
+      'Anchor forearm directly under shoulder on floor space with stacked knees bent 90 degrees, then dip hips softly before driving laterally upward into a straight torso line. Prepares quadratus lumborum and lateral oblique sling endurance for vertical pole work.',
+  },
+  {
+    id: 'calisthenics_011',
+    name: 'Gymnastics Rings Neutral-Support Foot-Assisted Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.6,
+    instructions:
+      'Adjust gymnastics rings at waist height, press downward into full locked-arm support while keeping toes lightly contacting the mat to offload 20 percent of bodyweight. Develops proprioceptive co-contraction across rotator cuff stabilizers against free-hanging ring oscillation.',
+  },
+  {
+    id: 'calisthenics_012',
+    name: 'Resistance Band Door-Anchor Standing Lat Straight Pull',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 5.1,
+    instructions:
+      'Anchor a light resistance band overhead in a doorway frame, hinge slightly with ribs tucked, and sweep locked arms from overhead straight down to thighs. Grooves exact straight-arm shoulder extension motor patterning foundational to front lever progressions.',
+  },
+  {
+    id: 'calisthenics_013',
+    name: 'Wall-Supported Elevated-Hip Dolphin-to-Pike Shift',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.0,
+    instructions:
+      'Walk feet onto a sturdy living-room couch or low ottoman in a high pike stance with hands shoulder-width on floor space and push shoulders actively upward toward ears. Accustoms vestibular orientation and serratus upward rotation toward safe inverted stacking.',
+  },
+  {
+    id: 'calisthenics_014',
+    name: 'Light 6kg Backpack Bulgarian Split Squat Calisthenic Pause',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 5.7,
+    instructions:
+      'Wear a snug 6kg backpack with rear instep perched on a sofa cushion, descend smoothly with upright calisthenics posture, and hold 2 seconds at bottom parallel. Elevates relative unilateral lower-body tension without compromising trunk alignment.',
+  },
+  {
+    id: 'calisthenics_015',
+    name: 'Floor Space Kneeling Knee-Tap Frog Balance Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 5.8,
+    instructions:
+      'Plant hands shoulder-width on floor space, rest inner knees lightly onto outer elbows, and lean forward until one toe at a time hovers freely off the mat. Introduces inverted center-of-pressure modulation through active finger pressure.',
+  },
+  {
+    id: 'calisthenics_016',
+    name: 'Resistance Band Assisted Doorway Chin-Grip Negative',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 5.9,
+    instructions:
+      'Loop a medium resistance band over a doorway pull-up bar under one knee, jump gently to chin-over-bar supinated lock, and lower through a crisp 4-second eccentric descent. Bridges initial vertical pulling capacity toward strict unassisted bodyweight repetitions.',
+  },
+  {
+    id: 'calisthenics_017',
+    name: 'Wall-Bar Institutional Supported Straight-Leg Tuck Raise',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 5.6,
+    instructions:
+      'Grip high institutional stall-bar rungs with lumbar spine resting directly against vertical wooden slats to block torso swing, then curl knees smoothly past waist height. Isolates rectus abdominis flexion and pelvic curl mechanics cleanly.',
+  },
+  {
+    id: 'calisthenics_018',
+    name: 'Rig-Assisted Gravitron Machine Slow Muscle-Up Pull',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 5.8,
+    instructions:
+      'Kneel on an assisted pull-up/dip station counterweight pad set under a straight top rig handle and practice pulling elbows smoothly past torso level into low-chest reach. Teaches vertical pull height requirements with controlled external offloading.',
+  },
+  {
+    id: 'calisthenics_019',
+    name: 'Cable Counterweight Assisted Floor Parallette Dip Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 5.4,
+    instructions:
+      'Attach a light upward cable-pulley counterweight belt around waist between an anchored gym dip station and hold full locked straight-arm support for 25 seconds. Trains clavicular pectoralis and scapular depressor endurance with graded loading.',
+  },
+  {
+    id: 'calisthenics_020',
+    name: 'Power-Rack Low-Bar Inclined Bodyweight Inverted Row',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 5.7,
+    instructions:
+      'Lock an unloaded Olympic barbell safely across rack J-hooks at waist height and hang underneath with heels planted, pulling chest smoothly to the fixed steel bar. Provides standardized commercial rig feedback for horizontal scapular retraction.',
+  },
+  {
+    id: 'calisthenics_021',
+    name: 'Cable High-Pulley Straight-Arm Ring Muscle-Up Sweep',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 5.3,
+    instructions:
+      'Grasp dual cable handles attached to an overhead crossover rig in tall kneeling posture and sweep arms downward past hips while rotating wrists into false-grip dip finish. Rehearses complete muscle-up pull-to-transition coordination smoothly.',
+  },
+  {
+    id: 'calisthenics_022',
+    name: 'Angulated EZ-Bar Rack-Braced Scapular Pull Progression',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'EZ-Bar',
+    scientificEffectivenessScore: 5.2,
+    instructions:
+      'Set an EZ-bar cleanly locked atop high power-rack safety pins, grasp the semi-neutral inner camber with knees slightly supported on floor, and perform crisp scapular depressions. Reduces forearm pronation torque while conditioning vertical depression.',
+  },
+
+  // =========================================================================
+  // INTERMEDIATE (38 Total: 26 Home [023–048], 12 Gym [049–060]) | Score: 6.1–8.0
+  // =========================================================================
+  {
+    id: 'calisthenics_023',
+    name: 'Floor Space Full Crow-Balance Tuck Static Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 6.8,
+    instructions:
+      'Plant splayed hands flat on household floor space, place shins tightly onto posterior triceps shelves, and lift both feet smoothly clear into balanced inversion. Develops continuous palm-heel vs fingertip center-of-pressure balance adjustment.',
+  },
+  {
+    id: 'calisthenics_024',
+    name: 'Floor Parallettes Full Straight-Leg L-Sit Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.4,
+    instructions:
+      'Lock elbows straight atop floor parallettes, depress shoulders forcefully away from ears, and elevate straightened legs parallel to the floor for 15–20 seconds. Demands intense iliopsoas and rectus femoris compression coupled with lower-trapezius depression.',
+  },
+  {
+    id: 'calisthenics_025',
+    name: 'Gymnastics Rings Turned-Out Locked Support Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.5,
+    instructions:
+      'Press up onto home gymnastics rings and externally rotate both palms forward 45 degrees (RTO) while locking elbows and depressing scapulae completely. Elevates biceps tendon and rotator cuff stabilization demands far beyond stable parallel bar support.',
+  },
+  {
+    id: 'calisthenics_026',
+    name: 'Doorway Pull-Up Bar False-Grip Active Dead Hang',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 6.7,
+    instructions:
+      'Roll wrists over the top edge of a doorway pull-up bar so ulnar palm heels bear bodyweight in deep wrist flexion while hanging with depressed scapulae. Builds isometric flexor carpi ulnaris endurance essential for strict bar and ring muscle-ups.',
+  },
+  {
+    id: 'calisthenics_027',
+    name: 'Gymnastics Rings Controlled Full Skin-the-Cat Rotation',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.6,
+    instructions:
+      'Pull tucked knees smoothly over head between suspended gymnastics rings, roll hips backward into controlled deep shoulder-extension German hang pause, and reverse slowly back upright. Conditions anterior shoulder capsule mobility under active muscular tension.',
+  },
+  {
+    id: 'calisthenics_028',
+    name: 'Floor Space Wall-Facing Chest-to-Wall Vertical Handstand',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 7.8,
+    instructions:
+      'Walk feet cleanly up a hallway wall until nose and toes graze the surface in a stacked hollow alignment with zero lumbar rib flare. Eliminates banana-back compensation while cultivating vertical axial balance via subtle fingertip presses.',
+  },
+  {
+    id: 'calisthenics_029',
+    name: 'Doorway Bar Strict Tuck-Lever-to-Inverted-Hang Pull',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.7,
+    instructions:
+      'Hanging from a doorway bar with straight elbows and tucked knees, pull hips smoothly upward until back runs parallel to floor and continue into vertical inverted hang before reversing. Builds continuous latissimus dorsi and teres major straight-arm torque.',
+  },
+  {
+    id: 'calisthenics_030',
+    name: 'Floor Parallettes Tuck-L-to-Tuck-Planche Flow Transition',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.9,
+    instructions:
+      'Start in tucked L-sit atop parallel floor parallettes, sweep compressed knees backward between locked arms, and shift torso forward into brief protracted tuck-planche hover before reversing. Links closed-chain compression smoothly into straight-arm pressing.',
+  },
+  {
+    id: 'calisthenics_031',
+    name: 'Floor Space Alternating Archer Bodyweight Push-Up Flow',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 7.3,
+    instructions:
+      'Adopt a wide hand stance on household floor space, extend left arm straight laterally while bending right elbow deep toward sternum, shifting roughly 75 percent of bodyweight unilaterally. Scales pectoral and oblique anti-rotation torque toward one-arm mastery.',
+  },
+  {
+    id: 'calisthenics_032',
+    name: 'Gymnastics Rings Low-Position Jumping Muscle-Up Transition',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.1,
+    instructions:
+      'Lower home rings to mid-chest height in false grip, crouch slightly, and drive upward while whipping chest explosively through the ring transition gap into low dip support. Isolates wrist roll-over speed across the critical dead-zone transition.',
+  },
+  {
+    id: 'calisthenics_033',
+    name: 'Household Floor Counterbalanced Skater Single-Leg Squat',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 6.9,
+    instructions:
+      'Stand upright on one leg with opposite knee bent backward behind hip, reach arms forward as counterbalance, and tap rear toes and knee softly onto a folded towel cushion before rising smoothly. Bridges unilateral quad strength without full ankle restriction.',
+  },
+  {
+    id: 'calisthenics_034',
+    name: 'Floor Parallettes Deep Range Deficit Hand-Shift Dip',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.0,
+    instructions:
+      'Gripping elevated floor parallettes in tucked knees support, dip chest deep below hand plane and press upward shifting slight lateral load left-to-right across consecutive reps. Strengthens lower trapezius depression and asymmetric triceps lockout.',
+  },
+  {
+    id: 'calisthenics_035',
+    name: 'Gymnastics Rings Straddle-Leg German Hang Isometric',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 6.6,
+    instructions:
+      'Rotate smoothly backward through suspended gymnastics rings into a straddle-leg passive-active German hang, keeping arms pressed slightly inward toward torso with elbows locked. Progressively conditions anterior deltoid and distal biceps tendon extension tolerance.',
+  },
+  {
+    id: 'calisthenics_036',
+    name: 'Floor Space Strict Unassisted Straight-Leg Pike Compression',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 6.4,
+    instructions:
+      'Sit upright in a tight L-pike on household floor space with palms planted beside mid-thighs, press down actively, and pulse straight heels smoothly upward without leaning shoulders backward. Builds active hip-flexor compression needed for V-sits and press handstands.',
+  },
+  {
+    id: 'calisthenics_037',
+    name: 'Doorway Pull-Up Bar Typewriter Side-to-Side Traverse',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.6,
+    instructions:
+      'Pull chin cleanly above a wide doorway bar grip and glide horizontally from left hand to right hand while staying above bar plane before reversing evenly. Maximizes prolonged isometric time-under-tension across latissimus dorsi and biceps.',
+  },
+  {
+    id: 'calisthenics_038',
+    name: 'Floor Space Deep Cossack Side-Lunge Heel-Down Switch',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 6.5,
+    instructions:
+      'Stand twice shoulder-width on floor space, sink deeply onto left heel while pointing right toes skyward with straight knee, then glide low across center directly to the opposite hip. Builds frontal-plane adductor mobility and lower-body relative strength.',
+  },
+  {
+    id: 'calisthenics_039',
+    name: 'Resistance Band Assisted Ring Tuck Planche Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 7.4,
+    instructions:
+      'Loop a medium resistance band across both gymnastics rings under tucked hips, lock arms downward in slight RTO protraction, and hover knees neatly parallel to ring plane. Applies Rosaci preconditioning load sharing while respecting straight-arm torque.',
+  },
+  {
+    id: 'calisthenics_040',
+    name: 'Floor Parallettes Pseudo-Planche Lean Slide-Out Tempo',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.5,
+    instructions:
+      'Grip floor parallettes with socks resting atop smooth hardwood or floor sliders, lean shoulders far ahead of wrists, and glide feet backward into deep hollow extension before pulling back. Trains dynamic anterior deltoid and serratus protraction force.',
+  },
+  {
+    id: 'calisthenics_041',
+    name: 'Medium 12kg Backpack Ring Inverted Row False-Grip',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 7.2,
+    instructions:
+      'Wear a 12kg snug chest-strapped backpack suspended horizontally under gymnastics rings with wrists rolled tightly into false grip, pulling lower sternum cleanly to knuckles. Amplifies horizontal pulling hypertrophy and grip specificity together.',
+  },
+  {
+    id: 'calisthenics_042',
+    name: 'Gymnastics Rings Elevated-Feet Archer Wide Ring Fly',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.8,
+    instructions:
+      'Support feet on a stable home bench behind low gymnastics rings, lower body smoothly while pressing right palm underneath chest and sweeping left straight arm out wide laterally. Combines unilateral press with high pectoralis major ring instability.',
+  },
+  {
+    id: 'calisthenics_043',
+    name: 'Doorway Bar Hanging Hollow-to-Arch Kipping Swing Control',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 6.3,
+    instructions:
+      'Hang freely below doorway bar with long-arm lats engaged, rhythmically alternating between crisp posterior-tilt hollow and controlled thoracic-arch extension without bending knees. Cultivates clean gymnastics beat-swing timing prior to bar muscle-ups.',
+  },
+  {
+    id: 'calisthenics_044',
+    name: 'Resistance Band Assisted Straight-Body Back Lever Lower',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 7.7,
+    instructions:
+      'Anchor a medium band across overhead rings supporting waist, invert above bar, and lower straight legs slowly down to horizontal prone back lever with locked elbows. Delivers safe progressive eccentric torque across anterior deltoids and clavicular chest.',
+  },
+  {
+    id: 'calisthenics_045',
+    name: 'Floor Parallettes Wall-Free Tuck-Handstand Jump-Up Stick',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.1,
+    instructions:
+      'Grip low parallettes shoulder-width on clear floor, stack hips high above wrists, and hop smoothly into a tight tucked handstand attempting 3-second freestanding balance catches. Rapidly sharpens inverted wrist-torque reflexes.',
+  },
+  {
+    id: 'calisthenics_046',
+    name: 'Medium 10kg Backpack Unilateral Floor Shrimp Squat',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 7.9,
+    instructions:
+      'Hold non-working instep behind glute with one hand while wearing a secure 10kg backpack, lower smoothly on stance leg until rear knee kisses floor mat, and press straight back up. Intensifies closed-chain quadriceps and gluteus medius demand.',
+  },
+  {
+    id: 'calisthenics_047',
+    name: 'Floor Space Reverse-Plank Straight-Arm Scapular Bridge Lift',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 6.2,
+    instructions:
+      'Sit upright with palms planted behind hips facing backward, squeeze glutes upward into a straight inverted tabletop line, and retract scapulae forcefully downward. Conditions posterior shoulder extension stability needed for manna and back-lever positions.',
+  },
+  {
+    id: 'calisthenics_048',
+    name: 'Gymnastics Rings Single-Leg Elevated Tabletop Bridge Pull',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 6.9,
+    instructions:
+      'Loop one heel inside a low-hanging ring strap with opposite leg extended vertically, drive hip extension upward while stabilizing lateral ring drift across planted stance glute and hamstring. Develops high closed-chain unilateral posterior-chain control.',
+  },
+  {
+    id: 'calisthenics_049',
+    name: 'Wall-Bar Institutional Vertical Flag Tuck Side-Clutch',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 7.8,
+    instructions:
+      'Grip institutional wooden stall bars sideways with top arm extended straight overhead pulling laterally and bottom palm pushing forcefully across lower rung. Lift tucked knees sideways horizontal to train lateral oblique and QL force couples.',
+  },
+  {
+    id: 'calisthenics_050',
+    name: 'Rig Station Straight-Bar Chest-to-Rib Korean Dip',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 7.7,
+    instructions:
+      'Lock a rigid straight bar across power-rack pins at chest height facing away, grip palms pronated behind lower back, and dip hips straight downward into deep anterior shoulder stretch before pressing cleanly back to upright lock.',
+  },
+  {
+    id: 'calisthenics_051',
+    name: 'High-Rig Assisted Machine Counterweight Strict Bar Muscle-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 7.5,
+    instructions:
+      'Stand atop an assisted dip/pull-up machine carriage beneath an overhead straight cross-bar, pull chest explosively above bar level without kipping, and execute continuous false-grip roll-over press smoothly through full lockout.',
+  },
+  {
+    id: 'calisthenics_052',
+    name: 'Cable Counterweight Belt-Assisted Straddle Back Lever Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 7.6,
+    instructions:
+      'Clip an overhead dual-pulley counterweight cable harness around pelvic center-of-mass beneath a rig bar and suspend into horizontal prone straddle back lever with arms locked straight. Quantifies progressive shoulder-extension offloading by exact kilogram increments.',
+  },
+  {
+    id: 'calisthenics_053',
+    name: 'Wall-Bar Institutional Strict Stall-Bar Dragon Flag Tuck',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 7.4,
+    instructions:
+      'Lie supine with upper shoulder blades anchored on floor mat grasping the lowest stall-bar rung tightly behind head, brace lats hard, and lower bent-knee torso line smoothly toward mat without lumbar break.',
+  },
+  {
+    id: 'calisthenics_054',
+    name: 'Cable Low-Pulley Ankle-Tethered Hanging L-Sit Endurance Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 7.3,
+    instructions:
+      'Suspend from an anchored high-ceiling calisthenics rig dip station with light ankle cuffs clipped to low forward floor pulleys, maintaining crisp 90-degree horizontal L-sit compression against gentle downward drag.',
+  },
+  {
+    id: 'calisthenics_055',
+    name: 'Rig-Mounted Barbell Inverted False-Grip Sternum Row',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 6.9,
+    instructions:
+      'Secure an Olympic barbell across J-hooks at belly height, wrap wrists completely over the knurling into deep false grip with feet elevated atop a plyo box, and pull upper sternum violently against bar center.',
+  },
+  {
+    id: 'calisthenics_056',
+    name: 'GHD Station Gymnastics Arch-to-Hollow Thoracic Control Flow',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 6.8,
+    instructions:
+      'Lock ankles cleanly inside an institutional GHD pad facing upward, extend backward smoothly through controlled thoracic extension pause, and snap forcefully back into crisp hollow abdominal crunch.',
+  },
+  {
+    id: 'calisthenics_057',
+    name: 'Cable Counterweight Belt Tuck Front Lever Pull-Up Row',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    scientificEffectivenessScore: 7.9,
+    instructions:
+      'Attach light overhead cable counterweight support to torso belt below a high rig bar, lock knees into tight horizontal tuck front lever, and pull bar smoothly straight toward hips with high scapular retraction.',
+  },
+  {
+    id: 'calisthenics_058',
+    name: 'Rig-Bar Wall-Supported Slow Eccentric Wall-Walk Handstand',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 7.2,
+    instructions:
+      'Anchor low parallettes or barbell track parallel to institutional gymnasium wall, walk feet cleanly skyward into tight chest-to-wall alignment, hold 5 seconds with full shrug, and descend strictly hand-by-hand.',
+  },
+  {
+    id: 'calisthenics_059',
+    name: 'EZ-Bar Anchored High-Rig Angulated False-Grip Pull-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'EZ-Bar',
+    scientificEffectivenessScore: 7.1,
+    instructions:
+      'Pin an EZ-curl bar securely onto high squat-rack pull-up uprights, drape palms into angled false-grip over inner bends, and perform smooth chest-to-bar pulls emphasizing transition elbow-back path.',
+  },
+  {
+    id: 'calisthenics_060',
+    name: 'Power-Rack Fixed-Bar Straight-Arm Tuck Planche Slide',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 7.4,
+    instructions:
+      'Lock a heavy racked barbell low across safety pins, grip overhand pronated shoulder-width, and press straight-armed from bent-knee hover into forward protracted tuck-planche weight shift atop the stable bar.',
+  },
+
+  // =========================================================================
+  // ADVANCED (25 Total: 17 Home [061–077], 8 Gym [078–085]) | Score: 8.1–9.2
+  // =========================================================================
+  {
+    id: 'calisthenics_061',
+    name: 'Floor Parallettes Strict Advanced Tuck Planche Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.6,
+    instructions:
+      'Press into protracted straight-arm support atop floor parallettes and slide hips backward away from wrists until thighs hang vertically perpendicular to torso. Significantly extends external shoulder moment arm beyond beginner tuck variations.',
+  },
+  {
+    id: 'calisthenics_062',
+    name: 'Doorway Pull-Up Bar Half-Lay Straddle Front Lever Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.8,
+    instructions:
+      'Suspend horizontally beneath a sturdy doorway pull-up bar with locked elbows, depressed scapulae, and legs opened wide into symmetric horizontal straddle line. Challenges latissimus dorsi, teres major, and anterior core isometric synchronization.',
+  },
+  {
+    id: 'calisthenics_063',
+    name: 'Gymnastics Rings Strict Unassisted No-Kip Muscle-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.0,
+    instructions:
+      'Begin hanging dead-still in false grip on home gymnastics rings, pull vertically with zero hip kip until thumbs trace sternum, lean chest aggressively forward through the transition dead-zone, and lock out RTO support.',
+  },
+  {
+    id: 'calisthenics_064',
+    name: 'Floor Space Freestanding Straddle Wall-Free Press Handstand',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 9.1,
+    instructions:
+      'From a wide seated/standing straddle with palms flat on household floor space, shift shoulders forward over wrists via extreme pancake compression, float toes cleanly off mat without jumping, and stack vertically overhead.',
+  },
+  {
+    id: 'calisthenics_065',
+    name: 'Gymnastics Rings Full Straight-Body Horizontal Back Lever',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.7,
+    instructions:
+      'Invert between suspended gymnastics rings and lower legs smoothly to a dead-horizontal prone line with ankles squeezed, hips neutral, and elbows locked straight. Maximizes anterior deltoid, clavicular pectoralis, and biceps tendon tensile capacity.',
+  },
+  {
+    id: 'calisthenics_066',
+    name: 'Doorway Bar Strict High-Pull Chest-to-Hip Bar Muscle-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.9,
+    instructions:
+      'Explode vertically from a hanging doorway/outdoor high bar sweeping straight arms back toward waist rather than bending prematurely into the bar, then whip torso smoothly over into high straight-bar dip lockout.',
+  },
+  {
+    id: 'calisthenics_067',
+    name: 'Floor Space Full Straight-Body Elevated V-Sit Static Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 8.5,
+    instructions:
+      'Press palms flat behind hips on household floor space with backward-turned fingers, push scapulae forcefully downward, and compress straightened toes upward past 45–60 degrees toward forehead through pure active hip flexion.',
+  },
+  {
+    id: 'calisthenics_068',
+    name: 'Gymnastics Rings Assisted Band-Offloaded Iron Cross Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 8.8,
+    instructions:
+      'Suspend home gymnastics rings with a single heavy resistance band looped across ring bottoms under knees or feet, lower smoothly with locked elbows horizontally outward to 90 degrees, and pause for 5 seconds per Bernasconi torque standards.',
+  },
+  {
+    id: 'calisthenics_069',
+    name: 'Floor Parallettes Bent-Arm Tuck-Planche-to-Handstand Press',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.7,
+    instructions:
+      'Establish a rock-solid tucked planche atop parallel floor parallettes, flex elbows slightly while maintaining forward shoulder lean, and press smoothly upward vertically stacking hips and heels into crisp handstand lockout.',
+  },
+  {
+    id: 'calisthenics_070',
+    name: 'Doorway Pull-Up Bar Single-Arm Eccentric 6-Second Negative',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.6,
+    instructions:
+      'Pull chin cleanly over doorway bar with both hands, release non-working arm behind lower back, and resist gravity smoothly across a strict 6-second single-arm eccentric descent without shoulder internal-rotation collapse.',
+  },
+  {
+    id: 'calisthenics_071',
+    name: 'Floor Space Unilateral Straight-Leg Dragon Pistol Squat',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 8.4,
+    instructions:
+      'Thread non-stance leg backward behind stance knee (shrimp-twist crossover), sink smoothly down onto planted stance heel maintaining upright chest alignment, and press straight upward via combined vasti, gluteus medius, and ankle-stabilizer torque.',
+  },
+  {
+    id: 'calisthenics_072',
+    name: 'Heavy 16kg Backpack Strict Parallel-Bar L-Sit Pull-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 8.5,
+    instructions:
+      'Lock horizontal straight-leg L-sit tension while wearing a tightly strapped 16kg backpack beneath doorway/rig pull-up handles and execute strict vertical pulls to sternum without sacrificing knee extension.',
+  },
+  {
+    id: 'calisthenics_073',
+    name: 'Gymnastics Rings Strict Bulgarian Wide-Arm Deep Ring Dip',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.3,
+    instructions:
+      'Lower deep between home gymnastics rings sweeping forearms wide outward at 45 degrees in full chest stretch before driving forcefully inward and upward to RTO lockout. Skyrockets pectoralis major and cuff co-activation simultaneously.',
+  },
+  {
+    id: 'calisthenics_074',
+    name: 'Floor Space Freestanding Handstand Pirouette Bailout Pivot',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 8.2,
+    instructions:
+      'Hold a freestanding vertical handstand on open living-room floor for 5 seconds, intentionally initiate a controlled 90-degree single-hand step-pivot pirouette exit, and land softly on alternating toes to master safe spatial recovery.',
+  },
+  {
+    id: 'calisthenics_075',
+    name: 'Doorway Bar Ice-Cream-Maker Horizontal Lever Swings',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.4,
+    instructions:
+      'Pull chin above doorway bar, lean straight torso forcefully backward with locked core until horizontal front lever is reached with straight arms, pause briefly, and pull straight back to top-of-pull-up lock.',
+  },
+  {
+    id: 'calisthenics_076',
+    name: 'Heavy 14kg Backpack Elevated-Floor Deficit Pistol Squat',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 8.6,
+    instructions:
+      'Stand atop a solid low household step or heavy book stack wearing a 14kg chest-strapped backpack, lower freestanding single-leg pistol deep past horizontal without letting forward heel drop touch, and drive smoothly upward.',
+  },
+  {
+    id: 'calisthenics_077',
+    name: 'Gymnastics Rings Inverted Hang-to-Bent-Arm Hefesto Eccentric',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.0,
+    instructions:
+      'Hang inverted between rings facing away with wrists supinated in reverse behind lower back and resist slowly outward into bent-arm shoulder-hyperextended negative, loading distal biceps tendon and posterior shoulder under extreme range.',
+  },
+  {
+    id: 'calisthenics_078',
+    name: 'Wall-Bar Institutional Straddle Human Flag Isometric Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 8.9,
+    instructions:
+      'Anchor vertically onto institutional wooden stall bars with wide hand spacing, push bottom arm firmly outward while top arm adducts downward, and extend wide straddled legs horizontally perpendicular to the wall frame for 8 seconds.',
+  },
+  {
+    id: 'calisthenics_079',
+    name: 'High-Ceiling Rig Straight-Bar Strict Chest-to-Bar Flag Pull',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 8.7,
+    instructions:
+      'Grip an anchored vertical upright pole or high-rack upright bar sideways, press bottom palm forcefully outward while top arm pulls smoothly upward, raising straight horizontal body from ground into straddle flag hold.',
+  },
+  {
+    id: 'calisthenics_080',
+    name: 'Cable Counterweight Belt Full Straight-Body Planche Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 8.8,
+    instructions:
+      'Suspend pelvic harness beneath a minimal overhead cable counterweight tether atop floor parallettes inside a dual-pulley rack, protract shoulders aggressively forward, and lock horizontal full-body straight-line planche alignment.',
+  },
+  {
+    id: 'calisthenics_081',
+    name: 'Wall-Bar Institutional Straight-Body Dragon Flag Dynamic Rep',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 8.6,
+    instructions:
+      'Anchor hands firmly on bottom institutional stall-bar rung behind neck, brace latissimus dorsi against vertical frame, elevate perfectly straight rigid body to shoulder stand, and lower continuously just clear of mat without hip pike.',
+  },
+  {
+    id: 'calisthenics_082',
+    name: 'High-Ceiling Rig Pendulum Muscle-Up to Front Lever Flow',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 9.1,
+    instructions:
+      'Execute a strict no-kip bar muscle-up atop a high-ceiling gym rig bar, lower slowly backward through dip-to-hang transition with locked elbows, and arrest momentum seamlessly into a crisp 3-second straddle front lever hold.',
+  },
+  {
+    id: 'calisthenics_083',
+    name: 'Cable Counterweight Assisted Ring Maltese Straight-Arm Lean',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    equipmentNeeded: 'Cable',
+    environment: 'Gym',
+    scientificEffectivenessScore: 8.5,
+    instructions:
+      'Attach dual light overhead counterweight cables across torso harness above low floor-adjacent rig rings, spread supinated straight arms wide outside body line, and hold horizontal plane at shoulder level.',
+  },
+  {
+    id: 'calisthenics_084',
+    name: 'Anchored Rig Station Weighted-Vest One-Arm Push-Up Progression',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 8.3,
+    instructions:
+      'Plant one hand centered atop an anchored low-step calisthenics station block with feet straddled wide behind for anti-rotation stability, lower sternum cleanly down toward thumb while holding non-working arm rigid behind back.',
+  },
+  {
+    id: 'calisthenics_085',
+    name: 'Rig-Mounted EZ-Bar Supinated-Grip Front Lever Tuck Row',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'EZ-Bar',
+    scientificEffectivenessScore: 8.4,
+    instructions:
+      'Secure an EZ-bar cleanly across high rack pull-up pins, pull into horizontal advanced tuck front lever with angled supinated grip, and row bar forcefully down toward hip crease while maintaining rigid pelvic alignment.',
+  },
+
+  // =========================================================================
+  // ELITE (15 Total: 11 Home [086–096], 4 Gym [097–100]) | Score: 9.3–10.0
+  // Exclusive Strict 1.5 Repetition Protocol
+  // =========================================================================
+  {
+    id: 'calisthenics_086',
+    name: 'Freestanding Parallette Crow-to-Handstand Press 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.5,
+    instructions:
+      'Strict 1.5 Protocol: Press cleanly from low parallel-bar crow balance upward into full vertical handstand, descend half-way down into deep 90-degree bent-arm planche hover pause, press straight back vertically overhead, and reverse slowly with full fingertip control.',
+  },
+  {
+    id: 'calisthenics_087',
+    name: 'Gymnastics Rings Strict Slow-Transition Muscle-Up 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.7,
+    instructions:
+      'Strict 1.5 Protocol: Execute an ultra-slow false-grip ring muscle-up into RTO dip lockout, lower back through the deep ring transition dead-zone pause, press back up halfway to mid-dip chest line before descending smoothly to full dead hang.',
+  },
+  {
+    id: 'calisthenics_088',
+    name: 'Floor Parallettes Full Straddle Planche Push-Up 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.8,
+    instructions:
+      'Strict 1.5 Protocol: Hold horizontal straddle planche atop floor parallettes, lower sternum forward-and-down until shoulders drop below elbow crease, press halfway back into mid-range sticking-point pause, dip back down, and drive straight-arm protraction lockout.',
+  },
+  {
+    id: 'calisthenics_089',
+    name: 'Doorway Bar Full Lay Front Lever Pull-to-Touch 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.6,
+    instructions:
+      'Strict 1.5 Protocol: Suspend in perfectly flat straight-body front lever underneath doorway pull-up bar, pull bar cleanly to hip crease (touch), lower halfway to 45-degree straight-arm tension pause, pull back to hip touch, then descend cleanly to dead hang.',
+  },
+  {
+    id: 'calisthenics_090',
+    name: 'Gymnastics Rings Inverted Hang-to-Full Back Lever 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.4,
+    instructions:
+      'Strict 1.5 Protocol: Lower locked straight body from inverted hang down to dead-horizontal full back lever, pull straight-armed halfway upward to 45-degree shoulder extension pause, lower once more to crisp horizontal hold, and recover smoothly upright.',
+  },
+  {
+    id: 'calisthenics_091',
+    name: 'Floor Space Full V-Sit to Elevated Manna Hip-Press 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 9.9,
+    instructions:
+      'Strict 1.5 Protocol: From backward-turned palms on clear household floor space, drive hips forward and skyward past high V-sit into horizontal elevated manna line, sink halfway down to acute 60-degree compression pause, and press cleanly back up.',
+  },
+  {
+    id: 'calisthenics_092',
+    name: 'Gymnastics Rings Iron Cross Deep Support Depression 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 10.0,
+    instructions:
+      'Strict 1.5 Protocol: Press straight-armed outward from support into strict 90-degree ring iron cross per Bernasconi joint torque standards, sink slightly lower below shoulder line, pull smoothly halfway upward to 60-degree adduction lock, drop back to horizontal cross, and recover.',
+  },
+  {
+    id: 'calisthenics_093',
+    name: 'Floor Parallettes Straight-Body Handstand Deep Deficit Press 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.6,
+    instructions:
+      'Strict 1.5 Protocol: From freestanding straight handstand atop high floor parallettes, lower nose deep between bars, drive halfway upward through acute elbow sticking-point pause, sink back into maximum depth, and lock out vertically with zero arch.',
+  },
+  {
+    id: 'calisthenics_094',
+    name: 'Weighted Backpack 18kg Strict Bar Muscle-Up Transition 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 9.5,
+    instructions:
+      'Strict 1.5 Protocol: Securing an 18kg chest-strapped backpack smoothly over doorway/outdoor high bar, pull forcefully past transition to top bar dip lockout, lower halfway into crisp elbows-behind-bar hover pause, press back up, then descend cleanly.',
+  },
+  {
+    id: 'calisthenics_095',
+    name: 'Floor Unilateral Counterbalanced Full Dragon Pistol Squat 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 9.3,
+    instructions:
+      'Strict 1.5 Protocol: Descend smoothly onto one stance heel with opposite straight leg wrapped tightly behind calf into full dragon pistol depth, pulse halfway upward into 90-degree unilateral torque pause, sink cleanly back down, and stand upright.',
+  },
+  {
+    id: 'calisthenics_096',
+    name: 'Heavy Band Resistance Ring Victorian Cross Straight-Arm Press 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 9.7,
+    instructions:
+      'Strict 1.5 Protocol: Suspend supine atop low gymnastics rings offloaded cleanly via heavy band waist loop, press straight arms downward past horizontal plane into ring-level Victorian alignment, pulse halfway back up, press flat again, and pause 3 seconds.',
+  },
+  {
+    id: 'calisthenics_097',
+    name: 'Wall-Bar Institutional Vertical Human Flag Straight-Body Press 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 9.8,
+    instructions:
+      'Strict 1.5 Protocol: Anchoring sideways atop institutional wooden stall bars with straight arms, raise locked straight legs upward past horizontal flag above parallel, lower smoothly to dead horizontal pause, press halfway back upward, and hold 4 seconds.',
+  },
+  {
+    id: 'calisthenics_098',
+    name: 'High-Ceiling Rig Strict No-Kip High-Pull Bar Muscle-Up 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 9.7,
+    instructions:
+      'Strict 1.5 Protocol: Execute a dead-hang strict chest-to-waist high pull transitioning smoothly over a fixed high-ceiling rig bar into straight-bar lockout, lower halfway into low sternum bar-dip hover pause, press back up, and control negative to hang.',
+  },
+  {
+    id: 'calisthenics_099',
+    name: 'Cable-Counterweight Full Iron Cross-to-Maltese Transition 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 9.9,
+    instructions:
+      'Strict 1.5 Protocol: Under minimal cable-pulley counterweight precision inside an anchored gymnastics rig, hold straight-arm horizontal iron cross, lean smoothly forward into straight-body Maltese plane pause, shift halfway back toward upright cross, and press Maltese again.',
+  },
+  {
+    id: 'calisthenics_100',
+    name: 'Rig-Anchored EZ-Grip False-Grip One-Arm Pull-Up Eccentric 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Gym',
+    equipmentNeeded: 'EZ-Bar',
+    scientificEffectivenessScore: 9.6,
+    instructions:
+      'Strict 1.5 Protocol: Lock chin over an anchored rig-mounted EZ-bar with single-arm false grip, lower smoothly down to 90-degree mid-range isometric elbow lock, pull halfway back up toward top shoulder depression pause, and finish slow eccentric descent.',
+  },
+
+  // =========================================================================
+  // BATCH 2 — BEGINNER (22 Total: 16 Home [101–116], 6 Gym [117–122]) | 4.0–6.0
+  // =========================================================================
+  {
+    id: 'calisthenics_101',
+    name: 'Doorframe Wall-Anchored Incline Push-Up Tempo',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 4.4,
+    instructions:
+      'Place palms slightly wider than shoulders against a waist-high countertop or sturdy doorframe casing with torso angled at 45 degrees and glutes squeezed tight. Lower sternum smoothly over a 3-second eccentric and press to terminal scapular protraction per Kotarsky incline load-scaling principles.',
+  },
+  {
+    id: 'calisthenics_102',
+    name: 'Floor Mat Supine Scapular Wall-Angel Glide',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.1,
+    instructions:
+      'Lie supine with lumbar curve softly flattened via posterior pelvic tilt, bend elbows to 90 degrees with wrists resting lightly on floor space, and glide arms smoothly overhead toward Y-reach. Restores thoracic extension and lower-trapezius upward rotation needed for safe inverted alignment.',
+  },
+  {
+    id: 'calisthenics_103',
+    name: 'Floor Space Tabletop Crab-Walk Reverse Dip Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.8,
+    instructions:
+      'Sit on household floor space with palms planted behind hips facing feet, lift pelvis upright into reverse tabletop alignment, and perform gentle micro-elbow bends before locking straight upward. Opens anterior shoulder capsule and activates triceps and posterior deltoids safely.',
+  },
+  {
+    id: 'calisthenics_104',
+    name: 'Doorway Bar Foot-Supported Squat-Assisted Pull-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.5,
+    instructions:
+      'Set a low step or stable stool beneath a doorway pull-up bar so balls of feet remain lightly touching during a crouched hang, then pull chest vertically while modulating minimal leg assistance. Builds unassisted vertical pulling mechanics across latissimus dorsi and biceps.',
+  },
+  {
+    id: 'calisthenics_105',
+    name: 'Gymnastics Rings Low-Strap Supinated Australian Pull-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.8,
+    instructions:
+      'Suspend home gymnastics rings at mid-chest height, hang underneath with knees bent 90 degrees and palms supinated facing shoulders, and row upper abdomen cleanly to rings. Generates high latissimus dorsi and biceps brachii recruitment (>60% MVIC) with zero lumbar compression.',
+  },
+  {
+    id: 'calisthenics_106',
+    name: 'Floor Parallettes Kneeling Scapular Push-Up Plus',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.0,
+    instructions:
+      'Grip parallel floor parallettes from a kneeling plank position with locked elbows and sink chest vertically between shoulder blades before driving forcefully upward into rounded serratus protraction. Maximizes serratus anterior %MVIC engagement to prevent scapular winging.',
+  },
+  {
+    id: 'calisthenics_107',
+    name: 'Household Floor Seated Straddle Pancake Lean Reach',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.3,
+    instructions:
+      'Sit tall on household floor space with straight legs opened wide into straddle, rotate pelvis forward from hip sockets rather than rounding spine, and walk fingertips gently ahead on floor. Builds active hip-flexor compression and adductor compliance for straddle press handstands.',
+  },
+  {
+    id: 'calisthenics_108',
+    name: 'Floor Space Half-Kneeling Ankle-Over-Toe Mobility Rock',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.2,
+    instructions:
+      'Adopt a half-kneeling stance over floor mat and glide front knee smoothly forward far past toes while pinning front heel firmly into carpet for 3-second end-range pauses. Unlocks closed-chain talocrural dorsiflexion essential for balanced pistol and shrimp squats.',
+  },
+  {
+    id: 'calisthenics_109',
+    name: 'Resistance Band Seated Behind-Neck Dislocate Pass-Through',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 4.7,
+    instructions:
+      'Sit tall on clear floor space holding a light resistance band wide in front of thighs with locked elbows, sweep arms smoothly overhead and behind back into gentle shoulder extension, then return evenly. Prepares glenohumeral capsule glide for skin-the-cats and Korean dips.',
+  },
+  {
+    id: 'calisthenics_110',
+    name: 'Floor Mat Straight-Leg Hollow-Rock Single-Leg Pulse',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 5.2,
+    instructions:
+      'Hold posterior pelvic tilt lumbar contact on floor space with one knee bent tightly toward chest and opposite straight leg hovering 15cm above carpet, pulsing gently forward and back. Bridges bent-knee hollow holds smoothly toward full straight-body gymnastics bracing.',
+  },
+  {
+    id: 'calisthenics_111',
+    name: 'Floor Parallettes Low-Block Bench-Style Foot-Planted Dip',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.3,
+    instructions:
+      'Grip low floor parallettes upright behind hips with knees bent and soles planted forward on mat, lower hips down until elbows reach 90 degrees keeping shoulders depressed away from ears, and press crisply to lockout. Builds closed-chain triceps lockout capacity safely.',
+  },
+  {
+    id: 'calisthenics_112',
+    name: 'Doorway Pull-Up Bar Pronated Shoulder-Width Top-Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.7,
+    instructions:
+      'Use a step to step into chin-over-bar pronated position on a secure doorway bar, depress shoulder blades firmly downward holding upper chest close to hands for 12–15 seconds, and step smoothly down. Establishes isometric pulling peak-contraction strength.',
+  },
+  {
+    id: 'calisthenics_113',
+    name: 'Floor Space Bear-Crawl Contralateral Slow Step Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.9,
+    instructions:
+      'Hover knees 3cm clear of household floor space in quadruped plank, simultaneously advance right palm and left forefoot 10cm, pause 2 seconds resisting hip sway, and alternate sides. Integrates closed-chain wrist pressure with cross-body abdominal bracing.',
+  },
+  {
+    id: 'calisthenics_114',
+    name: 'Light 5kg Backpack Wall-Sit Single-Heel Hover Balance',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 5.4,
+    instructions:
+      'Lean spine flat against hallway wall at 75 degrees knee flexion wearing a snug 5kg backpack, lift one heel 2cm clear while keeping toes planted, and hold alternating 15-second unilateral isometric loads. Builds foundational single-leg patellar tendon and vastus control.',
+  },
+  {
+    id: 'calisthenics_115',
+    name: 'Resistance Band Doorway Standing Face-Pull External Turn',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 5.1,
+    instructions:
+      'Anchor a light band at eye level in doorway latch, draw handles smoothly toward temples while externally rotating knuckles backward into double-biceps posture. Reinforces infraspinatus and posterior deltoid balance against anterior ring-support dominance.',
+  },
+  {
+    id: 'calisthenics_116',
+    name: 'Household Floor Prone W-to-Y Scapular Slide Lift',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.6,
+    instructions:
+      'Lie prone over household mat with forehead tucked neutral, elevate bent elbows into compact W-shape squeezing mid-back, and extend arms smoothly overhead into Y alignment without upper-trap shrugging. Primes lower-trapezius overhead stabilization cleanly.',
+  },
+  {
+    id: 'calisthenics_117',
+    name: 'Wall-Bar Institutional Passive Rib-Cage Hang Stretch',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 4.5,
+    instructions:
+      'Grasp the top rung of institutional wooden stall bars facing outward with entire spine resting gently against rungs behind, exhale deeply letting legs hang lightly toward floor with toes grazing baseboard. Restores overhead thoracic and latissimus length safely.',
+  },
+  {
+    id: 'calisthenics_118',
+    name: 'Power-Rack High-Pin Band-Free Eccentric Bar Hang Release',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 5.6,
+    instructions:
+      'Set a fixed Olympic barbell atop high power-rack J-hooks, step off a low plyo box into active depressed shoulder hang, hold 15 seconds gripping tightly, and descend gently onto feet without jarring shoulders. Conditions passive-to-active grip and scapular tolerance.',
+  },
+  {
+    id: 'calisthenics_119',
+    name: 'Cable Seated Straight-Arm Scapular Depression Pulldown',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 5.2,
+    instructions:
+      'Sit upright beneath a light overhead straight-bar cable pulley keeping elbows 100 percent locked straight, pull shoulder blades crisply downward away from ears for a 2-second hold, and control upward elevation. Directly teaches lower-trapezius depression needed for dips and L-sits.',
+  },
+  {
+    id: 'calisthenics_120',
+    name: 'Dip-Station Machine Foot-Touch Parallel Bar Support Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 5.9,
+    instructions:
+      'Press upright atop commercial parallel dip-station bars with toes resting lightly on base footplate to offload minimal load while stacking shoulders directly over wrists in hollow alignment. Eliminates shoulder-shrug collapse before dynamic dipping begins.',
+  },
+  {
+    id: 'calisthenics_121',
+    name: 'EZ-Bar Low-Rack Pronated Australian Bodyweight Row',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'EZ-Bar',
+    scientificEffectivenessScore: 5.7,
+    instructions:
+      'Pin an EZ-bar securely across squat-rack safety bars at hip height, grasp the angled outer cambers pronated with knees bent comfortably, and pull sternum upward smoothly into pause. Uses comfortable semi-pronated wrist geometry to reinforce mid-back retraction.',
+  },
+  {
+    id: 'calisthenics_122',
+    name: 'Cable Dual-Pulley Standing Iron Cross Abduction Prep',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 5.5,
+    instructions:
+      'Stand centered inside a dual-cable crossover frame with handles set above shoulder height under light stack resistance, lock elbows straight, and press palms smoothly downward to horizontal 90-degree T-alignment. Introduces Bernasconi horizontal adduction shoulder mechanics safely.',
+  },
+
+  // =========================================================================
+  // BATCH 2 — INTERMEDIATE (38 Total: 26 Home [123–148], 12 Gym [149–160]) | 6.1–8.0
+  // =========================================================================
+  {
+    id: 'calisthenics_123',
+    name: 'Floor Space Alternating Shoulder-Tap High Plank Lock',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 6.4,
+    instructions:
+      'Adopt a hollow high-plank stance on household floor space with feet hip-width, slowly lift one palm to tap opposite deltoid for 2 seconds without letting pelvis shift or rotate, and alternate rhythmically. Builds unilateral closed-chain serratus and oblique anti-rotation control.',
+  },
+  {
+    id: 'calisthenics_124',
+    name: 'Doorway Pull-Up Bar Commando Alternating-Ear Pull-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.5,
+    instructions:
+      'Stand sideways beneath a doorway pull-up bar grabbing staggered neutral palms hand-in-front-of-hand, pull body vertically alternating left shoulder then right shoulder smoothly past the bar plane. Amplifies unilateral latissimus, brachialis, and lateral core engagement.',
+  },
+  {
+    id: 'calisthenics_125',
+    name: 'Floor Parallettes Piked-Feet Handstand Shoulder Shrug',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.1,
+    instructions:
+      'Elevate feet onto a sturdy chair or couch gripping low floor parallettes in tight vertical L-pike alignment, sink torso gently between shoulders with locked elbows, then press maximally upward toward ears. Strengthens upward scapular rotation under inverted load.',
+  },
+  {
+    id: 'calisthenics_126',
+    name: 'Gymnastics Rings Neutral-Grip Unassisted Deep Ring Dip',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.8,
+    instructions:
+      'Suspend freely atop neutral-facing home gymnastics rings, descend controlled until biceps graze ring tops keeping elbows tucked tightly near ribs, and press smoothly to full locked straight-arm support. Drives superior triceps, pec, and rotator cuff EMG versus bench dips.',
+  },
+  {
+    id: 'calisthenics_127',
+    name: 'Floor Space Wall-Facing Handstand Heel-Pull Balance Tap',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 7.7,
+    instructions:
+      'Walk into a crisp chest-to-wall handstand on clear floor space, lightly press fingertips downward into carpet to float both toes 3cm off wall into silent freestanding balance for 4 seconds, then softly re-tap wall. Directly calibrates inverted wrist-strategy CoP control.',
+  },
+  {
+    id: 'calisthenics_128',
+    name: 'Doorway Pull-Up Bar Alternating Scapular-to-Sternum Pull',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.2,
+    instructions:
+      'From dead hang on doorway bar, first execute a sharp scapular depression pause with locked elbows, immediately transition without swinging into a full sternum pull-up, and reverse smoothly through the scapular stop. Sequences clean vertical kinetic initiation.',
+  },
+  {
+    id: 'calisthenics_129',
+    name: 'Floor Parallettes Seated Straddle-Leg L-Sit Tuck Hover',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.4,
+    instructions:
+      'Press upward atop parallel floor parallettes straddling legs comfortably outside arms with knees softly bent, hold horizontal elevation cleanly for 15 seconds keeping arms straight and scapulae depressed. Trains straddle-V compression symmetry.',
+  },
+  {
+    id: 'calisthenics_130',
+    name: 'Gymnastics Rings Chest-to-Ring Pronated Wide Body Row',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.3,
+    instructions:
+      'Walk feet forward under low-set gymnastics rings until torso hangs nearly horizontal, flare elbows out at 65 degrees with pronated palms, and row upper chest level with rings. Heavily targets posterior deltoids, rhomboids, and middle trapezius.',
+  },
+  {
+    id: 'calisthenics_131',
+    name: 'Floor Space Hindu-Dive Swoop-Through Calisthenics Push-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 6.7,
+    instructions:
+      'Start in downward-dog pike on household floor space, glide nose forward skimming mat smoothly upward into arched upward-dog press, and push hips sharply backward along the reverse arc. Develops rhythmic anterior shoulder-to-thoracic dynamic mobility.',
+  },
+  {
+    id: 'calisthenics_132',
+    name: 'Resistance Band Doorframe Standing Planche-Lean Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 6.9,
+    instructions:
+      'Loop a medium resistance band behind upper back anchored into lower doorway frame while leaning horizontally into pseudo-planche hands-back push-up posture atop floor mat. Combines protraction resistance with progressive forward center-of-mass overload.',
+  },
+  {
+    id: 'calisthenics_133',
+    name: 'Floor Space One-Legged Elevated-Hip Reverse Tabletop Press',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 6.5,
+    instructions:
+      'Support upper body in reverse crab tabletop on clear floor space with one heel grounded and opposite straight leg pointed skyward, bend elbows shallowly downward and drive glute-and-triceps extension upward evenly. Enhances posterior shoulder extension and pelvic drive.',
+  },
+  {
+    id: 'calisthenics_134',
+    name: 'Medium 10kg Backpack Strict Neutral-Grip Doorway Chin-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 7.9,
+    instructions:
+      'Strap a balanced 10kg backpack snugly onto torso and execute strict neutral-parallel doorway pull-ups without knee swing, pausing 1 second chin clear of bar before controlling a 3-second eccentric descent. Accelerates vertical relative strength progression.',
+  },
+  {
+    id: 'calisthenics_135',
+    name: 'Gymnastics Rings Turned-In-to-Turned-Out Support Twist',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.0,
+    instructions:
+      'Hold locked straight-arm support atop home gymnastics rings and smoothly rotate thumbs from inward pronation all the way through 45-degree external RTO supination without dipping elbows. Builds spiral-line glenohumeral control and distal biceps tendon durability.',
+  },
+  {
+    id: 'calisthenics_136',
+    name: 'Floor Parallettes Slow 4-Second Negative Pike Push-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.6,
+    instructions:
+      'Elevate toes atop sofa or low bench gripping floor parallettes in tight inverted pike, track shoulders forward past bar line descending through a crisp 4-second deep deficit negative, and drive powerfully overhead to shrug lockout.',
+  },
+  {
+    id: 'calisthenics_137',
+    name: 'Floor Space Side-to-Side Lateral Bear-Crawl Shuffle',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 6.6,
+    instructions:
+      'Hover knees low off household floor space in crisp quadruped bear plank and travel sideways laterally stepping left hand with right foot cleanly across room width before reversing. Challenges lateral scapular stabilization and rotational core control.',
+  },
+  {
+    id: 'calisthenics_138',
+    name: 'Doorway Bar Hanging Windshield Knee-Sweep Pendulum',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.1,
+    instructions:
+      'Hang suspended from a doorway bar with tucked knees raised slightly past horizontal hip height and sweep compressed knees cleanly side-to-side through a smooth 90-degree arc keeping shoulder girdle pinned still. Targets obliques and latissimus rotational control.',
+  },
+  {
+    id: 'calisthenics_139',
+    name: 'Gymnastics Rings Assisted Tuck-Planche Straight-Arm Dip',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.5,
+    instructions:
+      'Hook one toe lightly onto a low bench or strap in ring support, tuck opposite knee tight toward chest leaning shoulders steadily forward ahead of rings, and pulse gently through shallow controlled dips into straight-arm protraction.',
+  },
+  {
+    id: 'calisthenics_140',
+    name: 'Medium 8kg Backpack Elevated-Heel Narrow Pistol Squat',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 7.8,
+    instructions:
+      'Slide a thin 2cm book wedge underneath stance heel wearing an 8kg backpack, extend opposite leg rigidly straight forward, and descend completely calf-to-hamstring before driving vertically upward without hip shift. Scales unilateral knee-extensor force smoothly.',
+  },
+  {
+    id: 'calisthenics_141',
+    name: 'Floor Space Prone Elbow-Stand-to-High-Plank Switch',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 6.8,
+    instructions:
+      'Begin in rigid forearm plank on floor space, plant right palm directly beneath shoulder pressing upward before matching left hand into crisp high plank, then reverse evenly leading opposite arm. Trains closed-chain triceps power and minimal pelvic wobble.',
+  },
+  {
+    id: 'calisthenics_142',
+    name: 'Resistance Band Ring-Anchored Straight-Arm Pelican Prep',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 7.3,
+    instructions:
+      'Loop a medium resistance band across chest-height rings supporting hips while walking knees slightly forward into behind-back supinated straight-arm lean, pausing 3 seconds in controlled biceps-tendon stretch before pressing back upright.',
+  },
+  {
+    id: 'calisthenics_143',
+    name: 'Doorway Pull-Up Bar Isometric 90-Degree Chin Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.4,
+    instructions:
+      'Pull smoothly up to exact 90-degree elbow angle gripping doorway bar supinated with elbows tucked ahead of ribs, arrest body motion dead-still for 15 seconds maintaining proud chest and zero scapular winging, then lower through 4-second descent.',
+  },
+  {
+    id: 'calisthenics_144',
+    name: 'Floor Parallettes Tuck-Sit-to-Straight-Plank Shoot-Through',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.7,
+    instructions:
+      'From tucked L-sit atop parallel floor parallettes, keep elbows strictly locked while sweeping tucked shins smoothly backward between arms into rigid hollow high plank, pause 1 second, and pull legs cleanly back through to L-sit.',
+  },
+  {
+    id: 'calisthenics_145',
+    name: 'Gymnastics Rings Single-Arm Assisted Archer Push-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.9,
+    instructions:
+      'Hover low home gymnastics rings just above floor mat, lower body toward working right palm while gliding straight left arm laterally outward to full horizontal extension, and drive upward asymmetrically without torso twist.',
+  },
+  {
+    id: 'calisthenics_146',
+    name: 'Floor Space Freestanding Baby-Freeze Elbow-Side Balance',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 6.9,
+    instructions:
+      'Plant splayed hands on clear floor space, brace right hip gently atop bent right elbow while resting opposite knee softly on outer left forearm, and float toes smoothly off mat for 5-second unilateral rotational balance holds.',
+  },
+  {
+    id: 'calisthenics_147',
+    name: 'Medium 12kg Backpack Parallel-Floor Deficit Push-Up Pause',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 7.6,
+    instructions:
+      'Support hands atop twin stable books or low parallettes wearing a snugly fitted 12kg backpack, lower chest deep past palm plane holding a strict 2-second isometric stretch above floor, and explode cleanly back to straight-arm protraction.',
+  },
+  {
+    id: 'calisthenics_148',
+    name: 'Doorway Bar Hanging Tuck-Front-Lever Flutter Kick',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.0,
+    instructions:
+      'Establish a clean horizontal tuck front lever beneath doorway pull-up bar with locked elbows and depressed lats, then alternate extending left and right shins briefly toward half-lay before tucking back without hip drop.',
+  },
+  {
+    id: 'calisthenics_149',
+    name: 'Wall-Bar Institutional Vertical Stall-Bar Assisted V-Sit',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 7.4,
+    instructions:
+      'Stand facing away from institutional wooden stall bars gripping lower rung behind hips, lean torso softly against upright slats, and elevate straightened legs past horizontal toward vertical nose-to-shin V-compression.',
+  },
+  {
+    id: 'calisthenics_150',
+    name: 'High-Rig Fixed Straight-Bar Neutral-Tempo Bar Dip',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 7.5,
+    instructions:
+      'Press cleanly atop an elevated single straight rack barbell pinned securely in rig brackets, lean shoulders forward slightly ahead of hands while dipping chest near bar plane, and press crisply to hollow straight-arm lockout.',
+  },
+  {
+    id: 'calisthenics_151',
+    name: 'Cable Overhead Dual-Pulley Ring-Support Iron Cross Prep',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 7.6,
+    instructions:
+      'Set dual commercial cable stacks overhead with stirrup handles, kneel centered between towers, lock elbows dead straight, and draw handles downward from 45-degree T-angle into firm adduction beside hips matching ring cross shoulder torque.',
+  },
+  {
+    id: 'calisthenics_152',
+    name: 'Dip-Station Machine Weighted-Belt Slow 4s Eccentric Dip',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 7.8,
+    instructions:
+      'Attach a calibrated dip-belt plate load at a rigid commercial parallel dip station, lock upright support with depressed scapulae, lower smoothly across a strict 4-second descent below 90 degrees, and drive firmly back to top lockout.',
+  },
+  {
+    id: 'calisthenics_153',
+    name: 'Power-Rack High-Bar Hanging Knee-to-Bar Pike Raise',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 7.2,
+    instructions:
+      'Suspend from an overhead straight rack cross-bar with active lats preventing swing, flex hips cleanly upward touching shins lightly against steel bar above eyes, and lower legs slowly into crisp hollow extension.',
+  },
+  {
+    id: 'calisthenics_154',
+    name: 'Cable Pulley Waist-Harness Assisted Back Lever Tuck Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 7.7,
+    instructions:
+      'Secure a waist counterweight belt clipped to overhead cable stack inside a high rig, invert through rings or straight bar into horizontal prone tucked back lever, and hold straight-arm tension for 15 calibrated seconds.',
+  },
+  {
+    id: 'calisthenics_155',
+    name: 'Wall-Bar Institutional Assisted One-Legged Flag Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 7.9,
+    instructions:
+      'Anchor wide vertical hands atop institutional stall bars sideways, tuck bottom knee closely toward torso while extending top leg straight horizontally parallel to floor, enforcing crisp bottom-arm push and top-arm pull symmetry.',
+  },
+  {
+    id: 'calisthenics_156',
+    name: 'EZ-Bar Anchored High-Rack Close-Grip Chest-to-Bar Chin',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'EZ-Bar',
+    scientificEffectivenessScore: 7.3,
+    instructions:
+      'Lock an EZ-bar cleanly across top squat-rack pull-up hooks, grasp inner supinated bends, and pull forcefully until lower pectorals tap the center camber while holding hollow body tension without leg kick.',
+  },
+  {
+    id: 'calisthenics_157',
+    name: 'High-Rig Fixed Barbell Elevated-Box Pike Handstand Shrug',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 7.0,
+    instructions:
+      'Set feet atop a tall plyometric box gripping a low rack-pinned straight barbell shoulder-width in vertical inverted pike, sink shoulders down smoothly with locked elbows, and shrug maximally skyward.',
+  },
+  {
+    id: 'calisthenics_158',
+    name: 'Machine Assisted Chin-Up Rig False-Grip Pull-to-Waist',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 7.4,
+    instructions:
+      'Position knees on an assisted dip/chin counterweight platform underneath a straight overhead bar in full false grip, sweeping elbows rapidly backward to drive bar straight down toward upper abdomen level.',
+  },
+  {
+    id: 'calisthenics_159',
+    name: 'Cable Low-Anchor Belt-Tethered Pseudo-Planche Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 7.1,
+    instructions:
+      'Clip a rear waist strap into a light low pulley anchor behind hands placed backward on gym mat, lean shoulders heavily forward past wrists against backward cable drag, and lock protractive planche tension for 20 seconds.',
+  },
+  {
+    id: 'calisthenics_160',
+    name: 'Wall-Bar Institutional Hanging Thoracic-Arch-to-Tuck Curl',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 6.9,
+    instructions:
+      'Hang from top institutional stall-bar rung facing away with heels resting gently on mid rungs, open ribcage smoothly into thoracic arch against bar contour, then curl pelvis forcefully forward into hollow abdominal lock.',
+  },
+
+  // =========================================================================
+  // BATCH 2 — ADVANCED (25 Total: 17 Home [161–177], 8 Gym [178–185]) | 8.1–9.2
+  // =========================================================================
+  {
+    id: 'calisthenics_161',
+    name: 'Floor Space Freestanding Straight-Body Handstand Walk',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 8.6,
+    instructions:
+      'Kick smoothly into freestanding vertical handstand on open hallway floor space, shift center of mass cleanly forward and laterally onto stance hand per Vannozzi locomotion mechanics, and take 12–16 controlled alternating steps.',
+  },
+  {
+    id: 'calisthenics_162',
+    name: 'Doorway Bar Strict Wide-Grip Sternum-Touch Pull-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.4,
+    instructions:
+      'Grip doorway/outdoor bar 1.5x shoulder-width pronated with hollow torso alignment, drive elbows powerfully downward and back leaning chest slightly horizontal at peak height so lower sternum makes crisp contact with bar.',
+  },
+  {
+    id: 'calisthenics_163',
+    name: 'Gymnastics Rings Strict L-Sit-to-Shoulder-Stand Press',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.9,
+    instructions:
+      'Hold rock-solid straight-leg L-sit atop home gymnastics rings, smoothly elevate hips skyward leaning shoulders steadily forward into controlled bent-arm ring shoulder stand balancing forearms lightly against straps before reversing slowly.',
+  },
+  {
+    id: 'calisthenics_164',
+    name: 'Floor Parallettes Strict Pike Press-to-Handstand Lift',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.1,
+    instructions:
+      'Start standing with toes tucked tightly behind floor parallettes and palms gripping cleanly, lean shoulders forward past wrists per Prassas press-handstand CoM alignment, float straight legs gracefully upward, and stack vertically overhead.',
+  },
+  {
+    id: 'calisthenics_165',
+    name: 'Floor Space Unilateral Single-Arm Strict Floor Push-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 8.5,
+    instructions:
+      'Set feet just wider than hips and center one splayed palm under sternum on floor space while locking free hand behind lumbar curve, descend smoothly keeping shoulders dead square to floor, and press explosively upward.',
+  },
+  {
+    id: 'calisthenics_166',
+    name: 'Doorway Pull-Up Bar Single-Leg Extended Front Lever Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.8,
+    instructions:
+      'Suspend horizontally underneath a solid doorway bar with straight elbows and depressed scapulae, keep one knee tucked tight toward sternum while extending opposite leg dead straight horizontal for 10 seconds per side.',
+  },
+  {
+    id: 'calisthenics_167',
+    name: 'Gymnastics Rings Slow-Tempo Ring Muscle-Up Negative',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.7,
+    instructions:
+      'Begin in strict RTO top support on home gymnastics rings in deep false grip, descend into chest-to-ring bottom dip, roll backward smoothly through a strict 6-second controlled eccentric transition, and finish dead straight hang.',
+  },
+  {
+    id: 'calisthenics_168',
+    name: 'Heavy 15kg Backpack Strict Chest-to-Wall Deficit HSPU',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 8.9,
+    instructions:
+      'Brace hands atop high floor parallettes facing a solid wall wearing a snugly strapped 15kg backpack, walk toes vertically overhead, lower crown smoothly well below bar line with elbows tracking forward, and drive cleanly upright.',
+  },
+  {
+    id: 'calisthenics_169',
+    name: 'Floor Parallettes Straddle-Leg Planche Negative Lower',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.0,
+    instructions:
+      'Stack straddled legs cleanly inverted atop parallel floor parallettes, shift shoulders steadily ahead of wrists with completely locked straight elbows, and lower straight straddle body smoothly down into horizontal planche hover.',
+  },
+  {
+    id: 'calisthenics_170',
+    name: 'Gymnastics Rings Supinated Straight-Arm Azarian Roll Prep',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.1,
+    instructions:
+      'Invert smoothly backward into straddle back lever between home gymnastics rings keeping elbows dead straight and palms supinated, then drive straight arms laterally outward attempting upward pull toward ring-cross plane.',
+  },
+  {
+    id: 'calisthenics_171',
+    name: 'Floor Space Freestanding Alternating Handstand Shoulder Tap',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 8.6,
+    instructions:
+      'Hold stacked freestanding vertical handstand on clear floor space, shift pelvis and ribcage smoothly laterally over left wrist to unweight right palm cleanly for a crisp shoulder touch, plant quietly, and alternate sides.',
+  },
+  {
+    id: 'calisthenics_172',
+    name: 'Doorway Bar Strict Assisted One-Arm Finger-Tip Pull-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.8,
+    instructions:
+      'Grasp doorway pull-up bar firmly with working hand while placing just two opposite fingertips lightly atop a suspended towel loop at shoulder width, and execute strict vertical chin-over-bar pulls resisting lateral twist.',
+  },
+  {
+    id: 'calisthenics_173',
+    name: 'Heavy 18kg Backpack Floor Parallettes Deep L-Sit Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 8.3,
+    instructions:
+      'Wear a firmly chest-strapped 18kg backpack gripping floor parallettes upright with locked arms, depress shoulders fiercely downward, and elevate locked legs cleanly horizontal for 12-second maximal core compression holds.',
+  },
+  {
+    id: 'calisthenics_174',
+    name: 'Resistance Band Overhead-Loop Ring Maltese Negative Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 8.7,
+    instructions:
+      'Set rings just clear of floor mat with a heavy overhead band supporting pelvic center of mass, turn palms wide supinated outward outside shoulder width, and lower straight body smoothly into brief horizontal Maltese hover.',
+  },
+  {
+    id: 'calisthenics_175',
+    name: 'Gymnastics Rings Inverted Hang-to-L-Sit-to-Support Flow',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.4,
+    instructions:
+      'Begin inverted vertically between rings, slowly curl hips downward into tucked front lever, pull vertically past false-grip sternum transition smoothly upward into dip lockout, and finish crisp 5-second L-sit compression hold.',
+  },
+  {
+    id: 'calisthenics_176',
+    name: 'Floor Space Free-Standing Deep Hawaiian Ankle-Crossed Squat',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 8.2,
+    instructions:
+      'Rest non-working outer ankle squarely atop opposite stance thigh just above patella in standing figure-four posture, sink hips deep into full-depth single-leg squat keeping torso upright, and drive smoothly back upward.',
+  },
+  {
+    id: 'calisthenics_177',
+    name: 'Doorway Pull-Up Bar Full Tuck Front-Lever Touch Pull',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.5,
+    instructions:
+      'Hold a clean horizontal tucked front lever beneath doorway pull-up bar, drive shoulder blades forcefully into retraction while maintaining bent tucked knees, and pull hips all the way upward to tap bar directly.',
+  },
+  {
+    id: 'calisthenics_178',
+    name: 'High-Ceiling Rig Bar Strict Slow Bar Muscle-Up Negative',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 8.7,
+    instructions:
+      'Begin locked out atop a fixed overhead high-ceiling steel rig bar, dip chest down cleanly to bar crease, roll wrists slowly backward in deep false grip over a 5-second negative transition, and arrest smoothly at bottom dead hang.',
+  },
+  {
+    id: 'calisthenics_179',
+    name: 'Wall-Bar Institutional Full-Body Straight Human Flag Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 9.2,
+    instructions:
+      'Grip institutional wooden stall bars sideways with arms wide and locked straight, push bottom palm fiercely away while pulling top hand down, and hold perfectly straight ankles-together horizontal flag perpendicular to wall for 6 seconds.',
+  },
+  {
+    id: 'calisthenics_180',
+    name: 'Cable Counterweight Belt Full Front Lever Row-to-Hip',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 8.9,
+    instructions:
+      'Clip minimal overhead counterweight cable pulley support to pelvic belt beneath a straight high rig bar, lock dead-straight horizontal body alignment, and row bar forcefully straight into hip crease squeezing rhomboids and rear delts.',
+  },
+  {
+    id: 'calisthenics_181',
+    name: 'Power-Rack High-Bar Strict Stalder Press-to-Handstand',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 9.1,
+    instructions:
+      'Start in straddle L-support atop a fixed rigid power-rack straight bar, press shoulders forward while sweeping wide straddled legs cleanly backward past bar height with straight elbows, and close seamlessly into vertical bar handstand.',
+  },
+  {
+    id: 'calisthenics_182',
+    name: 'Dip-Station Machine Weighted-Belt 20kg Korean Bar Dip',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 8.6,
+    instructions:
+      'Secure a 20kg belt-loaded plate around waist facing away from a stable straight horizontal dip bar rig, grip pronated behind lower back, sink smoothly into deep shoulder extension below bar line, and press strictly upward.',
+  },
+  {
+    id: 'calisthenics_183',
+    name: 'Cable Pulley Counterweight Ring Azarian Roll-Out Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 9.0,
+    instructions:
+      'Attach light overhead cable counterweight support to gymnastics rig harness, invert into straight-body back lever, and pull straight supinated arms outward through horizontal Azarian rotation arresting smoothly at 90-degree iron cross.',
+  },
+  {
+    id: 'calisthenics_184',
+    name: 'Wall-Bar Institutional Inverted Pike Climb to Handstand',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 8.5,
+    instructions:
+      'Plant hands firmly on floor mat 25cm out from institutional stall bars, place toes on bottom rung in compressed pike, and walk feet rung-by-rung vertically upward maintaining hollow rib alignment into wall-supported handstand.',
+  },
+  {
+    id: 'calisthenics_185',
+    name: 'EZ-Bar Rig-Mounted Heavy Eccentric One-Arm Chin Negative',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'EZ-Bar',
+    scientificEffectivenessScore: 8.8,
+    instructions:
+      'Mount an EZ-bar cleanly atop high squat-rack J-hooks, step into top chin-over-bar lock gripping the angled inner camber with one hand, release opposite arm behind back, and control a smooth 6-second single-arm eccentric descent.',
+  },
+
+  // =========================================================================
+  // BATCH 2 — ELITE (15 Total: 11 Home [186–196], 4 Gym [197–200]) | 9.3–10.0
+  // Exclusive Strict 1.5 Repetition Protocol
+  // =========================================================================
+  {
+    id: 'calisthenics_186',
+    name: 'Hyper-Advanced Full Straight-Body Planche Push-Up 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 10.0,
+    instructions:
+      'Strict 1.5 Protocol: Lock full straight-body horizontal planche atop floor parallettes with maximal scapular protraction, lower sternum smoothly down to bar plane, press halfway back into 90-degree sticking-point pause, dip back down, and drive straight-arm lockout.',
+  },
+  {
+    id: 'calisthenics_187',
+    name: 'Hyper-Advanced Doorway Bar Full Front Lever Touch Rise 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.8,
+    instructions:
+      'Strict 1.5 Protocol: Begin suspended in dead-flat straight-body front lever beneath doorway pull-up bar, rise cleanly horizontally pulling pelvis smoothly to touch bar, drop halfway to mid-range horizontal tension hold, touch bar again, and return slowly.',
+  },
+  {
+    id: 'calisthenics_188',
+    name: 'Hyper-Advanced Gymnastics Rings Azarian-to-Cross Hold 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.9,
+    instructions:
+      'Strict 1.5 Protocol: Roll straight-armed backward from back lever through full supinated ring Azarian into 90-degree horizontal iron cross, sink halfway down below ring plane under maximal adductor tension, press cleanly back to strict cross hold, and pause.',
+  },
+  {
+    id: 'calisthenics_189',
+    name: 'Hyper-Advanced Floor Freestanding 90-Degree Handstand Press 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 9.8,
+    instructions:
+      'Strict 1.5 Protocol: From freestanding straight vertical handstand on clear floor space, lower slowly with locked hollow torso into horizontal bent-arm planche hover, press halfway up past 45 degrees, drop back into horizontal hover, and drive vertically to handstand.',
+  },
+  {
+    id: 'calisthenics_190',
+    name: 'Hyper-Advanced Rings Strict Inverted Cross-to-Support Press 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 10.0,
+    instructions:
+      'Strict 1.5 Protocol: From vertical handstand atop home gymnastics rings, open straight arms outward into dead-horizontal inverted cross pause, lower halfway past ring strap level, pull straight-armed back to inverted cross lock, and press cleanly overhead.',
+  },
+  {
+    id: 'calisthenics_191',
+    name: 'Hyper-Advanced Doorway Bar Unassisted One-Arm Chin-Up 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.7,
+    instructions:
+      'Strict 1.5 Protocol: From dead straight-arm single-arm hang on doorway bar, pull strictly chin-over-bar keeping non-working arm behind back, lower halfway to 90-degree isometric elbow lock, pull back over bar, and descend smoothly over 5 seconds.',
+  },
+  {
+    id: 'calisthenics_192',
+    name: 'Hyper-Advanced Heavy 20kg Backpack Strict Ring Muscle-Up 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 9.6,
+    instructions:
+      'Strict 1.5 Protocol: Securing a tight 20kg backpack in false grip beneath home gymnastics rings, pull strictly without kip through deep transition to RTO lockout, lower halfway into mid-dip sternum hover, press back to RTO support, and descend smoothly.',
+  },
+  {
+    id: 'calisthenics_193',
+    name: 'Hyper-Advanced Floor Parallettes Full Maltese Planche Press 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.9,
+    instructions:
+      'Strict 1.5 Protocol: Grip floor parallettes wide with backward-angled wrists, lower straight horizontal body down to shoulder-level Maltese plane, press halfway upward toward straddle planche hover, sink back to Maltese pause, and finish upward recovery.',
+  },
+  {
+    id: 'calisthenics_194',
+    name: 'Hyper-Advanced Rings Full-Lay Hefesto-to-Support Curl 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.7,
+    instructions:
+      'Strict 1.5 Protocol: From behind-back supinated hang below home gymnastics rings, curl forcefully upward past horizontal torso plane toward Korean support, lower halfway into 90-degree rear biceps-tendon pause, curl back to top, and descend controlled.',
+  },
+  {
+    id: 'calisthenics_195',
+    name: 'Hyper-Advanced Heavy Band Full-Body Ring Pelican-to-Cross 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 9.4,
+    instructions:
+      'Strict 1.5 Protocol: Loop a heavy resistance band across waist between gymnastics rings, curl straight-bodied backward into full supinated Pelican biceps extension, pull halfway forward to chest-level cross hover, extend back to deep Pelican, and recover.',
+  },
+  {
+    id: 'calisthenics_196',
+    name: 'Hyper-Advanced Floor Space Straight-Arm Manna Hold Pulse 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 9.5,
+    instructions:
+      'Strict 1.5 Protocol: From backward palms planted on household floor space, drive hips far forward raising horizontal legs high overhead in pure straight-arm manna, dip hips halfway toward V-sit compression angle, press horizontally back to manna lock, and hold.',
+  },
+  {
+    id: 'calisthenics_197',
+    name: 'Hyper-Advanced Wall-Bar Vertical Flag-to-Pike Side Press 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 9.7,
+    instructions:
+      'Strict 1.5 Protocol: Anchor straight arms wide atop institutional wooden stall bars in horizontal human flag, fold torso smoothly downward into side-pike hover, press straight back above horizontal, return halfway to horizontal pause, and hold 4 seconds.',
+  },
+  {
+    id: 'calisthenics_198',
+    name: 'Hyper-Advanced High-Rig Weighted 22kg Bar Muscle-Up 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 9.6,
+    instructions:
+      'Strict 1.5 Protocol: Wearing a 22kg dip belt below a high-ceiling steel rig bar, execute a strict dead-hang bar muscle-up to straight-arm dip lockout, lower halfway into elbows-back sternum bar hover, press back to lockout, and control negative descent.',
+  },
+  {
+    id: 'calisthenics_199',
+    name: 'Hyper-Advanced Cable-Offloaded Full Victorian Cross Press 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 9.8,
+    instructions:
+      'Strict 1.5 Protocol: Under minimal precision cable counterweight support inside a gymnastics rig, hold supine straight-body Victorian cross level with rings, dip torso slightly below ring line, press halfway back into mid-range depression lock, dip again, and lock horizontal.',
+  },
+  {
+    id: 'calisthenics_200',
+    name: 'Hyper-Advanced Rig EZ-Bar Weighted 18kg Front Lever Row 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Gym',
+    equipmentNeeded: 'EZ-Bar',
+    scientificEffectivenessScore: 9.5,
+    instructions:
+      'Strict 1.5 Protocol: Wearing an 18kg belt weight suspended in dead-flat horizontal front lever underneath an anchored rig EZ-bar, row pelvis cleanly upward to bar, lower halfway to 90-degree bent-arm lever pause, pull back to touch, and extend straight.',
+  },
+
+  // =========================================================================
+  // BATCH 3 — BEGINNER (22 Total: 16 Home [201–216], 6 Gym [217–222]) | 4.0–6.0
+  // =========================================================================
+  {
+    id: 'calisthenics_201',
+    name: 'Doorway Frame High-Angle Wall Push-Up Protraction',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 4.2,
+    instructions:
+      'Stand upright facing a smooth wall or wide doorframe casing with palms planted at sternum level and heels slightly angled back, lower nose smoothly toward wall keeping elbows tucked 45 degrees, and press back pushing scapulae fully apart into serratus protraction.',
+  },
+  {
+    id: 'calisthenics_202',
+    name: 'Floor Mat Kneeling Cat-Cow Pelvic Retroversion Drill',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.1,
+    instructions:
+      'Set knees below hips and palms directly under shoulders on household floor space, alternate smoothly between relaxed lumbar extension and crisp pelvic retroversion flattening lower back curves per radiographic handstand alignment protocols.',
+  },
+  {
+    id: 'calisthenics_203',
+    name: 'Floor Space Seated Straddle Straight-Leg Scissors Hover',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.7,
+    instructions:
+      'Sit tall on floor mat with fingertips lightly anchored beside thighs, elevate one straightened leg cleanly 12cm off carpet keeping quad locked rigid before alternating smoothly across slow 2-second pauses. Conditions active hip-flexor compression without spinal rounding.',
+  },
+  {
+    id: 'calisthenics_204',
+    name: 'Doorway Pull-Up Bar Pronated Shoulder-Width Active Hang',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.2,
+    instructions:
+      'Grip a secure doorway pull-up bar shoulder-width pronated, retract shoulders gently backward and depress lats downward away from ears holding torso motionless with ribs tucked for 20 seconds. Builds sustained flexor digitorum grip endurance safely.',
+  },
+  {
+    id: 'calisthenics_205',
+    name: 'Gymnastics Rings Standing Narrow Neutral-Grip Row',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.4,
+    instructions:
+      'Adjust home gymnastics rings at naval level, lean slightly backward with straight hollow body and narrow facing palms, and row upper ribs cleanly forward toward thumbs while clamping elbows beside lats. Gently builds horizontal pulling force.',
+  },
+  {
+    id: 'calisthenics_206',
+    name: 'Floor Parallettes Kneeling Pseudo-Planche Wrist Lean',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.1,
+    instructions:
+      'Kneel behind parallel floor parallettes gripping bars firmly with neutral wrists and elbows dead straight, lean shoulders smoothly ahead of knuckles holding 3-second isometric pressure shifts before easing backward. Prepares anterior deltoid and wrist-extensor tolerance.',
+  },
+  {
+    id: 'calisthenics_207',
+    name: 'Household Floor Glute-Ham Wall-Brace Marching Bridge',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.8,
+    instructions:
+      'Lie supine with heels elevated lightly onto a hallway wall baseboard at 90 degrees knee flexion, brace abdominal canister in pelvic retroversion, lift hips into flat bridge, and alternate brief 2-second single-heel marches without hip drop.',
+  },
+  {
+    id: 'calisthenics_208',
+    name: 'Floor Space Prone Forearm-to-Palm Thoracic Sphinx Lift',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.4,
+    instructions:
+      'Rest elbows beneath shoulders prone on household floor space, press palms softly downward straightening arms gently into mild thoracic chest opening while holding lower ribs pinned to mat. Develops passive-active overhead shoulder clearance.',
+  },
+  {
+    id: 'calisthenics_209',
+    name: 'Resistance Band Seated Straight-Arm Lap Pull-Down',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 5.0,
+    instructions:
+      'Sit tall facing a doorway anchor with a light resistance band overhead, lock elbows completely straight, and sweep palms cleanly downward to thighs squeezing lower lats and teres major for 2 seconds without rib flare.',
+  },
+  {
+    id: 'calisthenics_210',
+    name: 'Light 4kg Backpack Split-Stance Assisted Pistol Box Tap',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 5.6,
+    instructions:
+      'Wear a snug 4kg backpack standing one stride ahead of a sturdy dining chair, keep rear toes lightly grounded behind stance heel for subtle stability, descend smoothly onto seat height, and drive vertically upward through front midfoot.',
+  },
+  {
+    id: 'calisthenics_211',
+    name: 'Floor Parallettes Elevated Knee-Tuck Support Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.7,
+    instructions:
+      'Press into upright straight-arm support atop floor parallettes, draw both knees snugly upward toward chest compressing hip flexors firmly while pushing shoulders aggressively away from ears for 10-second static holds.',
+  },
+  {
+    id: 'calisthenics_212',
+    name: 'Doorway Pull-Up Bar Towel-Drape Assisted Chin Pull',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 5.5,
+    instructions:
+      'Loop a thick bath towel over a doorway pull-up bar grabbing one end cleanly beside working supinated palm, bend knees softly backward, and pull chin smoothly over bar reducing assistance gradually across controlled 3-second eccentrics.',
+  },
+  {
+    id: 'calisthenics_213',
+    name: 'Floor Space Supine Dead-Bug Rib-Pin Leg Extension',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.9,
+    instructions:
+      'Hold knees stacked directly above hips with hands pressed upward toward ceiling on floor mat, extend one heel cleanly straight forward stopping 10cm above carpet while pinning lumbar curve completely flat without breath-holding.',
+  },
+  {
+    id: 'calisthenics_214',
+    name: 'Resistance Band Door-Anchor Side-Plank Torso Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 5.3,
+    instructions:
+      'Hold a bent-knee forearm side plank perpendicular to a light doorway-anchored band grasped by upper hand straight forward at chest height, bracing external obliques and quadratus lumborum evenly for 20 seconds per side.',
+  },
+  {
+    id: 'calisthenics_215',
+    name: 'Floor Mat Quadruped Scapular Rotation Shoulder Circles',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 4.5,
+    instructions:
+      'Assume crisp hands-and-knees quadruped alignment on household floor space with elbows completely locked, glide shoulder blades seamlessly through full circular protraction, elevation, retraction, and depression arcs without bending arms.',
+  },
+  {
+    id: 'calisthenics_216',
+    name: 'Household Floor Heels-Elevated Narrow Calisthenics Squat',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 5.8,
+    instructions:
+      'Perch heels lightly atop a 2cm folded mat edge on living-room floor space with feet nearly touching, descend smoothly with knees tracking far forward over toes keeping upright spine, and hold 2 seconds in full bottom flexion.',
+  },
+  {
+    id: 'calisthenics_217',
+    name: 'Wall-Bar Institutional Vertical-Slat Knee-Touch Climb',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 5.1,
+    instructions:
+      'Stand facing institutional wooden stall bars gripping chest-height rungs, step toes systematically three rungs upward while pressing ribcage tall in hollow torso posture, then climb deliberately down focusing symmetrical shoulder pull.',
+  },
+  {
+    id: 'calisthenics_218',
+    name: 'Power-Rack Knee-High Fixed Bar Upright Chest Row',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 5.7,
+    instructions:
+      'Pin a fixed Olympic barbell squarely across rack J-hooks at waist height, plant heels firmly forward under the bar with knees softly bent, and pull upper chest smoothly to touch bar center avoiding shoulder shrug.',
+  },
+  {
+    id: 'calisthenics_219',
+    name: 'Cable Overhead Dual-Pulley Tall-Kneeling Front Lever Sweeps',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 5.4,
+    instructions:
+      'Kneel upright centered below light dual overhead cable pulleys grasping straight handles, keep elbows dead straight, and sweep arms downward through a full vertical arc to thighs while bracing hollow rib-to-pelvis alignment.',
+  },
+  {
+    id: 'calisthenics_220',
+    name: 'Dip-Station Machine Parallel Bar Knee-Bent Shrug Press',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 5.6,
+    instructions:
+      'Support bodyweight atop rigid commercial parallel dip handles with knees lightly bent and feet hovering just off pad, let shoulders elevate gently toward ears then drive crisply downward into depressed straight-arm lock.',
+  },
+  {
+    id: 'calisthenics_221',
+    name: 'EZ-Bar High-Rack Angulated Supinated Active Hang',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'EZ-Bar',
+    scientificEffectivenessScore: 5.3,
+    instructions:
+      'Secure an EZ-curl bar atop high squat-rack uprights, hang freely underneath gripping inner supinated cambers with retracted scapulae and slightly flexed hollow legs for 20-second pain-free elbow tendon readiness.',
+  },
+  {
+    id: 'calisthenics_222',
+    name: 'Cable Standing Single-Arm Straight-Arm Side Adduction',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Beginner',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 5.5,
+    instructions:
+      'Stand sideways to a light high cable stack gripping handle at shoulder level with elbow locked straight outward 90 degrees, pull arm crisply downward into hip adduction reinforcing unilateral pectoralis and latissimus cross strength.',
+  },
+
+  // =========================================================================
+  // BATCH 3 — INTERMEDIATE (38 Total: 26 Home [223–248], 12 Gym [249–260]) | 6.1–8.0
+  // =========================================================================
+  {
+    id: 'calisthenics_223',
+    name: 'Floor Space Strict Close-Hands Diamond Calisthenics Press',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 7.1,
+    instructions:
+      'Touch thumbs and index fingertips together beneath sternum on household floor space in rigid hollow plank, lower chest slowly until wrists brush sternal center with elbows tucked tightly alongside ribs, and drive crisply to lockout.',
+  },
+  {
+    id: 'calisthenics_224',
+    name: 'Doorway Pull-Up Bar Wide-Pronated Pause Top Chin',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.4,
+    instructions:
+      'Grip doorway bar wider than shoulder-width pronated, pull smoothly upward until collarbones approach bar height without neck craning, lock cleanly for a strict 2-second isometric top hold, and control a 3-second lowering.',
+  },
+  {
+    id: 'calisthenics_225',
+    name: 'Floor Parallettes Bent-Knee Planche Lean-to-Tuck Slide',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.7,
+    instructions:
+      'Assume high straight-arm planche lean gripping parallel floor parallettes with toes wearing socks over hardwood, glide bent knees smoothly forward beneath hips toward tucked hover pause for 2 seconds before sliding cleanly backward.',
+  },
+  {
+    id: 'calisthenics_226',
+    name: 'Gymnastics Rings Pronated-to-Neutral Horizontal Body Row',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.0,
+    instructions:
+      'Suspend horizontally underneath low gymnastics rings starting with palms facing forward (pronated) in full scapular protraction, then smoothly supinate into neutral-grip sternum squeeze at peak contraction before reversing evenly.',
+  },
+  {
+    id: 'calisthenics_227',
+    name: 'Floor Space Chest-to-Wall Handstand Single-Toe Wall Tap',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 7.5,
+    instructions:
+      'Walk upright into tight chest-to-wall handstand on clear floor space enforcing strong pelvic retroversion, pull right toe slightly off wall into split-leg equilibrium over wrists for 3 seconds using finger pressure, then alternate smoothly.',
+  },
+  {
+    id: 'calisthenics_228',
+    name: 'Doorway Pull-Up Bar Controlled Butterfly Kip Rhythm Drill',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 6.4,
+    instructions:
+      'Suspend below doorway bar performing small-amplitude continuous hollow-to-arch shoulder arcs with crisp lat engagement and zero aggressive drop-load, linking clean upward pull cadence smoothly without bruising elbows or anterior labrum.',
+  },
+  {
+    id: 'calisthenics_229',
+    name: 'Floor Parallettes Single-Leg Extended L-Sit Alternation',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.3,
+    instructions:
+      'Lock shoulders depressively above floor parallettes supporting tucked hips, smoothly extend left leg dead straight horizontally for 3 seconds keeping thighs elevated above bar height before smoothly tucking and extending right leg.',
+  },
+  {
+    id: 'calisthenics_230',
+    name: 'Gymnastics Rings Low-Strap Tuck Back Lever 10s Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.8,
+    instructions:
+      'Rotate upside down through suspended home gymnastics rings into prone tucked back lever keeping upper back horizontal, elbows 100 percent locked straight, and thighs pressed snugly against abdomen for controlled 10-second isometric holds.',
+  },
+  {
+    id: 'calisthenics_231',
+    name: 'Floor Space Wide-Stance Pseudo-One-Arm Anti-Roll Push-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 7.6,
+    instructions:
+      'Widen feet diagonally on household floor space with working palm centered beneath chest and non-working arm propped lightly on fingertips far laterally, lowering smoothly while aggressively resisting longitudinal torso roll torque.',
+  },
+  {
+    id: 'calisthenics_232',
+    name: 'Medium 11kg Backpack Doorway Bar Strict Supinated Pull',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 7.9,
+    instructions:
+      'Wear a balanced 11kg chest-strapped backpack hanging supinated below doorway bar with straight hollow legs held slightly ahead of torso, pull chin smoothly cleanly above bar line, and lower through strict 3-second tempo.',
+  },
+  {
+    id: 'calisthenics_233',
+    name: 'Gymnastics Rings Deep Turned-Out Bottom-Dip Pause',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.7,
+    instructions:
+      'Descend deliberately between home gymnastics rings until deltoids drop firmly below ring level keeping elbows near torso, pause 3 full seconds stabilizing ring oscillation, and drive cleanly upward to turned-out support.',
+  },
+  {
+    id: 'calisthenics_234',
+    name: 'Floor Parallettes Freestanding Crow-to-Wall-Tap Balance',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.2,
+    instructions:
+      'Set floor parallettes facing a sturdy living-room wall 40cm clear, hold crisp tuck crow balance briefly over forearms, and press gently upward extending legs back until heels lightly kiss wall in stacked inversion.',
+  },
+  {
+    id: 'calisthenics_235',
+    name: 'Resistance Band Anchored Ring Straight-Arm Swallow Prep',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 7.4,
+    instructions:
+      'Suspend low rings inside a heavy waist-loop resistance band anchored overhead, lean supine body forward over turned-out palms locking elbows straight forward at 45-degree incline per still-rings swallow conditioning mechanics.',
+  },
+  {
+    id: 'calisthenics_236',
+    name: 'Floor Space Deep Narrow-Stance Sissy Knee-Forward Lower',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 6.8,
+    instructions:
+      'Stand hip-width on household floor mat with fingertips hovering beside a wall for emergency touch, rise onto balls of feet, keep hips and ribs locked straight backward in one flat plank, and hinge knees forward over a 4-second descent.',
+  },
+  {
+    id: 'calisthenics_237',
+    name: 'Doorway Bar Hanging Straddle-Leg Toe-Tap Bar Lift',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.5,
+    instructions:
+      'Hang suspended from doorway pull-up bar with lats actively engaged, sweep straight wide straddled legs smoothly upward pressing shoulder girdle softly backward until shoelaces lightly tap bar outside hands, then control slow descent.',
+  },
+  {
+    id: 'calisthenics_238',
+    name: 'Gymnastics Rings Inverted Tuck Hang Straight-Arm Balance',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 6.9,
+    instructions:
+      'Pull knees smoothly upside down between suspended home gymnastics rings keeping vertical line stacked hips-over-shoulders-over-hands without hooking ankles against straps, holding completely stationary upside-down ring equilibrium for 15 seconds.',
+  },
+  {
+    id: 'calisthenics_239',
+    name: 'Medium 9kg Backpack Floor Parallettes Elevated Pike Dip',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 7.6,
+    instructions:
+      'Elevate toes atop sofa cushion wearing a snug 9kg backpack gripping parallel floor parallettes in sharp inverted pike, drop crown deeply between bars keeping elbows stacked over wrists, and press strongly upward.',
+  },
+  {
+    id: 'calisthenics_240',
+    name: 'Floor Space Wall-Free Bent-Knee Hollow-to-V-Up Snap',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 6.7,
+    instructions:
+      'Hold flat lumbar hollow body on living-room floor mat with arms extended behind ears, simultaneously fold trunk and tucked shins forcefully upward into crisp V-balance pause atop sit bones, then unfold under strict slow control.',
+  },
+  {
+    id: 'calisthenics_241',
+    name: 'Resistance Band Doorframe Offset Yaw-Control Chin Pull',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 7.3,
+    instructions:
+      'Grasp doorway pull-up bar supinated with working arm while holding a vertical tension band anchored below bar in opposite hand slightly lowered, pulling upward while strongly resisting frontal-plane yaw torso spin.',
+  },
+  {
+    id: 'calisthenics_242',
+    name: 'Floor Parallettes Elbow-Lever Side-Rib Balance Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.1,
+    instructions:
+      'Grip parallel floor parallettes pronated, tuck bent elbows solidly beneath lateral abdominal wall and iliac crest, lean shoulders gently ahead until legs float seamlessly horizontally backward into balanced straight-body elbow lever.',
+  },
+  {
+    id: 'calisthenics_243',
+    name: 'Doorway Pull-Up Bar Alternating Mixed-Grip Chest Pull',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.2,
+    instructions:
+      'Grasp doorway bar with right hand pronated and left hand supinated shoulder-width, pull sternum crisply upward to bar holding chest level horizontal for 1 second before lowering smoothly and swapping grips cleanly each set.',
+  },
+  {
+    id: 'calisthenics_244',
+    name: 'Gymnastics Rings Elevated-Feet Bulgarized Ring Fly Press',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.8,
+    instructions:
+      'Place toes atop a low bench behind floor-adjacent rings, lower smoothly outward into wide horizontal chest stretch with slightly bent elbows matching Bulgarian fly mechanics, then sweep rings powerfully inward beneath chest to lockout.',
+  },
+  {
+    id: 'calisthenics_245',
+    name: 'Floor Space Unilateral Counterbalanced Shrimp Negative',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 6.9,
+    instructions:
+      'Grasp non-working foot tucked behind hip with ipsilateral hand reaching free arm straight forward on clear floor space, bend stance knee through a slow 5-second eccentric lowering until rear shin touches pad cleanly.',
+  },
+  {
+    id: 'calisthenics_246',
+    name: 'Medium 12kg Backpack Strict Floor Pike-Push-Up Tempo',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 7.5,
+    instructions:
+      'Strap a secure 12kg backpack high onto upper back in sharp floor pike posture with hands planted shoulder-width, lean shoulders forward tracing a triangular head-to-floor path for 3 seconds, and press explosively upward.',
+  },
+  {
+    id: 'calisthenics_247',
+    name: 'Floor Mat Dynamic Arch-to-Hollow Floor Roll Sequence',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 6.3,
+    instructions:
+      'Hold raised supine hollow body above floor mat with heels and shoulder blades elevated, roll cleanly laterally onto stomach transitioning instantaneously into tight prone arch without limbs touching carpet, then roll smoothly opposite.',
+  },
+  {
+    id: 'calisthenics_248',
+    name: 'Doorway Bar Strict False-Grip Mid-Range Hang Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 7.0,
+    instructions:
+      'Wrap ulnar palm heels over top of doorway pull-up bar into full false grip, pull elbows slightly flexed to 120 degrees depressing shoulder blades solidly downward, and sustain strict isometric wrist-flexion grip lock for 15 seconds.',
+  },
+  {
+    id: 'calisthenics_249',
+    name: 'Wall-Bar Institutional Hanging Straddle-V Rung Compression',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 7.4,
+    instructions:
+      'Suspend from high institutional wooden stall-bar rung pressing lumbar spine steadily against flat wood slats behind pelvis, lift wide straight straddled legs all the way upward tapping outer ankles against top rungs cleanly.',
+  },
+  {
+    id: 'calisthenics_250',
+    name: 'Power-Rack High-Pin Straight-Bar Chest-to-Bar Kipping Flow',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 6.9,
+    instructions:
+      'Suspend from an unloaded fixed barbell locked securely atop tall squat-rack uprights, coordinate crisp hollow-to-arch hip drive with explosive lats push-away driving sternum briskly up to steel bar height cleanly.',
+  },
+  {
+    id: 'calisthenics_251',
+    name: 'Cable Overhead Dual-Pulley Ring-Transition Dip Sweeps',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 7.1,
+    instructions:
+      'Stand kneeling beneath dual high-cable pulleys in full false grip, pull handles smoothly past sternum rotating elbows tightly backward over wrists, and press completely downward mimicking uninterrupted ring muscle-up transition biomechanics.',
+  },
+  {
+    id: 'calisthenics_252',
+    name: 'Dip-Station Machine Weighted-Belt 12kg Strict L-Sit Dip',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 7.9,
+    instructions:
+      'Fasten a 12kg dip belt cleanly around waist atop commercial parallel dip bars, elevate locked straight legs strictly horizontal into crisp L-sit tension, and perform controlled 90-degree dips keeping core unwavering.',
+  },
+  {
+    id: 'calisthenics_253',
+    name: 'High-Rig Fixed Straight-Bar One-Hand-Towel Assisted Pull',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 7.7,
+    instructions:
+      'Anchor a fixed high rig straight bar, grip overhead pronated with working arm while sliding free hand mid-way down a hung cotton gym towel beside it, pulling straight up resisting lateral rotation toward single-arm strength.',
+  },
+  {
+    id: 'calisthenics_254',
+    name: 'Cable Pulley Waist-Harness Assisted Straddle Planche Lean',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 7.8,
+    instructions:
+      'Clip an overhead dual-pulley counterweight belt harness around pelvic center-of-mass atop gym parallettes, shift shoulders steeply forward into wide straddled straight-arm hover matching calibrated ring-and-floor planche torque.',
+  },
+  {
+    id: 'calisthenics_255',
+    name: 'Wall-Bar Institutional Vertical Pole Bent-Arm Flag Press',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 7.5,
+    instructions:
+      'Anchor wide vertical hands sideways atop institutional stall bars with bottom forearm mildly flexed pressing outward and top arm pulling downward, pressing tucked hips smoothly sideways up into horizontal brief pause.',
+  },
+  {
+    id: 'calisthenics_256',
+    name: 'EZ-Bar High-Rack Neutral-Camber Strict Muscle-Up Negative',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'EZ-Bar',
+    scientificEffectivenessScore: 7.6,
+    instructions:
+      'Step atop a box above a high squat-rack EZ-bar locked in top hooks, support upright over the comfortable inner angled cambers, lower chest slowly to bar, and roll smoothly backward through a 4-second negative transition.',
+  },
+  {
+    id: 'calisthenics_257',
+    name: 'Dip-Station Machine Reverse-Facing Korean Support Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 6.8,
+    instructions:
+      'Face away from an institutional single straight rig bar or closed dip-rail end grasping palms pronated behind hips, lock elbows completely straight with depressed scapulae holding upright behind-back posture for 20 seconds.',
+  },
+  {
+    id: 'calisthenics_258',
+    name: 'Power-Rack Low-Bar Elevated-Feet Pseudo-Planche Push',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 7.3,
+    instructions:
+      'Lock a rigid straight barbell low across power-rack safeties with toes perched behind on a plyometric box, lean shoulders steeply past steel bar gripping overhand, and press cleanly through deep protraction.',
+  },
+  {
+    id: 'calisthenics_259',
+    name: 'Cable Low-Anchor Ankle-Weighted Hanging Knee-to-Chest',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 7.0,
+    instructions:
+      'Suspend from an overhead rig cross-bar with ankles strapped neatly to light floor-pulley cables directly underneath, drawing knees smoothly toward chest against downward vertical resistance without lumbar swinging.',
+  },
+  {
+    id: 'calisthenics_260',
+    name: 'Wall-Bar Institutional Side-Plank Ladder Hip-Abduction Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Intermediate',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 6.6,
+    instructions:
+      'Anchor both feet elevated onto third institutional stall-bar rung sideways in rigid forearm side plank, brace lateral core cleanly flat and raise free upper heel slightly into isometric hip-abduction pause.',
+  },
+
+  // =========================================================================
+  // BATCH 3 — ADVANCED (25 Total: 17 Home [261–277], 8 Gym [278–285]) | 8.1–9.2
+  // =========================================================================
+  {
+    id: 'calisthenics_261',
+    name: 'Floor Space Strict Freestanding One-Arm Anti-Roll Push-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 8.8,
+    instructions:
+      'Position feet shoulder-width only on clear household floor space with single palm centered beneath sternum and opposite hand locked behind spine, resisting intense longitudinal roll torque across smooth full-depth unilateral presses.',
+  },
+  {
+    id: 'calisthenics_262',
+    name: 'Doorway Pull-Up Bar Half-Lay Back-to-Front Lever Cycle',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.9,
+    instructions:
+      'Invert smoothly between vertical doorway-bar inverted hang and horizontal half-lay back lever, pull effortlessly upward past vertical directly into crisp horizontal half-lay front lever pause without bending straight elbows.',
+  },
+  {
+    id: 'calisthenics_263',
+    name: 'Gymnastics Rings Strict Chest-Level False-Grip Uprise',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.6,
+    instructions:
+      'Begin dead-still in tight false grip beneath home gymnastics rings, fire explosive straight-arm pull turning into bent-arm transition uprise driving shoulders straight above rings directly into crisp dip lockout without leg swing.',
+  },
+  {
+    id: 'calisthenics_264',
+    name: 'Floor Parallettes Freestanding Handstand Bent-Arm Lower',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.7,
+    instructions:
+      'Stack freestanding straight-body handstand cleanly above floor parallettes, push shoulders gradually forward ahead of wrists bending elbows softly to 90 degrees across a strict 5-second negative descent into horizontal tuck hover.',
+  },
+  {
+    id: 'calisthenics_265',
+    name: 'Floor Space Strict Unassisted Straddle Planche Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 9.2,
+    instructions:
+      'Plant palms angled 45 degrees outward on living-room floor space, protract scapulae maximally with dead-straight locked elbows, lean shoulders far ahead of wrists, and float wide straight straddled legs cleanly horizontal for 5–8 seconds.',
+  },
+  {
+    id: 'calisthenics_266',
+    name: 'Doorway Bar Strict Chest-to-Bar Explosive Archer Pull',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.4,
+    instructions:
+      'Grip doorway/outdoor bar wide pronated, explode forcefully upward sweeping right chest sharply toward right hand while straightening left arm completely horizontally across top bar plane, then alternate rhythmically.',
+  },
+  {
+    id: 'calisthenics_267',
+    name: 'Gymnastics Rings Wide-Supinated Straight-Arm Swallow Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.1,
+    instructions:
+      'Support bodyweight atop home gymnastics rings turned maximally supinated with elbows rigidly straight, lean shoulders steadily forward past ring plane into shallow tucked swallow horizontal angle matching still-rings hirondelle mechanics.',
+  },
+  {
+    id: 'calisthenics_268',
+    name: 'Heavy 16kg Backpack Strict Freestanding Wall-Touch HSPU',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 8.5,
+    instructions:
+      'Kick up into back-to-wall handstand wearing a tightly strapped 16kg backpack with minimal heel contact only for balance cue, lower head smoothly to mat maintaining pelvic retroversion, and press powerfully to vertical lockout.',
+  },
+  {
+    id: 'calisthenics_269',
+    name: 'Floor Parallettes Strict Straight-Arm Straddle Press Lift',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.0,
+    instructions:
+      'Begin seated in wide straddle L-support atop floor parallettes, lean torso forward pressing straight arms steadily backward lifting compressed straddle legs continuously upward around shoulders into vertical straight-arm handstand.',
+  },
+  {
+    id: 'calisthenics_270',
+    name: 'Doorway Pull-Up Bar Full-Lay 5-Second Front Lever Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.1,
+    instructions:
+      'Suspend horizontally beneath doorway/outdoor straight bar with feet pressed tightly together, glutes and hollow abs clamped rigidly, elbows completely locked straight, and scapulae depressed into pristine 5-second full-lay front lever.',
+  },
+  {
+    id: 'calisthenics_271',
+    name: 'Gymnastics Rings Strict Slow Ring-Dip-to-Shoulder-Stand',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.4,
+    instructions:
+      'Descend smoothly to bottom ring dip squeezing elbows tight against ribcage, tilt shoulders steadily forward elevating hips straight overhead balancing cleanly in bent-arm inverted ring shoulder stand before pressing smoothly upward.',
+  },
+  {
+    id: 'calisthenics_272',
+    name: 'Floor Space Free-Standing Deep Deficit Two-Finger Pistol',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 8.2,
+    instructions:
+      'Stand barefoot atop a thick stable step beside a clear doorframe using only minimal 2-finger side brush if needed only at deepest transition, dropping non-stance heel below step edge with maximal ankle flexion before pressing tall.',
+  },
+  {
+    id: 'calisthenics_273',
+    name: 'Heavy 18kg Backpack Gymnastics Rings RTO Bulgarian Dip',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 8.7,
+    instructions:
+      'Secure an 18kg snug backpack atop home gymnastics rings, descend sweeping forearms wide outward in deep Bulgarian pectoralis stretch below ring plane, and press vigorously inward locking fully into 45-degree turned-out RTO support.',
+  },
+  {
+    id: 'calisthenics_274',
+    name: 'Resistance Band Assisted Ring Inverted Cross Static Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 8.8,
+    instructions:
+      'Kick up into vertical ring handstand inside a heavy overhead resistance band cradling shoulders/chest, open straight arms smoothly outward until torso lowers into exact 90-degree horizontal inverted cross pause for 4 seconds.',
+  },
+  {
+    id: 'calisthenics_275',
+    name: 'Floor Parallettes High-V-Sit Straight-Arm Elevation Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.5,
+    instructions:
+      'Grip parallel floor parallettes upright with locked arms, press shoulders firmly downward while compressing locked straight legs upward past 60 degrees toward shins-to-forehead vertical compression without hip collapse.',
+  },
+  {
+    id: 'calisthenics_276',
+    name: 'Doorway Bar Strict Mixed-Grip Muscle-Up Clean Transition',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.3,
+    instructions:
+      'Suspend from straight doorway/outdoor bar in false-grip mixed hand orientation without kipping legs, pull explosively up past sternum level rotating lead elbow smoothly over bar into crisp dip lockout.',
+  },
+  {
+    id: 'calisthenics_277',
+    name: 'Gymnastics Rings Controlled Honma-Style Kip-to-Support',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 8.6,
+    instructions:
+      'Swing slightly forward beneath high-hung gymnastics rings whipping upward through straight-arm Honma front-uprise mechanics, braking upward momentum seamlessly atop rings into locked RTO straight-arm support without deep dip drop.',
+  },
+  {
+    id: 'calisthenics_278',
+    name: 'Wall-Bar Institutional Straight-Body Dragon Flag Pulse',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 8.7,
+    instructions:
+      'Anchor grip low atop bottom institutional stall-bar rung behind neck, elevate full straight body vertically onto upper shoulder ridge, lower smoothly to 15cm above floor mat, and pulse crisply halfway upward keeping hips rigid.',
+  },
+  {
+    id: 'calisthenics_279',
+    name: 'High-Ceiling Rig Straight-Bar Strict Front Lever Touch',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 9.1,
+    instructions:
+      'Hold dead-flat straight horizontal front lever underneath an anchored high-rig straight steel bar, execute maximum isometric latissimus extension and posterior deltoid pull rising horizontally until hips lightly touch bar.',
+  },
+  {
+    id: 'calisthenics_280',
+    name: 'Cable Counterweight Belt Strict Ring Inverted Cross Pull',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 8.9,
+    instructions:
+      'Clip precision overhead cable counterweight belt harness onto gymnastics rig rings, lower smoothly outward from handstand into inverted cross horizontal pause, then pull straight-armed steadily back overhead to handstand lockout.',
+  },
+  {
+    id: 'calisthenics_281',
+    name: 'Power-Rack High-Bar Strict One-Arm Scapular Pull Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 8.5,
+    instructions:
+      'Hang freely from a fixed high squat-rack straight barbell gripping tightly with one palm only, tuck free hand firmly against chest, depress active scapula forcefully downward stopping lateral yaw twist, and hold 8 seconds per arm.',
+  },
+  {
+    id: 'calisthenics_282',
+    name: 'Dip-Station Machine Weighted-Belt 24kg Strict Parallel Dip',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 8.4,
+    instructions:
+      'Suspend a 24kg belt plate securely from hips atop commercial parallel dip bars, control torso lean cleanly forward descending until deltoid crests drop sharply below elbows, and drive forcefully through straight-arm lockout.',
+  },
+  {
+    id: 'calisthenics_283',
+    name: 'Wall-Bar Institutional Vertical Pole Human Flag Pull-Up',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 9.0,
+    instructions:
+      'Establish straight-arm straddle human flag horizontally sideways atop institutional wooden stall bars, forcefully flex lateral torso and pull hips upward toward top hand rung before lowering cleanly back to dead parallel horizontal.',
+  },
+  {
+    id: 'calisthenics_284',
+    name: 'Cable Pulley Assisted Full Straight-Body Maltese Hold',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 8.8,
+    instructions:
+      'Attach minimal overhead counterweight cables to torso waist harness above floor-level rig rings, turn supinated palms wide outside hip line with dead-straight elbows, and lock horizontal full straight-line Maltese plane.',
+  },
+  {
+    id: 'calisthenics_285',
+    name: 'EZ-Bar High-Rig Weighted 16kg False-Grip High-Pull',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Advanced',
+    environment: 'Gym',
+    equipmentNeeded: 'EZ-Bar',
+    scientificEffectivenessScore: 8.6,
+    instructions:
+      'Strap a 16kg dip belt hanging vertically in deep false grip underneath an EZ-bar locked atop high power-rack J-hooks, pulling explosively straight upward until angled camber clears lower chest preparing high bar muscle-up power.',
+  },
+
+  // =========================================================================
+  // BATCH 3 — ELITE (15 Total: 11 Home [286–296], 4 Gym [297–300]) | 9.3–10.0
+  // Exclusive Strict 1.5 Repetition Protocol
+  // =========================================================================
+  {
+    id: 'calisthenics_286',
+    name: 'Hyper-Advanced Floor Full Straight-Body Planche Lean Press 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 10.0,
+    instructions:
+      'Strict 1.5 Protocol: Hold unassisted full straight-body horizontal planche with hands flat on floor mat, lower nose smoothly to floor level with elbows tucked, press halfway back into 90-degree bent-arm planche hover, drop again, and drive straight-arm lockout.',
+  },
+  {
+    id: 'calisthenics_287',
+    name: 'Hyper-Advanced Doorway Bar Strict One-Arm Pull-Up Overhand 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.8,
+    instructions:
+      'Strict 1.5 Protocol: From dead-hang pronated single-arm grip on doorway bar with free arm fixed behind lumbar spine, pull strictly chin-over-bar resisting yaw spin, lower halfway to 90-degree pause, pull back over bar, and descend smoothly.',
+  },
+  {
+    id: 'calisthenics_288',
+    name: 'Hyper-Advanced Gymnastics Rings Deep Full Iron Cross Bounce 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.9,
+    instructions:
+      'Strict 1.5 Protocol: Press straight arms horizontally outward into strict 90-degree FIG iron cross atop home rings, lower smoothly 15cm below shoulder plane under eccentric tension, pull crisply halfway back upward to horizontal cross lock, dip slightly, and recover.',
+  },
+  {
+    id: 'calisthenics_289',
+    name: 'Hyper-Advanced Parallettes Straight-Arm Stalder Handstand Press 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.7,
+    instructions:
+      'Strict 1.5 Protocol: From straddle L-support atop floor parallettes, press straight arms overhead cleanly into vertical handstand, lower halfway back into horizontal straddle planche hover pause, press straight-armed back up vertically, and finish slow negative.',
+  },
+  {
+    id: 'calisthenics_290',
+    name: 'Hyper-Advanced Floor Unilateral Strict One-Arm Push-Up 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 9.4,
+    instructions:
+      'Strict 1.5 Protocol: With narrow hip-width stance and single palm centered on household floor space resisting longitudinal roll torque, lower sternum cleanly to knuckles, press halfway up into sticking-point isometric lock, sink back down, and lock out tall.',
+  },
+  {
+    id: 'calisthenics_291',
+    name: 'Hyper-Advanced Rings Full Straight-Body Swallow-to-Planche 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 10.0,
+    instructions:
+      'Strict 1.5 Protocol: Hold horizontal straight-arm supine swallow atop home gymnastics rings, press forward downward-to-upward shifting smoothly into strict horizontal ring planche, ease halfway back into 45-degree swallow lean pause, press back to planche, and hold.',
+  },
+  {
+    id: 'calisthenics_292',
+    name: 'Hyper-Advanced Heavy 20kg Backpack Full Front Lever Pull 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Backpack-weighted',
+    scientificEffectivenessScore: 9.6,
+    instructions:
+      'Strict 1.5 Protocol: Wearing a snugly strapped 20kg backpack underneath doorway pull-up bar, pull straight-bodied from dead hang past dead-flat horizontal front lever all the way upside down, drop halfway into strict horizontal front lever hold, return inverted, and lower slowly.',
+  },
+  {
+    id: 'calisthenics_293',
+    name: 'Hyper-Advanced Parallettes Freestanding Tiger-Bend-to-Handstand 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 9.5,
+    instructions:
+      'Strict 1.5 Protocol: From freestanding vertical handstand atop floor parallettes, lower elbows steadily down into horizontal forearm tiger-bend balance, drive triceps powerfully halfway upward past 90-degree pause, dip back gently, and lock vertically overhead.',
+  },
+  {
+    id: 'calisthenics_294',
+    name: 'Hyper-Advanced Gymnastics Rings Full Victorian Horizontal Hold 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Bodyweight',
+    scientificEffectivenessScore: 10.0,
+    instructions:
+      'Strict 1.5 Protocol: Press straight supinated arms downward into dead-horizontal supine full Victorian cross aligned level with rings, dip torso smoothly 10cm below ring straps, pull halfway back upward into crisp horizontal Victorian lock, dip once more, and sustain 3 seconds.',
+  },
+  {
+    id: 'calisthenics_295',
+    name: 'Hyper-Advanced Heavy Band Full Ring Inverted Cross Lower 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'Resistance Bands',
+    scientificEffectivenessScore: 9.4,
+    instructions:
+      'Strict 1.5 Protocol: Assisted cleanly via heavy overhead chest-cradle band inside home rings, open straight arms outward from handstand into dead-horizontal inverted cross pause, lower halfway below horizontal, pull straight-armed back to inverted cross lock, and press upright.',
+  },
+  {
+    id: 'calisthenics_296',
+    name: 'Hyper-Advanced Floor Space Straight-Body V-Sit-to-Manna Hold 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Home',
+    equipmentNeeded: 'None',
+    scientificEffectivenessScore: 9.7,
+    instructions:
+      'Strict 1.5 Protocol: Drive straight arms backward on clear floor space pressing straight legs upward past acute V-sit cleanly above horizontal manna plane, lower hips halfway back to high V-sit compression pause, push back horizontal into elevated manna, and hold.',
+  },
+  {
+    id: 'calisthenics_297',
+    name: 'Hyper-Advanced Wall-Bar Full Human Flag Press-to-Vertical 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Gym',
+    equipmentNeeded: 'Machine',
+    scientificEffectivenessScore: 9.8,
+    instructions:
+      'Strict 1.5 Protocol: Anchoring straight arms wide sideways atop institutional stall bars, raise locked straight horizontal flag smoothly up to 45-degree overhead incline, lower cleanly to dead-horizontal flag pause, press halfway upward, lower horizontal, and hold.',
+  },
+  {
+    id: 'calisthenics_298',
+    name: 'Hyper-Advanced High-Rig Weighted 24kg Slow Bar Muscle-Up 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Gym',
+    equipmentNeeded: 'Barbell',
+    scientificEffectivenessScore: 9.6,
+    instructions:
+      'Strict 1.5 Protocol: Strapping 24kg dip belt below a high-ceiling fixed rig bar in deep false grip, execute strict no-kip vertical muscle-up into dip lockout, reverse cleanly halfway back into chest-level transition pause, press back to lockout, and lower smoothly.',
+  },
+  {
+    id: 'calisthenics_299',
+    name: 'Hyper-Advanced Cable-Offloaded Straight-Arm Azarian Swallow 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Gym',
+    equipmentNeeded: 'Cable',
+    scientificEffectivenessScore: 9.9,
+    instructions:
+      'Strict 1.5 Protocol: With minimal cable-pulley counterweight precision inside a gymnastics rig, roll straight supinated arms from back lever through horizontal Azarian rotation directly into forward swallow lean, pull halfway back to iron cross lock, press swallow again, and hold.',
+  },
+  {
+    id: 'calisthenics_300',
+    name: 'Hyper-Advanced Rig EZ-Bar Weighted 20kg One-Arm Eccentric 1.5',
+    muscleGroup: 'Calisthenics',
+    difficulty: 'Elite',
+    environment: 'Gym',
+    equipmentNeeded: 'EZ-Bar',
+    scientificEffectivenessScore: 9.5,
+    instructions:
+      'Strict 1.5 Protocol: Anchoring an EZ-bar cleanly atop high squat-rack J-hooks with 20kg hip weight, lock top single-arm chin hold on inner camber, lower halfway to 90-degree isometric elbow lock, pull forcefully back up to chin height, and lower through 6-second descent.',
+  },
+];
+
+

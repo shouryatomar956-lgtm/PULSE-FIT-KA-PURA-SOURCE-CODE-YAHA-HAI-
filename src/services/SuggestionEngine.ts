@@ -465,7 +465,7 @@ export class SuggestionEngine {
       }
     } else {
       // General Fitness: balanced full-body kinetic chain
-      if (['Legs', 'Back', 'Chest', 'Core', 'Calisthenics', 'Shoulders', 'Cardio'].includes(ex.muscleGroup)) {
+      if (['Legs', 'Back', 'Chest', 'Core', 'Calisthenics', 'Shoulders', 'Shoulder', 'Cardio'].includes(ex.muscleGroup)) {
         score += 180;
       }
     }
@@ -473,14 +473,14 @@ export class SuggestionEngine {
     // 2. Somatotype (Body Type) Biomechanical Adaptation
     if (bodyType.includes('ectomorph')) {
       // Ectomorph: prioritize high-recruitment compound hypertrophy, minimize excessive pure cardio drain
-      if (['Chest', 'Back', 'Legs', 'Shoulders', 'Arms'].includes(ex.muscleGroup)) score += 90;
+      if (['Chest', 'Back', 'Legs', 'Shoulders', 'Shoulder', 'Arms'].includes(ex.muscleGroup)) score += 90;
       if (ex.muscleGroup === 'Cardio') score -= 60;
     } else if (bodyType.includes('endomorph')) {
       // Endomorph: prioritize high-metabolic compound chains, calisthenics, & cardio conditioning
       if (['Cardio', 'Legs', 'Back', 'Calisthenics', 'Core', 'Explosiveness'].includes(ex.muscleGroup)) score += 100;
     } else if (bodyType.includes('mesomorph')) {
       // Mesomorph: responds strongly to explosive, athletic, and progressive compound stimuli
-      if (['Explosiveness', 'Calisthenics', 'Chest', 'Back', 'Legs', 'Shoulders'].includes(ex.muscleGroup)) score += 95;
+      if (['Explosiveness', 'Calisthenics', 'Chest', 'Back', 'Legs', 'Shoulders', 'Shoulder'].includes(ex.muscleGroup)) score += 95;
     }
 
     // 3. BMI & Age Bracket Joint Longevity Scaling
